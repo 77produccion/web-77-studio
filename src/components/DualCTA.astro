@@ -6,6 +6,10 @@ import { uiTranslations, type SupportedLocale } from '@/lib/i18n/ui';
 interface Props {
   whatsappContext?: WhatsAppContext;
   whatsappMessage?: string;
+  /** Número solo para esta instancia (dígitos con indicativo). Por defecto, el canal de ventas del sitio. */
+  whatsappPhone?: string;
+  /** Enlace completo que reemplaza al generado (por ejemplo, un wa.me propio de la página). */
+  whatsappHref?: string;
   whatsappText?: string;
   emailText?: string;
   emailHref?: string;
@@ -20,6 +24,8 @@ const t = uiTranslations[currentLang];
 const {
   whatsappContext = 'home',
   whatsappMessage,
+  whatsappPhone,
+  whatsappHref,
   whatsappText = t.cta.whatsappDefault,
   emailText = t.cta.emailDefault,
   emailHref = '#contacto',
@@ -27,9 +33,11 @@ const {
   centered = true
 } = Astro.props;
 
-const finalWhatsAppUrl = whatsappMessage 
-  ? getWhatsAppUrl(whatsappMessage, undefined, currentLang)
-  : getWhatsAppUrl(whatsappContext, undefined, currentLang);
+const finalWhatsAppUrl = whatsappHref
+  ? whatsappHref
+  : whatsappMessage
+    ? getWhatsAppUrl(whatsappMessage, whatsappPhone, currentLang)
+    : getWhatsAppUrl(whatsappContext, whatsappPhone, currentLang);
 ---
 
 <div class={`flex flex-col sm:flex-row items-center gap-4 ${centered ? 'justify-center' : 'justify-start'} ${className}`}>

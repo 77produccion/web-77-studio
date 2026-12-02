@@ -3,6 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import LocalCoverageView from '@/components/local/LocalCoverageView.astro';
 import { CITIES, HUB_PATH, cityPath, getLocalService, servicePath, type CityPage } from '@/data/local-coverage';
 import { getServiceCityPage } from '@/data/local-service-pages';
+import { getRichLanding } from '@/data/rich-landings';
 import type { ServiceCityPage } from '@/data/local-coverage';
 import { jsonLdScript, serviceCityJsonLd } from '@/utils/local-schema';
 
@@ -25,19 +26,21 @@ interface Props {
 const { city, page } = Astro.props;
 const path = servicePath(city.slug, page.service);
 const service = getLocalService(page.service);
+const rich = getRichLanding(city.slug, page.service);
 const crumbs = [
   { name: '77 Studio', path: '/' },
   { name: 'Eje Cafetero', path: HUB_PATH },
   { name: city.name, path: cityPath(city.slug) },
-  { name: service?.short ?? page.h1, path },
+  { name: rich?.crumbName ?? service?.short ?? page.h1, path },
 ];
-const ld = jsonLdScript(serviceCityJsonLd(city, page));
+const ld = jsonLdScript(serviceCityJsonLd(city, page, rich?.serviceSchema));
 ---
 
 <BaseLayout
   title={page.title}
   description={page.description}
   whatsappContext={page.service === 'paginas-web' ? 'web' : page.service === 'marketing-digital' ? 'marketing' : 'ia'}
+  whatsappPhone={rich?.whatsappPhone}
   lang="es"
   breadcrumbTrail={crumbs}
   mainEntityId={`https://www.77studio.co${path}#service`}
@@ -53,5 +56,6 @@ const ld = jsonLdScript(serviceCityJsonLd(city, page));
     lead={page.lead}
     whatsappMessage={page.whatsappMessage}
     faqs={page.faqs}
+    rich={rich}
   />
 </BaseLayout>

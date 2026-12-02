@@ -31,6 +31,8 @@ interface Props {
   ogImage?: string;
   ogType?: 'website' | 'article';
   whatsappContext?: WhatsAppContext;
+  /** Número de WhatsApp (dígitos) solo para esta página. Si falta, se usa el canal de ventas del sitio. */
+  whatsappPhone?: string;
   lang?: SupportedLocale;
   heroImage?: string;
   heroPreload?: HeroPreload;
@@ -55,6 +57,7 @@ const {
   ogImage = DEFAULT_SEO.ogImage,
   ogType = 'website',
   whatsappContext = 'home',
+  whatsappPhone,
   hideNav = false,
   hideFooter = false,
   hideMobileBar = true,
@@ -286,10 +289,10 @@ const emitGoogleTag = shouldEmitGoogleTag({
     
     {isHome && !hideNav && (
       <div data-beasties-container>
-        <Header currentPath={currentPath} whatsappContext={whatsappContext} lang={currentLang} />
+        <Header currentPath={currentPath} whatsappContext={whatsappContext} whatsappPhone={whatsappPhone} lang={currentLang} />
       </div>
     )}
-    {!isHome && !hideNav && <Header currentPath={currentPath} whatsappContext={whatsappContext} lang={currentLang} />}
+    {!isHome && !hideNav && <Header currentPath={currentPath} whatsappContext={whatsappContext} whatsappPhone={whatsappPhone} lang={currentLang} />}
 
     <main class="flex-1">
       <slot />
@@ -297,13 +300,13 @@ const emitGoogleTag = shouldEmitGoogleTag({
 
     {!hideFooter && <Footer lang={currentLang} />}
 
-    {!hideMobileBar && <MobileStickyBar whatsappContext={whatsappContext} lang={currentLang} />}
+    {!hideMobileBar && <MobileStickyBar whatsappContext={whatsappContext} whatsappPhone={whatsappPhone} lang={currentLang} />}
 
     <!-- Botón Flotante de WhatsApp con Tracking Avanzado (Joinchat Specs) - Lado Inferior Izquierdo -->
-    <WhatsAppFloating whatsappContext={whatsappContext} lang={currentLang} />
+    <WhatsAppFloating whatsappContext={whatsappContext} phone={whatsappPhone} lang={currentLang} />
 
     <!-- Asesora Comercial Flotante con IA (Sofía - 77 Studio) - Lado Inferior Derecho -->
-    <AIChatWidget whatsappContext={whatsappContext} lang={currentLang} />
+    <AIChatWidget whatsappContext={whatsappContext} whatsappPhone={whatsappPhone} lang={currentLang} />
 
     <!-- 77 Studio Client-Side Animation Engine -->
     <script src="@/scripts/animations.ts"></script>
