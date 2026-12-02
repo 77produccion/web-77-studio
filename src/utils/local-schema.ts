@@ -92,11 +92,11 @@ export function cityJsonLd(city: CityPage) {
   ];
 }
 
-export function serviceCityJsonLd(city: CityPage, page: ServiceCityPage) {
+export function serviceCityJsonLd(city: CityPage, page: ServiceCityPage, serviceOverride?: Record<string, unknown>) {
   const service = getLocalService(page.service);
   const url = absolute(`/eje-cafetero/${city.slug}/${page.service}/`);
   return [
-    {
+    serviceOverride ?? {
       '@type': 'Service',
       '@id': `${url}#service`,
       name: page.h1,

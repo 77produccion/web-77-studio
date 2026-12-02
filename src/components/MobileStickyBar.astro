@@ -5,14 +5,15 @@ import { uiTranslations, type SupportedLocale } from '@/lib/i18n/ui';
 
 interface Props {
   whatsappContext?: WhatsAppContext;
+  whatsappPhone?: string;
   lang?: SupportedLocale;
 }
 
 const currentLang = (Astro.props.lang || (Astro.currentLocale as SupportedLocale) || 'es') as SupportedLocale;
-const { whatsappContext = 'home' } = Astro.props;
+const { whatsappContext = 'home', whatsappPhone } = Astro.props;
 
 const t = uiTranslations[currentLang];
-const whatsappUrl = getWhatsAppUrl(whatsappContext, undefined, currentLang);
+const whatsappUrl = getWhatsAppUrl(whatsappContext, whatsappPhone, currentLang);
 ---
 
 <aside

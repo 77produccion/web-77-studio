@@ -7,14 +7,16 @@ import { alternatePathMap } from '@/utils/public-routes';
 interface Props {
   currentPath?: string;
   whatsappContext?: WhatsAppContext;
+  /** Número de WhatsApp solo para esta página (dígitos). Por defecto, el canal de ventas del sitio. */
+  whatsappPhone?: string;
   lang?: SupportedLocale;
 }
 
 const currentLang = (Astro.props.lang || (Astro.currentLocale as SupportedLocale) || 'es') as SupportedLocale;
-const { currentPath = '/', whatsappContext = 'home' } = Astro.props;
+const { currentPath = '/', whatsappContext = 'home', whatsappPhone } = Astro.props;
 
 const t = uiTranslations[currentLang];
-const whatsappUrl = getWhatsAppUrl(whatsappContext, undefined, currentLang);
+const whatsappUrl = getWhatsAppUrl(whatsappContext, whatsappPhone, currentLang);
 
 const alternates = alternatePathMap(Astro.url.pathname);
 const esUrl = alternates.es ?? '/';
