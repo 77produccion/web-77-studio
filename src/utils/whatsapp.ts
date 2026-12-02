@@ -62,10 +62,11 @@ export function formatWhatsAppMessage(
  */
 export function getWhatsAppUrl(
   contextOrCustomMessage: WhatsAppContext | string = 'home',
-  phone: string = import.meta.env.PUBLIC_WHATSAPP_NUMBER || WHATSAPP_CONFIG.defaultPhone,
+  phone?: string,
   lang: SupportedLocale = 'es'
 ): string {
-  const cleanPhone = getWhatsAppPhone(phone);
+  const resolvedPhone = phone || import.meta.env.PUBLIC_WHATSAPP_NUMBER || WHATSAPP_CONFIG.defaultPhone;
+  const cleanPhone = getWhatsAppPhone(resolvedPhone);
   const langMessages = WHATSAPP_CONFIG.messages[lang] || WHATSAPP_CONFIG.messages.es;
   
   const rawMessage = contextOrCustomMessage in langMessages
@@ -73,7 +74,13 @@ export function getWhatsAppUrl(
     : contextOrCustomMessage;
 
   const message = formatWhatsAppMessage(rawMessage);
+  const text = encodeURIComponent(message);
 
-  return `https://api.whatsapp.com/send?phone=${cleanPhone}&text=${encodeURIComponent(message)}`;
+  // Las landings que fijan el +57 usan wa.me. El resto del sitio sigue en api.whatsapp.com.
+  if (phone && cleanPhone === '573148490955') {
+    return `https://wa.me/${cleanPhone}?text=${text}`;
+  }
+
+  return `https://api.whatsapp.com/send?phone=${cleanPhone}&text=${text}`;
 }
 

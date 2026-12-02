@@ -26,53 +26,12 @@ const price =
   'No hay una tarifa publicada. El precio sale del alcance: una landing no es lo mismo que pauta más seguimiento, ni un flujo simple es lo mismo que un agente con varias herramientas. Lo conversamos al inicio, sin compromiso de contrato.';
 
 export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
-  {
-    city: 'armenia',
-    service: 'marketing-digital',
-    title: 'Agencia de marketing digital en Armenia | 77 Studio',
-    description:
-      'Estrategia, Meta Ads y Google Ads para empresas de Armenia y el Quindío. La pauta se conecta con la página y con WhatsApp. Sede en la carrera 14.',
-    keywords: [
-      'agencia de marketing digital en Armenia',
-      'pauta en Meta Ads Armenia',
-      'Google Ads Armenia Quindío',
-      'agencia de publicidad Armenia',
-    ],
-    h1: 'Agencia de marketing digital en Armenia',
-    lead: [
-      'En Armenia se pauta de dos maneras que no se deben mezclar. Una es la búsqueda local: alguien en la ciudad, o en Calarcá y Circasia, ya quiere un servicio y lo escribe en Google. La otra es la demanda que todavía no tiene nombre: el visitante que arma un plan para Salento o Filandia, o la persona que descubre una marca de café sin estar buscando un proveedor.',
-      '77 Studio arma esa pauta desde la sede del norte de Armenia. El anuncio no termina en el like. Termina en una página que explica la oferta y en un WhatsApp donde alguien —o un flujo— responde. No vendemos el paquete de “subir posts”.',
-    ],
-    sections: [
-      {
-        heading: 'Qué hacemos cuando la empresa está en Armenia',
-        paragraphs: [
-          'Definimos a quién le hablamos, en qué municipio está y qué tiene que pasar después del clic. Para una clínica o un colegio, casi siempre pesa Google: la persona ya comparó. Para un hotel, una finca o una experiencia, Meta muestra el plan antes de que exista la búsqueda, pero solo funciona si la página dice fechas, qué incluye y cómo reservar.',
-          'Medimos mensajes, citas y cotizaciones, no el alcance por vanidad. Si la respuesta tarda, subir el presupuesto solo compra más conversaciones sin atender. Ese es el mismo criterio del artículo sobre qué mirar en Meta Ads antes de aumentar la inversión.',
-        ],
-      },
-      {
-        heading: 'Lo que no prometemos',
-        paragraphs: [
-          'No prometemos el primer puesto de Google ni un número de clientes al mes. Armenia es una plaza concreta, con temporadas de turismo y con comercios que se conocen entre sí. El plan se ajusta a eso y se revisa con los datos del propio negocio.',
-        ],
-      },
-    ],
-    situations: [
-      { title: 'Turismo del Quindío', text: 'Hoteles y operadores que reciben preguntas de Salento, Filandia o Montenegro en el mismo chat de la sede en Armenia. La campaña tiene que separar quien ya tiene fecha de quien solo está mirando.' },
-      { title: 'Comercio del norte', text: 'Locales sobre la carrera 14 y alrededores que compiten con cadenas y con el centro. Les sirve una oferta clara en búsqueda, no un carrusel genérico.' },
-      { title: 'Salud y educación', text: 'Campañas por temporadas de cita o de matrícula, con un formulario o un WhatsApp que no se llene de “info” sin datos.' },
-      { title: 'Marcas de café', text: 'Pauta que explique producto o visita a alguien fuera del Quindío, con una página que aguante el clic y no mande todo al perfil.' },
-    ],
-    faqs: [
-      { question: '¿77 Studio hace pauta para empresas de Armenia?', answer: 'Sí. Meta Ads, Google Ads, piezas y la conexión con la web y el WhatsApp. La sede está en Armenia, Cra. 14 #35 Norte-18, Oficina 405.' },
-      { question: '¿Manejan las redes sociales?', answer: 'No como servicio de publicación diaria. El contenido existe para las campañas y para explicar la oferta. Si solo necesitas un community manager, no somos ese proveedor.' },
-      { question: '¿Atienden también Calarcá y Salento?', answer: 'Sí. Acompañamos empresas de Calarcá y Salento desde la sede de Armenia, con reuniones presenciales y trabajo remoto. La campaña nombra el municipio cuando la empresa de verdad vende ahí.' },
-      { question: '¿Cuánto hay que invertir en anuncios?', answer: 'El presupuesto de medios lo pone la empresa y se define según el costo real de una conversación útil, no según un paquete. El honorario de 77 Studio es aparte y depende del alcance.' },
-      { question: '¿En cuánto tiempo se ve algo?', answer: 'Las primeras lecturas de una campaña salen en días, no en un trimestre. Decidir si se escala depende de si los mensajes se responden y si la página convierte. No hay un plazo mágico igual para todos.' },
-    ],
-    whatsappMessage: 'Hola 77 Studio 👋 Quiero hablar de marketing digital para mi empresa en Armenia.',
-  },
+  richEntry('armenia', 'marketing-digital', [
+    'agencia de marketing digital en Armenia',
+    'pauta en Meta Ads Armenia',
+    'Google Ads Armenia Quindío',
+    'agencia de publicidad Armenia',
+  ]),
   {
     city: 'armenia',
     service: 'automatizacion',
