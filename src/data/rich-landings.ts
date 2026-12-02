@@ -1,11 +1,16 @@
 import type { Faq } from '@/data/local-coverage';
 
 /**
- * Landings locales con copia ampliada (Armenia · páginas web, Pereira · Meta Ads y Google Ads).
+ * Landings locales con copia ampliada (Armenia · páginas web, Armenia · marketing digital,
+ * Pereira · Meta Ads y Google Ads).
  * El texto visible y el JSON-LD salen de esta misma fuente. Los enlaces van en Markdown mínimo
  * (**negrita** y [texto](ruta)) y se renderizan con inlineMd.
- * WhatsApp: estas dos páginas usan solo el +57 314 849 0955 (whatsappPhone).
+ * WhatsApp: estas páginas usan solo el +57 314 849 0955 (whatsappPhone).
  */
+
+/** Frase única del recuento de reseñas. Va en el recuadro y en la primera FAQ, idéntica. */
+const ARMENIA_MARKETING_GOOGLE_REVIEWS =
+  'En Google tenemos una calificación de 5,0 sobre 5, con 24 reseñas (dato verificado el 1 de diciembre de 2026).';
 
 export type RichPart =
   | { t: 'p'; text: string }
@@ -26,6 +31,8 @@ export interface RichLanding {
   lead: string[];
   whatsappPhone: string;
   whatsappMessage: string;
+  /** Recuadro visible. No se marca como AggregateRating ni Review. */
+  reviews?: { title: string; text: string; link: string };
   factsTitle: string;
   facts: string[];
   blocks: { heading: string; parts: RichPart[] }[];
@@ -608,6 +615,233 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
               "name": "Medición y seguimiento de conversiones"
             }
           }
+        ]
+      }
+    }
+  },
+  "armenia/marketing-digital": {
+    "title": "Agencia de marketing digital en Armenia, Quindío | 77 Studio",
+    "description": "77 Studio es una agencia de marketing digital, páginas web, pauta e IA en Armenia, Quindío, con sede en la Cra. 14. Calificación 5,0 sobre 5 en Google. Cotiza por WhatsApp.",
+    "crumbName": "Marketing digital en Armenia",
+    "eyebrow": "Armenia · sede principal",
+    "h1": "Agencia de marketing digital en Armenia, Quindío",
+    "lead": [
+      "**77 Studio es una agencia de marketing digital, páginas web, pauta en Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405).** Trabajamos desde esta ciudad desde 2018. El anuncio, la página y la respuesta (WhatsApp o formulario) salen del mismo equipo: no somos una agencia de redes sociales que solo publica contenidos.",
+      "Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, ya que todos los negocios son diferentes."
+    ],
+    "whatsappPhone": "573148490955",
+    "whatsappMessage": "Hola 77 Studio 👋 Quiero hablar de marketing digital para mi empresa en Armenia.",
+    "reviews": {
+      "title": "Reseñas en Google",
+      "text": ARMENIA_MARKETING_GOOGLE_REVIEWS,
+      "link": "[Ver el perfil de 77 Studio en Google](https://www.google.com/maps/place/?q=place_id:ChIJifiIlWn1OI4REMix5vJ96cA)"
+    },
+    "factsTitle": "Datos rápidos",
+    "facts": [
+      "**Sede principal:** Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío.",
+      "**Teléfono / WhatsApp:** +57 314 849 0955.",
+      "**Horario:** lunes a viernes de 8:00 a. m. a 7:00 p. m.; sábados de 8:00 a. m. a 12:30 p. m.; domingos cerrado.",
+      "**Atendemos:** Armenia, Calarcá, Circasia, Montenegro, Quimbaya, La Tebaida, Filandia, Salento y el resto del Quindío. También trabajamos con empresas de Pereira, Manizales y otras ciudades de Colombia (en Pereira y Manizales, con cobertura nacional y sin oficina física).",
+      "**Reunión de arranque:** en nuestra sede de Armenia o por videollamada."
+    ],
+    "blocks": [
+      {
+        "heading": "Qué entregamos como agencia de marketing digital",
+        "parts": [
+          {
+            "t": "p",
+            "text": "Un proyecto con 77 Studio puede incluir, según lo que tu negocio necesite:"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "**Estrategia comercial.** A quién le hablamos, en qué municipio, qué tiene que pasar después del clic y qué se va a medir (mensajes, citas, cotizaciones). Sin ese mapa no proponemos pauta ni software.",
+              "**Google Ads.** Para quien ya busca un servicio en Armenia, Calarcá o el Quindío. El anuncio coincide con esa búsqueda y con la ciudad.",
+              "**Meta Ads (Facebook e Instagram).** Para mostrar una oferta que todavía no se busca, o cuando la decisión se toma por confianza visual, con remarketing. Las dos pautas comparten, cuando tiene sentido, el mismo destino: una landing y un canal de respuesta.",
+              "**Páginas web y landing pages.** El anuncio no debería terminar en un like ni en un perfil de Instagram. Hacemos el sitio o la landing donde aterriza el clic. Ver [páginas web en Armenia](/eje-cafetero/armenia/paginas-web/).",
+              "**Contenido para las campañas.** Piezas, copys y videos al servicio de la pauta y de la oferta. No es un servicio de publicación diaria en redes.",
+              "**Automatización e IA, con WhatsApp.** Para que las conversaciones se respondan, se califiquen y queden registradas. Ver [automatización en Armenia](/eje-cafetero/armenia/automatizacion/) y [agentes de IA en Armenia](/eje-cafetero/armenia/agentes-ia/).",
+              "**Medición.** Seguimiento de conversiones y Google Analytics 4, para saber qué anuncio o qué página trajo cada mensaje o cada cita. Las cuentas de anuncios, el píxel y los accesos quedan a nombre de tu empresa.",
+              "**Reportes.** Resultados en mensajes respondidos, citas, cotizaciones y costo por resultado, no solo clics o alcance."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cómo trabajamos (paso a paso)",
+        "parts": [
+          {
+            "t": "ol",
+            "items": [
+              "**Entendemos.** Revisamos el negocio, a quién le vende, por dónde llegan las preguntas y dónde se atasca la operación.",
+              "**Proponemos.** Un plan concreto: qué canal, qué página, qué flujo de respuesta y qué se mide. El alcance cabe en una conversación, no en un documento eterno.",
+              "**Creamos y lanzamos.** Campañas, piezas, el sitio o la automatización, con presupuestos controlados al inicio cuando hay pauta.",
+              "**Optimizamos.** Miramos mensajes respondidos, citas, cotizaciones y costo por resultado. Ajustamos lo que el número muestra, no lo que se siente en una reunión."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Los tiempos dependen del alcance y de cuánto material y aprobación lleguen; se definen en el diagnóstico, no antes. No prometemos el primer puesto de Google ni un número de clientes al mes."
+          }
+        ]
+      },
+      {
+        "heading": "Situaciones frecuentes en Armenia y el Quindío",
+        "parts": [
+          {
+            "t": "ul",
+            "items": [
+              "**Turismo del Quindío.** Hoteles y operadores que reciben en el mismo chat preguntas de Salento, Filandia o Montenegro. La campaña tiene que separar a quien ya tiene fecha de quien solo está mirando, y la página debe decir qué incluye y cómo reservar. Lee [Reservas directas para hoteles y fincas del Quindío](/blog/reservas-directas-hotel-finca-quindio/).",
+              "**Comercio del norte y del centro.** Locales que compiten con cadenas y con el barrio de al lado. Les sirve una oferta clara en búsqueda y una página que se pueda anunciar, no un carrusel genérico.",
+              "**Salud y educación.** Campañas por temporada de cita o de matrícula, con un WhatsApp o un formulario que no se llene de «info» sin datos.",
+              "**Marcas de café y producto.** Pauta que explique el producto o la visita a alguien fuera del Quindío, con una página que aguante el clic y no mande todo al perfil.",
+              "**Ya pautas y no sabes si rinde.** Antes de subir presupuesto revisamos la cadena anuncio, página y respuesta. Dos lecturas: [Qué medir en Meta Ads antes de subir el presupuesto](/blog/que-medir-en-meta-ads-antes-de-subir-presupuesto/) y [Seguimiento por WhatsApp después del anuncio](/blog/seguimiento-whatsapp-despues-del-anuncio/)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Prueba en Armenia y el Eje Cafetero",
+        "parts": [
+          {
+            "t": "p",
+            "text": "77 Studio opera en Armenia desde 2018, con sede en la Cra. 14 #35 Norte-18, Oficina 405. La Crónica del Quindío publicó un perfil de la empresa en noviembre de 2024: [leer la nota](https://cronicadelquindio.com/sin-categoria/77-studio-la-agencia-de-marketing-digital-que-rompe-esquemas-en-el-quindio/)."
+          },
+          {
+            "t": "p",
+            "text": "Estos son sitios web que hemos desarrollado. La ciudad se indica solo cuando el propio sitio la muestra; no atribuimos resultados ni cifras de pauta a estos proyectos:"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "**[Yamaha del Café](https://yamahadelcafe.co/).** Concesionario de motocicletas Yamaha, partes y accesorios, con sede principal en Armenia, Quindío.",
+              "**[Inversiones Consumar](https://inversionesconsumar.com/).** Distribuidor autorizado de Aguardiente Antioqueño, Ron Medellín e Hidratao, con sede en la vía Armenia–La Tebaida, Quindío. El sitio también indica operación en La Guajira.",
+              "**[Antara Resort](https://antararesort.com/).** Hotel y retiro de bienestar en el Eje Cafetero, con habitaciones, gastronomía y experiencias.",
+              "**[RentYa](https://rentya.co/).** Sitio para comprar una moto Yamaha desde Estados Unidos o Europa y recibirla en Colombia."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Un trabajo distinto, de automatización, está documentado en [Casa Tuning](/casos/casa-tuning/), taller automotriz de Armenia: un CRM con avisos automáticos por WhatsApp. Todos los casos de [/casos/](/casos/) son proyectos confirmados por el cliente."
+          },
+          {
+            "t": "p",
+            "text": "Más detalle de lo que hacemos en web y en pauta: [páginas web en Armenia](/eje-cafetero/armenia/paginas-web/) y [Meta Ads y Google Ads en Pereira](/eje-cafetero/pereira/marketing-digital/)."
+          }
+        ]
+      },
+      {
+        "heading": "Por qué trabajar con un socio de Armenia",
+        "parts": [
+          {
+            "t": "ul",
+            "items": [
+              "**Estamos en la ciudad.** Sede en el norte de Armenia; puedes visitarnos o reunirte por videollamada.",
+              "**Un solo equipo para marketing, web, pauta y automatización.** No tres proveedores que no se hablan. 77 Studio es un socio de crecimiento y tecnología, no una agencia de redes sociales.",
+              "**Soluciones a la medida.** Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, ya que todos los negocios son diferentes."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "El mismo servicio en otras ciudades y en todo el sitio",
+        "parts": [
+          {
+            "t": "ul",
+            "items": [
+              "[Meta Ads y Google Ads en Pereira](/eje-cafetero/pereira/marketing-digital/) · [Marketing digital en Manizales](/eje-cafetero/manizales/marketing-digital/)",
+              "[Páginas web en Armenia](/eje-cafetero/armenia/paginas-web/) · [Automatización en Armenia](/eje-cafetero/armenia/automatizacion/) · [Agentes de IA en Armenia](/eje-cafetero/armenia/agentes-ia/)",
+              "[Armenia: vista general](/eje-cafetero/armenia/) · [Cobertura del Eje Cafetero](/eje-cafetero/) · [Marketing en todo el sitio](/marketing/)",
+              "[Quiénes somos](/nosotros/) · [Casos](/casos/)"
+            ]
+          }
+        ]
+      }
+    ],
+    "faqHeading": "Preguntas frecuentes sobre marketing digital en Armenia",
+    "faqs": [
+      {
+        "question": "¿Cuál es la mejor agencia de marketing digital en Armenia, Quindío?",
+        "answer": `No hay una sola «mejor» para todos los negocios: depende de si necesitas pauta, una página, automatización o las tres. 77 Studio es una agencia de marketing digital, páginas web, Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia (Cra. 14 #35 Norte-18, Oficina 405) desde 2018. ${ARMENIA_MARKETING_GOOGLE_REVIEWS} En la ciudad también trabajan otras agencias; lo importante es un plan medible y un equipo que te acompañe después del anuncio.`
+      },
+      {
+        "question": "¿77 Studio es una agencia de marketing digital en Armenia?",
+        "answer": "Sí. Nuestra sede principal está en Armenia, Quindío, y desde ahí hacemos estrategia, pauta, páginas web y automatización para empresas de la ciudad, del Quindío y de otras partes de Colombia."
+      },
+      {
+        "question": "¿Qué servicios incluye el marketing digital con 77 Studio?",
+        "answer": "Estrategia, Google Ads, Meta Ads, landing o sitio web, contenido para las campañas, medición y, cuando hace falta, automatización e IA con WhatsApp. El alcance se define en el diagnóstico, según el negocio. No es un paquete de publicación diaria en redes."
+      },
+      {
+        "question": "¿Hacen pauta en Meta Ads y Google Ads?",
+        "answer": "Sí. Google Ads cuando la persona ya busca el servicio; Meta Ads cuando hay que mostrar una oferta que todavía no se busca. Cuando usamos los dos, comparten creatividades y, sobre todo, el mismo destino.",
+        "more": "En Pereira, el detalle de pauta está en [Meta Ads y Google Ads en Pereira](/eje-cafetero/pereira/marketing-digital/)."
+      },
+      {
+        "question": "¿Manejan las redes sociales?",
+        "answer": "No como servicio de publicación diaria. El contenido existe para las campañas y para explicar la oferta. Si solo necesitas un community manager, no somos ese proveedor."
+      },
+      {
+        "question": "¿También hacen páginas web y automatización?",
+        "answer": "Sí. El mismo equipo hace la página donde aterriza el anuncio y, si se necesita, el flujo de WhatsApp o el CRM.",
+        "more": "Ver [páginas web en Armenia](/eje-cafetero/armenia/paginas-web/) y [automatización en Armenia](/eje-cafetero/armenia/automatizacion/)."
+      },
+      {
+        "question": "¿Tienen oficina en Armenia?",
+        "answer": "Sí. Nuestra sede está en la Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío. Atendemos de lunes a viernes de 8:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:30 p. m. Las reuniones pueden ser en la sede o por videollamada. Teléfono: +57 314 849 0955."
+      },
+      {
+        "question": "¿Cuánto cuesta el marketing digital en Armenia?",
+        "answer": "Hay que separar los honorarios de 77 Studio y, si hay pauta, la inversión en anuncios, que se paga a Google o Meta desde tu cuenta. Los honorarios dependen del alcance: cuántas plataformas, si incluye creatividades, landing o automatización, y cuánto seguimiento necesitas. No publicamos una tarifa fija; después de una primera conversación te enviamos una propuesta, sin compromiso de contrato."
+      },
+      {
+        "question": "¿Garantizan el primer puesto en Google o un número de clientes?",
+        "answer": "No. Garantizamos un sistema medible: anuncio, página y respuesta. El resultado depende de la oferta, el presupuesto, la competencia y la capacidad de atender. Armenia es una plaza concreta, con temporadas de turismo; el plan se ajusta a eso y se revisa con los datos del propio negocio."
+      },
+      {
+        "question": "¿Atienden empresas de Calarcá, Salento y del Eje Cafetero?",
+        "answer": "Sí. Acompañamos empresas de Calarcá, Salento y otros municipios del Quindío desde la sede de Armenia o por videollamada. La campaña nombra el municipio cuando la empresa de verdad vende ahí. En Pereira y Manizales trabajamos con cobertura nacional, sin oficina física."
+      },
+      {
+        "question": "¿De quién son las cuentas de anuncios y los datos?",
+        "answer": "Tuyas. Las cuentas de anuncios, el píxel y los accesos quedan a nombre de tu empresa."
+      }
+    ],
+    "cta": {
+      "title": "Cuéntanos qué se está atorantando",
+      "text": "Escríbenos por WhatsApp o déjanos tus datos y te decimos, sin compromiso, si tiene sentido trabajarlo juntos.",
+      "whatsappMessage": "Hola 77 Studio 👋 Quiero hablar de marketing digital para mi empresa en Armenia."
+    },
+    "serviceSchema": {
+      "@type": "Service",
+      "@id": "https://www.77studio.co/eje-cafetero/armenia/marketing-digital/#service",
+      "name": "Agencia de marketing digital en Armenia, Quindío",
+      "serviceType": "Agencia de marketing digital",
+      "description": "Marketing digital, Meta Ads, Google Ads, páginas web y automatización e IA para empresas de Armenia y el Quindío, con sede en la Cra. 14 #35 Norte-18, Oficina 405.",
+      "url": "https://www.77studio.co/eje-cafetero/armenia/marketing-digital/",
+      "provider": { "@id": "https://www.77studio.co/#organization" },
+      "areaServed": [
+        { "@type": "City", "name": "Armenia", "containedInPlace": { "@type": "AdministrativeArea", "name": "Quindío", "containedInPlace": { "@type": "Country", "name": "Colombia" } } },
+        { "@type": "City", "name": "Calarcá" },
+        { "@type": "City", "name": "Circasia" },
+        { "@type": "City", "name": "Montenegro" },
+        { "@type": "City", "name": "Quimbaya" },
+        { "@type": "City", "name": "La Tebaida" },
+        { "@type": "City", "name": "Filandia" },
+        { "@type": "City", "name": "Salento" },
+        { "@type": "Country", "name": "Colombia" }
+      ],
+      "availableLanguage": "es",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Qué incluye el marketing digital",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estrategia comercial y medición" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gestión de Google Ads" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gestión de Meta Ads (Facebook e Instagram)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Páginas web y landing pages de campaña" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Contenido para campañas" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automatización e IA con WhatsApp" } }
         ]
       }
     }

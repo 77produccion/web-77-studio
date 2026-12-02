@@ -25,7 +25,7 @@ export const webTranslations = {
         { title: "Rediseño Web Integral", desc: "Modernización de estética anticuada, velocidad de carga y reestructuración de mensajes." },
         { title: "Funnels de Venta y Calificación", desc: "Flujos de navegación diseñados para guiar al usuario hacia la reserva o cotización." },
         { title: "Integraciones de CRM y WhatsApp", desc: "Conexión directa con tus herramientas de ventas, analítica y bases de datos." },
-        { title: "SEO Técnico & Rendimiento 100/100", desc: "Optimización estricta de Core Web Vitals para indexación destacada en Google." }
+        { title: "SEO técnico y rendimiento", desc: "Optimización estricta de Core Web Vitals para indexación destacada en Google." }
       ]
     },
     pillars: {
@@ -63,7 +63,7 @@ export const webTranslations = {
         { title: "Full Website Redesigns", desc: "Modernizing outdated aesthetics, fixing slow load times, and restructuring conversion copy." },
         { title: "Lead Funnels & Workflows", desc: "Frictionless user flows structured to guide high-intent prospects toward booking a call." },
         { title: "CRM & WhatsApp Integrations", desc: "Direct connections to your sales pipeline, analytics stack, and customer databases." },
-        { title: "Technical SEO & 100/100 Lighthouse", desc: "Strict Core Web Vitals optimization to rank higher on Google search results." }
+        { title: "Technical SEO and page speed", desc: "Strict Core Web Vitals optimization to rank higher on Google search results." }
       ]
     },
     pillars: {

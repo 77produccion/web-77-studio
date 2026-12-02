@@ -69,8 +69,8 @@ const t = getWebTranslations(currentLang);
           <span class="font-ibm-plex-mono text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold">Rendimiento</span>
           <Gauge class="w-3.5 h-3.5 text-emerald-600" />
         </div>
-        <div class="font-sora text-xl sm:text-2xl font-bold text-background-13 my-0.5">100/100</div>
-        <div class="font-inter-tight text-[11px] sm:text-xs text-emerald-600 font-medium">Google Lighthouse Score</div>
+        <p class="font-sora text-base sm:text-lg font-semibold leading-snug text-background-13 my-1">{currentLang === 'en' ? 'Speed is checked before launch.' : 'La velocidad se revisa antes de publicar.'}</p>
+        <p class="font-inter-tight text-[11px] sm:text-xs text-emerald-600 font-medium">{currentLang === 'en' ? 'Lighthouse and Core Web Vitals on delivery.' : 'Lighthouse y Core Web Vitals en la entrega.'}</p>
       </div>
 
       <!-- Card 2: Tiempo de Carga -->
@@ -79,8 +79,8 @@ const t = getWebTranslations(currentLang);
           <span class="font-ibm-plex-mono text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold">Tiempo de Carga</span>
           <Zap class="w-3.5 h-3.5 text-blue-600" />
         </div>
-        <div class="font-sora text-xl sm:text-2xl font-bold text-background-13 my-0.5">&lt; 0.6s</div>
-        <div class="font-inter-tight text-[11px] sm:text-xs text-blue-600 font-medium">Time to Interactive (TTI)</div>
+        <p class="font-sora text-base sm:text-lg font-semibold leading-snug text-background-13 my-1">{currentLang === 'en' ? 'The page opens light.' : 'La página abre ligera.'}</p>
+        <p class="font-inter-tight text-[11px] sm:text-xs text-blue-600 font-medium">{currentLang === 'en' ? 'Without the weight of a bloated template.' : 'Sin el peso de una plantilla saturada.'}</p>
       </div>
 
       <!-- Card 3: Mobile UX -->
@@ -99,8 +99,8 @@ const t = getWebTranslations(currentLang);
           <span class="font-ibm-plex-mono text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold">Conversión CRO</span>
           <CheckCircle2 class="w-3.5 h-3.5 text-amber-500" />
         </div>
-        <div class="font-sora text-xl sm:text-2xl font-bold text-background-13 my-0.5">+210%</div>
-        <div class="font-inter-tight text-[11px] sm:text-xs text-amber-600 font-medium">Captura Dual de Contacto</div>
+        <p class="font-sora text-base sm:text-lg font-semibold leading-snug text-background-13 my-1">{currentLang === 'en' ? 'Two ways to get in touch.' : 'Dos caminos para escribir.'}</p>
+        <p class="font-inter-tight text-[11px] sm:text-xs text-amber-600 font-medium">{currentLang === 'en' ? 'WhatsApp and a form on the same page.' : 'WhatsApp y formulario en la misma página.'}</p>
       </div>
 
       <!-- Card 5: Arquitectura Moderna -->
