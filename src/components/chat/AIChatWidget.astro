@@ -6,6 +6,8 @@ import { uiTranslations, type SupportedLocale } from '@/lib/i18n/ui';
 
 interface Props {
   whatsappContext?: WhatsAppContext;
+  /** Número del botón de WhatsApp directo solo para esta página (dígitos). */
+  whatsappPhone?: string;
   apiEndpoint?: string;
   lang?: SupportedLocale;
 }
@@ -13,11 +15,12 @@ interface Props {
 const currentLang = (Astro.props.lang || (Astro.currentLocale as SupportedLocale) || 'es') as SupportedLocale;
 const {
   whatsappContext = 'home',
+  whatsappPhone,
   apiEndpoint = '/api/chat/'
 } = Astro.props;
 
 const t = uiTranslations[currentLang].chat;
-const fallbackWhatsAppUrl = getWhatsAppUrl(whatsappContext, undefined, currentLang);
+const fallbackWhatsAppUrl = getWhatsAppUrl(whatsappContext, whatsappPhone, currentLang);
 ---
 
 <div class="ai-chat-widget" id="aiChatWidget" data-api-endpoint={apiEndpoint} data-whatsapp-url={fallbackWhatsAppUrl} data-context={whatsappContext} data-lang={currentLang}>

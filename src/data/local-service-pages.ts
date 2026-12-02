@@ -1,4 +1,26 @@
 import type { ServiceCityPage } from '@/data/local-coverage';
+import { RICH_LANDINGS } from '@/data/rich-landings';
+
+/**
+ * Landings con copia ampliada: título, descripción, H1, respuesta rápida y FAQ salen de
+ * src/data/rich-landings.ts. LocalCoverageView las dibuja con su propio cuerpo.
+ */
+function richEntry(city: ServiceCityPage['city'], service: ServiceCityPage['service'], keywords: string[]): ServiceCityPage {
+  const rich = RICH_LANDINGS[`${city}/${service}`];
+  return {
+    city,
+    service,
+    title: rich.title,
+    description: rich.description,
+    keywords,
+    h1: rich.h1,
+    lead: rich.lead,
+    sections: [],
+    situations: [],
+    faqs: rich.faqs,
+    whatsappMessage: rich.whatsappMessage,
+  };
+}
 
 const price =
   'No hay una tarifa publicada. El precio sale del alcance: una landing no es lo mismo que pauta más seguimiento, ni un flujo simple es lo mismo que un agente con varias herramientas. Lo conversamos al inicio, sin compromiso de contrato.';
@@ -143,99 +165,17 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
     ],
     whatsappMessage: 'Hola 77 Studio 👋 Quiero un agente de IA o un chatbot para mi empresa en Armenia.',
   },
-  {
-    city: 'armenia',
-    service: 'paginas-web',
-    title: 'Diseño de páginas web en Armenia | 77 Studio',
-    description:
-      'Páginas web y landing pages para empresas de Armenia y el Quindío. Rápidas, claras y con WhatsApp. Se hacen desde la sede de 77 Studio.',
-    keywords: [
+  richEntry('armenia', 'paginas-web', [
       'diseño de páginas web en Armenia',
       'creación de sitios web Armenia',
       'landing page Quindío',
-    ],
-    h1: 'Diseño de páginas web en Armenia',
-    lead: [
-      'Una empresa de Armenia que manda a sus clientes al perfil de Instagram les está pidiendo que adivinen el servicio, el municipio y el precio de escribir. La página tiene que decirlo en el primer pantallazo y dejar un camino obvio a WhatsApp.',
-      'Diseñamos y desarrollamos esos sitios desde la sede del norte de la ciudad. Priorizamos que carguen rápido en el celular, porque así llega tanto el residente como el viajero que busca hotel en Salento desde la carretera.',
-    ],
-    sections: [
-      {
-        heading: 'Qué incluye un sitio pensado para esta plaza',
-        paragraphs: [
-          'Una portada que diga a quién se atiende —Armenia, Calarcá, el circuito cafetero o más lejos—, las páginas de servicio justas y los datos reales: dirección si tienen local, y el teléfono. Nada de sedes inventadas ni testimonios de relleno.',
-          'Si hay pauta, la landing de la campaña es distinta de la página institucional. Una habla de una oferta; la otra explica la empresa. Mezclarlas hace que el anuncio rebote.',
-        ],
-      },
-      {
-        heading: 'Cómo se construye',
-        paragraphs: [
-          'Trabajamos con una base estática y rápida, la misma lógica con la que está hecha esta web. Se puede conectar el formulario, WhatsApp y la medición sin un montón de plugins que frenan el sitio. El texto lo afinamos con quien conoce el negocio: no inventamos premios ni cifras.',
-        ],
-      },
-    ],
-    situations: [
-      { title: 'El negocio solo tiene Instagram', text: 'Hace falta una URL que se pueda anunciar y que Google entienda. El perfil se queda como canal, no como única vitrina.' },
-      { title: 'El sitio carga lento', text: 'En turismo, la persona compara tres hoteles en el bus. El que tarda, pierde. Recortamos peso y dejamos el mensaje arriba.' },
-      { title: 'Varios municipios', text: 'Una finca en Montenegro o un hotel en Filandia administrados desde Armenia necesitan decir las dos cosas: dónde está la operación y desde dónde se administra.' },
-      { title: 'Landing de una campaña', text: 'Una sola oferta, una prueba clara y un botón. Sirve para una matrícula, una temporada o un servicio nuevo.' },
-    ],
-    faqs: [
-      { question: '¿Hacen páginas web para empresas de Armenia?', answer: 'Sí. Sitios institucionales y landing pages, con foco en claridad, velocidad y contacto por WhatsApp.' },
-      { question: '¿Puedo editar el sitio después?', answer: 'El alcance de edición se acuerda. Hay proyectos que quedan en nuestras manos y otros donde el equipo de la empresa actualiza textos. No lo dejamos implícito.' },
-      { question: '¿La página posiciona sola en Google?', answer: 'Una buena base técnica ayuda. Posicionar “agencia” o “hotel en Salento” también depende del contenido, de los enlaces y de la competencia. No prometemos el primer lugar.' },
-      { question: '¿Incluye tienda en línea?', answer: 'Si la venta es un catálogo simple con WhatsApp, sí cabe. Un comercio con inventario complejo es otro proyecto y lo decimos antes de empezar.' },
-      { question: '¿Cuánto cuesta una página en Armenia?', answer: price },
-    ],
-    whatsappMessage: 'Hola 77 Studio 👋 Quiero una página web para mi empresa en Armenia.',
-  },
-  {
-    city: 'pereira',
-    service: 'marketing-digital',
-    title: 'Agencia de marketing digital en Pereira | 77 Studio',
-    description:
-      'Meta Ads y Google Ads para empresas de Pereira, Dosquebradas y La Virginia. Sede en Armenia, cobertura nacional y medición en cada cuenta.',
-    keywords: [
+  ]),
+  richEntry('pereira', 'marketing-digital', [
       'agencia de marketing digital en Pereira',
       'Google Ads Pereira',
       'pauta Meta Ads Dosquebradas',
       'agencia de marketing Pereira',
-    ],
-    h1: 'Agencia de marketing digital en Pereira',
-    lead: [
-      'Pereira tiene más competencia en los anuncios que un municipio pequeño. Una clínica, una universidad o un distribuidor no ganan por publicar más: ganan cuando la búsqueda correcta cae en una página clara y el mensaje no se pierde.',
-      'La sede de 77 Studio está en Armenia y la cobertura es nacional. En Pereira llevamos la cuenta con reuniones presenciales y videollamada. Cubrimos el área metropolitana —Pereira, Dosquebradas y La Virginia—, Santa Rosa de Cabal y Cartago cuando la empresa de verdad vende ahí.',
-    ],
-    sections: [
-      {
-        heading: 'Búsqueda y descubrimiento',
-        paragraphs: [
-          'En servicios con intención (salud, educación, repuestos, software, abogados) empezamos por Google. La persona ya escribió lo que quiere. El anuncio tiene que coincidir con esa frase y con la ciudad, incluida Dosquebradas si el consultorio queda allá.',
-          'Meta entra cuando hay que mostrar una oferta que la gente aún no busca, o cuando el ticket se decide por confianza visual. Las dos pautas comparten creatividades y, sobre todo, el mismo destino: una landing y un canal de respuesta.',
-        ],
-      },
-      {
-        heading: 'Por qué la pauta se ve cara',
-        paragraphs: [
-          'Casi siempre el anuncio sí trae mensajes y el cuello está después: nadie responde en la hora, la página no dice precios de referencia ni sedes, o el vendedor no tiene el dato. Antes de subir presupuesto miramos esa cadena. Si no, Pereira se siente “muy competido” cuando el problema es interno.',
-        ],
-      },
-    ],
-    situations: [
-      { title: 'Clínicas y laboratorios', text: 'Campañas por servicio y por sede, con agenda. Un anuncio de “salud integral” en toda el área metropolitana suele traer curiosos.' },
-      { title: 'Distribuidores', text: 'Búsqueda de quien ya compra el producto y un seguimiento de la cotización para que no se quede en el WhatsApp del vendedor de Dosquebradas.' },
-      { title: 'Educación', text: 'Picos de inscripción. La campaña se enciende antes, no el día en que abren matrículas y el chat ya colapsó.' },
-      { title: 'Hoteles de paso', text: 'Quien vuela a Matecaña o va a Santa Rosa busca la noche anterior. Importa aparecer en esa búsqueda y mostrar cómo reservar.' },
-    ],
-    faqs: [
-      { question: '¿Tienen oficina en Pereira?', answer: 'Nuestra sede está en Armenia y atendemos empresas de Pereira con reuniones presenciales y trabajo remoto. El teléfono es +57 314 849 0955.' },
-      { question: '¿La campaña puede incluir Dosquebradas?', answer: 'Sí, si operas allá. Nombrar el municipio en el anuncio y en la página evita que el clic se sienta engañado.' },
-      { question: '¿Garantizan clientes?', answer: 'No. Garantizamos un sistema medible: anuncio, página y respuesta. El resultado depende de la oferta, el presupuesto y la capacidad de atender.' },
-      { question: '¿Hacen solo el diseño de las piezas?', answer: 'Podemos hacer las piezas dentro de la campaña. Piezas sueltas, sin medio ni destino, no son el servicio.' },
-      { question: '¿Cuánto cuesta?', answer: price },
-    ],
-    whatsappMessage: 'Hola 77 Studio 👋 Quiero hablar de marketing digital para mi empresa en Pereira.',
-  },
+  ]),
   {
     city: 'pereira',
     service: 'automatizacion',
