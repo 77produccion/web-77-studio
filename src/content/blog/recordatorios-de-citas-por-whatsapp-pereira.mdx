@@ -1,0 +1,115 @@
+---
+title: "¿Cómo reducir las citas perdidas en un consultorio de Pereira con recordatorios por WhatsApp?"
+description: "Un recordatorio por WhatsApp ayuda a que el paciente llegue o avise a tiempo. Qué enviar y cuándo, qué pide WhatsApp, cuánto cuesta en Colombia y qué datos cuidar."
+pubDate: 2026-12-04
+author: "77 Studio"
+heroImage: "/img/blog/recordatorios-de-citas-por-whatsapp-pereira.webp"
+heroImageAlt: "Calendario de escritorio con un día marcado en un círculo terracota, globo de conversación de papel verde salvia, reloj despertador crema, celular con la pantalla apagada y un estetoscopio sobre una mesa de madera clara"
+draft: false
+pillar: crm-whatsapp
+objective: captar
+tags:
+  - WhatsApp Business
+  - recordatorios de citas
+  - automatización
+  - salud
+  - Pereira
+  - Dosquebradas
+  - Eje Cafetero
+---
+
+Con un flujo sencillo: confirmar la cita apenas se agenda, recordarla uno o dos días antes con botones para confirmar o reprogramar, y pasarle a una persona los casos que no responden. Los recordatorios por mensaje de texto sí mejoran la asistencia según la evidencia médica disponible, y WhatsApp permite automatizarlos con plantillas de "utilidad", siempre que el paciente haya aceptado recibir mensajes. Lo que más cuidado pide en un consultorio de Pereira o Dosquebradas no es la tecnología: es no meter datos de salud en el mensaje y tener claro cuánto cuesta cada envío, porque las tarifas de WhatsApp para Colombia suben el 1 de enero de 2027.
+
+Si tu agenda hoy depende de que la recepcionista llame uno por uno el día anterior, este artículo es para ti.
+
+## ¿De verdad sirven los recordatorios para que el paciente llegue?
+
+Sí, aunque no hacen milagros. La revisión Cochrane más citada sobre el tema, ["Mobile phone messaging reminders for attendance at healthcare appointments"](https://pubmed.ncbi.nlm.nih.gov/24310741/) (2013), reunió 8 ensayos controlados con 6.615 participantes. Encontró que los recordatorios por mensaje de texto mejoraron la asistencia frente a no enviar nada: en promedio, 78,6 % de asistencia con mensajes contra 67,8 % sin recordatorio. También encontró que el mensaje funcionó parecido a una llamada (80,3 %) y que, en dos de los estudios, costó menos por asistencia lograda.
+
+Dos matices honestos:
+
+- Los autores califican la evidencia como de calidad baja a moderada y los estudios eran muy distintos entre sí.
+- Esos estudios usaron SMS, no WhatsApp. Es razonable pensar que un mensaje por WhatsApp cumple la misma función, pero esa revisión no lo midió.
+
+La conclusión práctica: el recordatorio no reemplaza una buena agenda, pero deja de depender de que alguien tenga tiempo de llamar a todos.
+
+## ¿Qué mensajes conviene enviar y en qué momento?
+
+No hace falta bombardear al paciente. Con tres o cuatro mensajes bien ubicados se cubre casi todo:
+
+| Momento | Qué dice el mensaje | Para qué sirve |
+|---|---|---|
+| Al agendar | Fecha, hora y sede (por ejemplo, Pereira o Dosquebradas) | Que el paciente tenga el dato por escrito y detecte errores de una vez |
+| Uno o dos días antes | Recordatorio con botones: "Confirmo", "Necesito cambiarla" | Liberar el espacio a tiempo si no puede venir |
+| El mismo día, si aplica | Indicaciones prácticas: llegar 10 minutos antes, traer la orden o el documento | Evitar que llegue y no lo puedan atender |
+| Si no asistió | Invitación a reprogramar | Recuperar la cita en vez de perder al paciente |
+
+El paso que más se olvida es el de "Necesito cambiarla". Si el paciente avisa con un día de anticipación, tu equipo puede ofrecerle ese espacio a otra persona. Si nunca le diste una forma fácil de avisar, simplemente no llega.
+
+Y lo que no responde nadie no debería quedarse en el aire: el flujo puede dejar una lista de citas sin confirmar para que la recepción llame solo a esas, no a toda la agenda.
+
+## ¿Qué pide WhatsApp para enviar recordatorios automáticos?
+
+Si quieres que los mensajes salgan solos desde tu sistema de agenda, se usa la plataforma de WhatsApp Business (la API), no el celular de la recepción. Ahí hay tres reglas que conviene entender:
+
+- **Plantillas aprobadas.** Según la [documentación de Meta](https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates/), las plantillas son el único tipo de mensaje que se puede enviar cuando el paciente no te ha escrito en las últimas 24 horas. Un recordatorio de cita casi siempre cae en ese caso.
+- **Categoría de utilidad, sin publicidad.** Un recordatorio es un mensaje de [utilidad](https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates/utility-templates/), es decir, informativo y ligado a algo que el paciente pidió. Meta advierte que si una plantilla de utilidad lleva contenido de marketing, la recategoriza automáticamente como marketing. Traducido: no aproveches el recordatorio para anunciar la promoción de blanqueamiento.
+- **Permiso del paciente.** Desde la actualización de su política de noviembre de 2024, Meta exige [obtener el consentimiento](https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in/) antes de escribirle a alguien: la persona debe haber dado su número y aceptado recibir mensajes de tu negocio, con el nombre del negocio claro. Puede ser en el formulario de la web, en persona o en papel. Meta también recomienda explicar cómo dejar de recibir los mensajes y respetar esa decisión.
+
+Cuando el paciente responde, se abre una ventana de 24 horas en la que tu equipo (o el flujo) puede contestarle con mensajes normales, sin plantilla.
+
+## ¿Cuánto cuesta enviar recordatorios por WhatsApp en Colombia?
+
+Depende del volumen, y no te vamos a dar una cifra inventada. Lo que sí dice la [página oficial de precios de Meta](https://developers.facebook.com/docs/whatsapp/pricing/), consultada hoy:
+
+| Punto | Qué dice Meta |
+|---|---|
+| Cómo cobra | Por mensaje entregado, desde el 1 de julio de 2025. Lo que el paciente te escribe no se cobra |
+| De qué depende la tarifa | De la categoría del mensaje (utilidad, marketing, servicio...) y del país del número que lo recibe. Colombia tiene tarifa propia |
+| Mensajes de utilidad dentro de la ventana de 24 horas | Fueron gratuitos desde julio de 2025, pero Meta volvió a cobrarlos desde el 1 de octubre de 2026 |
+| Mensajes de servicio (respuestas normales) | Los primeros 1.000 de cada mes por número de WhatsApp no se cobran |
+| Lo que viene | Desde el 1 de enero de 2027 suben las tarifas de utilidad, autenticación y servicio para Colombia |
+| Moneda | Meta publica tarifas en pesos colombianos (COP) desde abril de 2026 |
+
+Para hacer la cuenta, multiplica las citas del mes por los mensajes que envías por cita y revisa la tabla de tarifas vigente en esa misma página. A eso súmale el costo del proveedor o del sistema que conecta tu agenda con WhatsApp, que varía según quién lo implemente. Y compáralo con lo que hoy te cuesta un espacio vacío en la agenda: esa es la cifra que solo tú conoces.
+
+## ¿Qué datos de salud no deberían ir en el mensaje?
+
+Aquí está el error más fácil de cometer. La [Ley 1581 de 2012](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html) clasifica los datos relativos a la salud como datos sensibles (artículo 5) y prohíbe tratarlos sin autorización explícita del titular, salvo las excepciones de la ley (artículo 6). Además, cualquier tratamiento de datos personales requiere autorización previa e informada que se pueda consultar después (artículo 9).
+
+Lo práctico, sin que esto sea asesoría legal:
+
+- El recordatorio debe decir lo mínimo: nombre, fecha, hora y sede. No el diagnóstico, ni el tipo de examen, ni el nombre del tratamiento.
+- Un celular puede verlo otra persona en la familia o en el trabajo. Escribe el mensaje pensando en eso.
+- Deja registro de cómo y cuándo el paciente aceptó los mensajes, y revisa tu política de tratamiento de datos con tu asesor jurídico antes de arrancar.
+
+## ¿Qué no debería hacer el flujo automático?
+
+Un recordatorio no es un consultorio virtual. El flujo confirma, recuerda y reprograma. No interpreta exámenes, no da indicaciones clínicas por su cuenta y no maneja urgencias: si alguien escribe algo que suena a urgencia, el mensaje debe salir del bot y llegar a una persona de inmediato, con la línea de atención correcta.
+
+Si estás pensando en ir más allá y poner un asistente con IA a responder preguntas, primero lee [cuándo basta una automatización y cuándo vale la pena un agente de IA](/blog/automatizacion-vs-agente-ia-que-necesita-tu-empresa/). Para recordatorios, casi siempre basta lo primero.
+
+## ¿Cómo se vería en un consultorio con sedes en Pereira y Dosquebradas?
+
+*Ejemplo hipotético.* Un consultorio odontológico atiende en Pereira y en Dosquebradas. Hoy la recepcionista agenda por WhatsApp desde un celular y llama la tarde anterior a confirmar. Cuando hay mucha agenda, no alcanza a llamar a todos.
+
+Con el flujo:
+
+1. Al agendar, el sistema guarda la sede como un dato más y envía la confirmación con la dirección de esa sede.
+2. Un día antes sale el recordatorio con dos botones. Quien confirma, queda confirmado. Quien pide cambio, cae en una lista para que la recepción le ofrezca otro horario.
+3. A media tarde, la recepcionista ve solo las citas que nadie confirmó y llama a esas.
+4. Al final de la semana hay un conteo de confirmadas, reprogramadas y no asistidas por sede, en vez de una sensación.
+
+Nada de esto requiere cambiar todo el software del consultorio. Si ya tienen agenda o CRM, se conecta; si no, conviene empezar por tener los datos ordenados, como explicamos en [qué CRM necesita un negocio que vende por WhatsApp](/blog/crm-para-vender-por-whatsapp-armenia/).
+
+## ¿Por dónde empezar esta semana?
+
+1. Cuenta cuántas citas se perdieron el último mes sin aviso. Si no lo sabes, empieza a anotarlo hoy.
+2. Revisa si tu formulario de agenda (web, papel o recepción) pide permiso para escribirle al paciente por WhatsApp, con el nombre de tu negocio.
+3. Escribe el texto de tus tres mensajes: confirmación, recordatorio y reprogramación. Sin datos de salud ni promociones.
+4. Define quién atiende las respuestas y qué pasa con las urgencias.
+5. Calcula cuántos mensajes al mes enviarías y revisa la tarifa vigente de Meta para Colombia, teniendo en cuenta el cambio de enero de 2027.
+
+Si quieres que lo armemos contigo, en 77 Studio hacemos [automatización de agendas y recordatorios para empresas de Pereira y Dosquebradas](/eje-cafetero/pereira/automatizacion/), y puedes ver un flujo parecido en operación en el caso de [Casa Tuning](/casos/casa-tuning/), un taller en Armenia donde el cliente recibe un WhatsApp cuando entra su carro, en cada cambio de estado y cuando está listo. Más detalles en [IA y automatización](/ia-automatizacion/). Escríbenos al [+57 314 849 0955](tel:+573148490955) o desde [Contacto](/contacto/).
+
+*Fuentes: Gurol-Urganci I. y otros, ["Mobile phone messaging reminders for attendance at healthcare appointments"](https://pubmed.ncbi.nlm.nih.gov/24310741/), Cochrane Database of Systematic Reviews, 2013; Meta para desarrolladores, ["Pricing on the WhatsApp Business Platform"](https://developers.facebook.com/docs/whatsapp/pricing/), ["Template fundamentals"](https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates/), ["Utility templates"](https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates/utility-templates/) y ["Get opt-in for WhatsApp"](https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in/); [Ley 1581 de 2012](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html), Secretaría del Senado. Consultadas el 4 de diciembre de 2026. El consultorio de Pereira y Dosquebradas es un ejemplo hipotético y no corresponde a un cliente real.*
