@@ -7,6 +7,9 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ---
 ## [Unreleased] - 2026-12-02
 
+### Fixed
+- **Formulario de contacto (`ContactForm.astro`, `src/pages/api/contact.ts`, `src/lib/contact-lead.ts`)**: el envío deja de simularse. `POST /api/contact/` valida los campos, ignora el honeypot `fax_number` y manda el lead por Resend a `gerencia@77studio.co` (o a `CONTACT_TO_EMAIL`) con la página de origen y los UTM/`gclid` si vienen. Hacen falta `RESEND_API_KEY` y `CONTACT_FROM_EMAIL` en Vercel; sin ellas la respuesta es un error y no un éxito falso. El aviso de recibido, `form_submit` y `generate_lead` con `method: 'form'` salen solo si el servidor responde `{ ok: true }`. Si falla, el formulario ofrece correo y WhatsApp. `click_whatsapp`, `click_email`, `chat_message_submit` y el `generate_lead` de WhatsApp y del chat siguen igual. Un `mailto:` sigue emitiendo `click_email`.
+
 ### Changed
 - **Landing de marketing digital en Armenia (`src/data/rich-landings.ts`, `src/data/local-service-pages.ts`, `src/components/local/LocalCoverageView.astro`)**: la URL `/eje-cafetero/armenia/marketing-digital/` usa la copia ampliada (respuesta rápida, reseñas de Google en texto visible, prueba con clientes, 11 FAQ y FAQPage). El WhatsApp de esa página, y el de las otras landings con `whatsappPhone`, sale por `wa.me/573148490955`. No hay `AggregateRating`.
 - **Cifras sin respaldo (`HeroWeb`, `WebPainPointsSection`, `WebSolutionsGrid`, `WebProcessSection`, `PPCComparisonSection`, `CapabilitiesGrid`, `HeroProductos`, `src/lib/i18n/pages/web`)**: las frases de `/web/`, `/en/web/`, `/marketing/`, `/en/marketing/` y `/productos-digitales/` (y su versión en inglés) dejan de citar Lighthouse 100/100, tiempos, porcentajes de conversión, churn y CSAT que no tenían fuente. Cada tarjeta queda con una frase, sin contador en cero.

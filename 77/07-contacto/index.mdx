@@ -120,7 +120,21 @@ Card blanca limpia (`rounded-[20px] border border-stroke-2/60 p-6 md:p-8 shadow-
 
 ---
 
-## 5. Script de Inyección de Origen (CRO)
+## 5. Entrega real del formulario
+
+`#lead-contact-form` hace `POST` a `/api/contact/` en español y en inglés, en la portada, contacto, marketing, web, IA, productos digitales y nosotros. El servidor exige nombre, correo, teléfono y servicio, descarta el honeypot `fax_number` y envía un correo de texto a `gerencia@77studio.co`. El correo incluye empresa, mensaje, idioma, página de origen (`origin_page` y URL) y, si existen, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `gclid`, `gbraid`, `wbraid` y `fbclid`.
+
+El navegador muestra el éxito y emite `77:lead-success` —y con eso `form_submit` y `generate_lead` con `method: 'form'`— solo cuando la respuesta es `{ ok: true }`. Un fallo deja el botón activo y muestra correo (`mailto:gerencia@77studio.co`, evento `click_email`) y WhatsApp.
+
+Variables de servidor, sin valor por defecto para el secreto:
+
+- `RESEND_API_KEY`
+- `CONTACT_FROM_EMAIL` (remitente verificado en Resend, por ejemplo `77 Studio <notificaciones@77studio.co>`)
+- `CONTACT_TO_EMAIL` (opcional; por defecto `gerencia@77studio.co`)
+
+`PUBLIC_API_URL` no recibe este formulario: en el repo no hay credenciales ni contrato de ese CRM. El chat sigue en `/api/chat/` y no se usa para los leads.
+
+## 6. Script de Inyección de Origen (CRO)
 
 ```javascript
 document.addEventListener('DOMContentLoaded', () => {
