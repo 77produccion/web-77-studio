@@ -139,6 +139,15 @@ PUBLIC_WHATSAPP_NUMBER=12029337792
 # Endpoint de API en Dokploy para envío de formularios / CRM
 PUBLIC_API_URL=https://api.77.studio/v1/leads
 
+# Formulario comercial (/api/contact/). No uses PUBLIC_API_URL para esto:
+# el sitio no tiene credenciales de ese CRM. El correo sale por Resend.
+# RESEND_API_KEY y CONTACT_FROM_EMAIL son obligatorias en Vercel (Production y Preview).
+# CONTACT_FROM_EMAIL tiene que ser un remitente del dominio verificado en Resend.
+# CONTACT_TO_EMAIL es opcional; si falta, el destino es gerencia@77studio.co.
+RESEND_API_KEY=
+CONTACT_FROM_EMAIL=77 Studio <notificaciones@77studio.co>
+CONTACT_TO_EMAIL=gerencia@77studio.co
+
 # Medición y publicidad
 # GA4 solo se carga en el build de producción y en www.77studio.co o 77studio.co.
 # PUBLIC_GA4_MEASUREMENT_ID es opcional: si falta, se usa G-8DCJ7P4HBB.
