@@ -5,6 +5,14 @@ Todos los cambios notables en este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
+## [Unreleased] - 2026-12-21
+
+### Added
+- **Marketing para hoteles en el Quindío (`/marketing-para-hoteles-quindio/`)**: landing de SEO/AEO para hoteles boutique, fincas turísticas y glampings. Respuesta directa con la entidad 77 Studio SAS, Armenia, Quindío, sistema en cuatro piezas, WhatsApp con IA (fechas, tarifas, cómo llegar, políticas, calendario, PSE y paso a humano), visibilidad en IA sin prometer recomendaciones, testimonio público de Bio Habitat Hotel (sin cifras) y 8 FAQ. JSON-LD con `Service`, `FAQPage` y `BreadcrumbList`. El `Organization` de esta página lleva `legalName` 77 Studio SAS y no incluye `AggregateRating`. WhatsApp y teléfono solo en +57 314 849 0955. Entra al sitemap por la integración de Astro. `llms.txt` describe la página y `llms-full.txt` incluye sus FAQ.
+
+### Changed
+- **Enlazado interno**: el bloque de turismo de `/eje-cafetero/armenia/`, `/marketing/` y `/agentes-ia-whatsapp-colombia/` enlazan la landing de hoteles. El post `/blog/reservas-directas-hotel-finca-quindio/` también, y su `title` y `description` quedan más concretos para el resultado de búsqueda. El slug no cambia.
+
 ## [Unreleased] - 2026-12-02
 
 ### Changed

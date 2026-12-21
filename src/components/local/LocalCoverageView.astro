@@ -129,7 +129,7 @@ const showHours = !rich && (kind === 'hub' || city?.hasOffice);
             {city.sectors.map((sector) => (
               <div class="rounded-[20px] border border-stroke-2 bg-white p-5">
                 <h3 class="font-sora text-lg font-semibold text-background-13/90">{sector.title}</h3>
-                <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{sector.text}</p>
+                <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70" set:html={inlineMd(sector.text)} />
               </div>
             ))}
           </div>
