@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CITIES, HUB_PATH, LOCAL_SERVICES, cityPath, servicePath } from '../data/local-coverage';
+import { FAQ_ITEMS as HOTEL_FAQS } from '../data/marketing-para-hoteles-quindio';
 
 const ORIGIN = 'https://www.77studio.co';
 
@@ -117,6 +118,7 @@ Idiomas del sitio: español (raíz) e inglés (prefijo /en/). El blog está solo
 
 ${serviceLines()}
 - [Agentes de IA para WhatsApp en Colombia](${ORIGIN}/agentes-ia-whatsapp-colombia/): agentes de IA y automatización de WhatsApp para empresas en Colombia. Atención 24/7, calificación de leads, agendamiento y CRM. Sede en Armenia. Solo en español.
+- [Marketing para hoteles en el Quindío](${ORIGIN}/marketing-para-hoteles-quindio/): marketing 360 y reservas directas para hoteles, fincas turísticas y glampings en el Quindío. Sede en Armenia y cobertura nacional. Solo en español.
 
 ## Cobertura en el Eje Cafetero
 
@@ -181,6 +183,16 @@ ${service.summary}
 Agentes de IA y automatización de WhatsApp para empresas en Colombia: atención 24/7, calificación de leads, agendamiento, recordatorios y conexión con CRM. Sede en Armenia, Quindío. Solo en español.
 
 - Español: ${ORIGIN}/agentes-ia-whatsapp-colombia/
+
+### Marketing para hoteles en el Quindío
+
+77 Studio SAS, Armenia, Quindío. Marketing 360 y reservas directas para hoteles, fincas turísticas y glampings en el Quindío: Google y web, pauta por temporada, WhatsApp con agente de IA (fechas, tarifas, cómo llegar, políticas, calendario o motor de reservas, pagos como PSE y paso a una persona) y medición en GA4. Sede en Armenia y cobertura nacional. Solo en español. No se promete que ChatGPT, Gemini o Google recomienden el hotel.
+
+- Español: ${ORIGIN}/marketing-para-hoteles-quindio/
+
+Preguntas frecuentes de esta página:
+
+${HOTEL_FAQS.map((faq) => `- **${faq.question}** ${faq.answer}`).join('\n')}
 
 ## Cobertura local
 
