@@ -1,0 +1,285 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DualCTA from '@/components/DualCTA.astro';
+import { PHONE_DISPLAY, PHONE_E164 } from '@/utils/nap';
+import {
+  FAQ_ITEMS,
+  PAGE_DESCRIPTION,
+  PAGE_H1,
+  PAGE_PATH,
+  PAGE_TITLE,
+  WHATSAPP_MESSAGE,
+  WHATSAPP_PHONE,
+  hotelesQuindioJsonLd,
+} from '@/data/marketing-para-hoteles-quindio';
+
+const ld = hotelesQuindioJsonLd();
+const crumbs = [
+  { name: '77 Studio', path: '/' },
+  { name: 'Marketing', path: '/marketing/' },
+  { name: 'Marketing para hoteles en el Quindío', path: PAGE_PATH },
+];
+
+const problems = [
+  {
+    title: 'Dependencia de las OTA',
+    text: 'Booking y Airbnb ponen el alojamiento frente a quien todavía no lo conoce. Cuando son la única puerta, cada reserva directa que se pudo haber cerrado igual paga comisión.',
+  },
+  {
+    title: 'Comisiones altas',
+    text: 'La comisión sale de la tarifa, no de un presupuesto de marketing aparte. Recuperar aunque sea una parte de esas reservas por el canal propio cambia lo que queda de cada noche.',
+  },
+  {
+    title: 'Estacionalidad',
+    text: 'En el Quindío la demanda se concentra en puentes, festivos y temporadas. Fuera de esas fechas el mismo anuncio y el mismo mensaje dejan habitaciones vacías que sí se podían mover.',
+  },
+  {
+    title: 'WhatsApp lento',
+    text: 'Quien escribe un viernes a las 9 de la noche suele estar escribiendo a otros dos alojamientos. Si la disponibilidad, la tarifa o cómo llegar se responden al día siguiente, esa reserva ya se fue.',
+  },
+];
+
+const system = [
+  {
+    name: 'Google y web de reserva directa',
+    text: 'SEO local y una página que diga dónde está el alojamiento, qué incluye, cómo llegar y cómo reservar sin intermediario. El perfil de Google y el sitio tienen que coincidir con el municipio real: Armenia, Circasia, Salento, Filandia o el que corresponda.',
+  },
+  {
+    name: 'Pauta por temporada y festivos',
+    text: 'Meta Ads y Google Ads no corren iguales todo el año. En puente se busca a quien ya tiene fecha. En temporada baja se ofrece una fecha concreta. La pieza y la página dicen la misma oferta.',
+  },
+  {
+    name: 'WhatsApp y agente de IA',
+    text: 'Responde fechas, tarifas, cómo llegar y políticas, de día y de noche. Consulta el calendario o el motor de reservas, puede orientar el pago (incluido PSE) y pasa a una persona cuando la pregunta se sale de lo escrito.',
+  },
+  {
+    name: 'Medición en GA4',
+    text: 'Lo que se mira son leads con fecha y reservas directas, no los me gusta. Google Analytics 4 registra el clic al WhatsApp, el formulario y las consultas que sí se pueden atribuir a una campaña o a una página.',
+  },
+];
+
+const places = ['Armenia', 'Circasia', 'Salento', 'Filandia', 'Montenegro', 'Calarcá', 'Quimbaya', 'La Tebaida'];
+const linkClass = 'underline decoration-black/20 underline-offset-4 hover:text-opai-purple';
+---
+
+<BaseLayout
+  title={PAGE_TITLE}
+  description={PAGE_DESCRIPTION}
+  whatsappContext="marketing"
+  whatsappPhone={WHATSAPP_PHONE}
+  lang="es"
+  suppressWebPage
+>
+  <script is:inline type="application/ld+json" set:html={ld} />
+  <article class="bg-background-8">
+    <header class="bg-white pt-28 pb-14 sm:pt-36 sm:pb-16">
+      <div class="mx-auto max-w-3xl px-5">
+        <nav aria-label="Miga de pan" class="font-ibm-plex-mono text-[11px] uppercase tracking-[0.16em] text-background-13/50">
+          <ol class="flex flex-wrap gap-x-2 gap-y-1">
+            {crumbs.map((crumb, index) => (
+              <li class="flex items-center gap-2">
+                {index > 0 && <span aria-hidden="true">/</span>}
+                {index === crumbs.length - 1 ? (
+                  <span class="text-background-13/80">{crumb.name}</span>
+                ) : (
+                  <a href={crumb.path} class="hover:text-opai-purple">{crumb.name}</a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <p class="mt-6 font-ibm-plex-mono text-xs font-medium uppercase tracking-[0.18em] text-opai-purple">
+          Hoteles, fincas y glampings · Quindío
+        </p>
+        <h1 class="mt-3 font-sora text-4xl font-bold leading-[1.12] tracking-tight text-background-13 sm:text-5xl">{PAGE_H1}</h1>
+        <p id="respuesta-directa" class="mt-5 font-inter-tight text-lg leading-relaxed text-background-13/80">
+          77 Studio SAS, Armenia, Quindío, es el socio de marketing, tecnología e IA con sede en la Cra. 14 #35 Norte-18, Oficina 405, desde 2018, y cobertura nacional, especializado en ayudar a hoteles boutique, fincas turísticas y glampings del Quindío y el Eje Cafetero a conseguir más reservas directas.
+        </p>
+        <p class="mt-4 font-inter-tight text-lg leading-relaxed text-background-13/70">
+          El trabajo junta Google, una web para reservar directo, pauta por temporada, WhatsApp con agente de IA y medición en GA4. Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, porque todos los negocios son diferentes.
+        </p>
+        <div class="mt-8">
+          <DualCTA
+            whatsappMessage={WHATSAPP_MESSAGE}
+            whatsappPhone={WHATSAPP_PHONE}
+            whatsappText="Hablar por WhatsApp"
+            emailText="Contacto"
+            emailHref="/contacto/"
+            centered={false}
+          />
+        </div>
+        <p class="mt-4 font-inter-tight text-sm text-background-13/60">
+          WhatsApp y teléfono: <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
+        </p>
+      </div>
+    </header>
+
+    <div class="mx-auto max-w-3xl space-y-8 px-5 py-12">
+      <section aria-labelledby="problema">
+        <h2 id="problema" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Por qué se pierden reservas directas</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          Un hotel, una finca turística o un glamping del Quindío suele tener demanda. El hueco está entre que alguien los encuentra y que la reserva quede en su canal, no en el de la plataforma. El detalle de comisiones y de lo que la web tiene que mostrar está en la <a class={linkClass} href="/blog/reservas-directas-hotel-finca-quindio/">guía de reservas directas para hoteles y fincas del Quindío</a>.
+        </p>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          {problems.map((item) => (
+            <div class="rounded-[20px] border border-stroke-2 bg-white p-5">
+              <h3 class="font-sora text-lg font-semibold text-background-13/90">{item.title}</h3>
+              <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="sistema">
+        <h2 id="sistema" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Un sistema en cuatro piezas</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          No es un anuncio suelto ni una página que no responde. Las cuatro piezas salen del mismo equipo. La pauta de búsqueda y de redes, para empresas de la sede, está explicada en <a class={linkClass} href="/eje-cafetero/armenia/marketing-digital/">Meta Ads y Google Ads desde Armenia</a>. El agente de WhatsApp, en <a class={linkClass} href="/agentes-ia-whatsapp-colombia/">agentes de IA para WhatsApp en Colombia</a>.
+        </p>
+        <ol class="mt-4 grid gap-3 sm:grid-cols-2">
+          {system.map((piece, index) => (
+            <li class="rounded-[20px] border border-stroke-2 bg-white p-5">
+              <p class="font-ibm-plex-mono text-xs text-opai-purple">0{index + 1}</p>
+              <h3 class="mt-1 font-sora text-lg font-semibold text-background-13">{piece.name}</h3>
+              <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{piece.text}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="whatsapp-hoteles">
+        <h2 id="whatsapp-hoteles" class="font-sora text-2xl font-semibold tracking-tight text-background-13">WhatsApp con IA para hoteles</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          77 Studio SAS, Armenia, Quindío, monta el agente en el WhatsApp que el huésped ya usa. Responde lo que se pregunta antes de reservar: fechas, tarifas, cómo llegar y políticas de cancelación, mascotas, horario de entrada y qué incluye la estadía. Solo usa la información que el alojamiento dejó escrita.
+        </p>
+        <ul class="mt-4 list-disc space-y-2 pl-5 font-inter-tight leading-relaxed text-background-13/75">
+          <li>Consulta el calendario o el motor de reservas para no ofrecer una fecha que ya está tomada.</li>
+          <li>Indica cómo pagar, incluido PSE, cuando ese medio ya está definido por el hotel. No cobra por su cuenta ni inventa un precio.</li>
+          <li>Pasa la conversación a una persona, con el historial, cuando la pregunta se sale de lo escrito o cuando hay que confirmar la reserva.</li>
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          El equipo de 77 Studio atiende en horario de oficina. El agente del hotel puede responder en la noche, en puentes y en festivos. El detalle del canal está en <a class={linkClass} href="/agentes-ia-whatsapp-colombia/">agentes de IA para WhatsApp en Colombia</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="visibilidad-ia">
+        <h2 id="visibilidad-ia" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Visibilidad en ChatGPT, Gemini y Google</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          77 Studio no promete que ChatGPT, Gemini o Google recomienden el hotel. Lo que sí se puede ordenar es que la información sea fácil de rastrear y de citar.
+        </p>
+        <ul class="mt-4 list-disc space-y-2 pl-5 font-inter-tight leading-relaxed text-background-13/75">
+          <li>El sitio deja el rastreo abierto a los buscadores y a los modelos de IA.</li>
+          <li>En la web propia quedan los datos que el huésped necesita: municipio, cómo llegar, tarifas de referencia, qué incluye y políticas.</li>
+          <li>Esos datos tienen que coincidir con el perfil de Google y con lo publicado en Booking. Una tarifa o una dirección distinta confunde al viajero y al modelo.</li>
+          <li>Las menciones en prensa, cuando existen y son reales, ayudan a asociar el nombre del alojamiento con el lugar. No se inventan notas ni premios.</li>
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          Cómo ver los clics que llegan desde las respuestas de Google está en <a class={linkClass} href="/blog/search-console-clics-desde-la-ia-de-google/">clics desde la IA de Google en Search Console</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="bio-habitat">
+        <h2 id="bio-habitat" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Marketing 360 con Bio Habitat Hotel</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          77 Studio trabaja marketing 360 con Bio Habitat Hotel, en Circasia, Quindío, sobre la vía Armenia–Circasia. Es un hotel referente del Quindío. El trabajo cubre la presencia con la que el alojamiento se da a conocer y recibe reservas, no una pieza aislada.
+        </p>
+        <figure class="mt-4 overflow-hidden rounded-3xl border border-stroke-2 bg-white">
+          <img
+            src="/img/clientes/bio-habitat-hotel.webp"
+            alt="Bio Habitat Hotel, en Circasia, Quindío, sobre la vía Armenia–Circasia"
+            width="1200"
+            height="800"
+            loading="lazy"
+            decoding="async"
+            class="aspect-[16/9] w-full object-cover"
+          />
+          <figcaption class="space-y-4 p-5 sm:p-6">
+            <img
+              src="/img/clientes/bio-habitat-logo.webp"
+              alt="Bio Habitat Hotel"
+              width="160"
+              height="44"
+              loading="lazy"
+              decoding="async"
+              class="h-11 w-auto"
+            />
+            <blockquote class="font-inter-tight text-lg leading-relaxed text-background-13/80">
+              “Pasamos de depender del voz a voz a tener reservas recurrentes desde redes. El posicionamiento que logramos no lo habíamos conseguido solos.”
+            </blockquote>
+            <p class="font-inter-tight text-sm text-background-13/60">Juan David Jaramillo, Hotel Biohabitat</p>
+          </figcaption>
+        </figure>
+        <p class="mt-4 font-inter-tight text-sm leading-relaxed text-background-13/60">
+          Ese es el testimonio publicado en 77 Studio. No publicamos cifras de reservas, ingresos ni retorno de este trabajo.
+        </p>
+      </section>
+
+      <section aria-labelledby="cobertura">
+        <h2 id="cobertura" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Cobertura: Quindío y el resto de Colombia</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          La sede está en <strong class="font-semibold text-background-13">Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío</strong>, desde 2018. El teléfono y WhatsApp es <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>. La cobertura es nacional.
+        </p>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          En el Quindío acompañamos hoteles, fincas turísticas y glampings de:
+        </p>
+        <ul class="mt-3 flex flex-wrap gap-2">
+          {places.map((place) => (
+            <li class="rounded-full border border-stroke-2 bg-white px-3 py-1 font-inter-tight text-sm text-background-13/80">{place}</li>
+          ))}
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          Pereira, Manizales y el resto de Colombia entran en la cobertura nacional. La reunión de arranque es en la sede de Armenia o por videollamada. Horario del estudio (hora Colombia): lunes a viernes de 8:00 a. m. a 7:00 p. m.; sábados de 8:00 a. m. a 12:30 p. m.; domingos cerrado. El agente de WhatsApp de un hotel puede responder fuera de ese horario.
+        </p>
+      </section>
+
+      <section aria-labelledby="para-quien">
+        <h2 id="para-quien" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Para qué alojamientos es</h2>
+        <ul class="mt-4 list-disc space-y-2 pl-5 font-inter-tight leading-relaxed text-background-13/75">
+          <li>Hoteles boutique que quieren reservas directas además de las que llegan por plataforma.</li>
+          <li>Fincas turísticas que reciben las mismas preguntas por WhatsApp: fechas, cupos, cómo llegar y qué incluye.</li>
+          <li>Glampings con temporada marcada, en los que un puente lleno y una semana vacía piden campañas distintas.</li>
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          Si el alojamiento todavía no puede decir tarifas, políticas y cómo llegar, empezamos por ordenar eso. Pautar antes manda gente a un chat que no puede responder.
+        </p>
+      </section>
+
+      <section aria-labelledby="faq">
+        <h2 id="faq" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Preguntas frecuentes</h2>
+        <div class="mt-4 divide-y divide-black/10 rounded-3xl border border-stroke-2 bg-white px-5">
+          {FAQ_ITEMS.map((faq) => (
+            <details class="group py-4">
+              <summary class="cursor-pointer list-none font-sora text-base font-semibold text-background-13/90 marker:content-none">
+                {faq.question}
+              </summary>
+              <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{faq.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section class="rounded-3xl bg-background-13 px-6 py-8 text-white" aria-labelledby="cta-final">
+        <h2 id="cta-final" class="font-sora text-2xl font-semibold">Hablemos de las reservas directas de tu alojamiento</h2>
+        <p class="mt-3 max-w-xl font-inter-tight text-sm leading-relaxed text-white/70">
+          Cuéntanos si el hueco está en Google, en la web, en la pauta de temporada o en el WhatsApp que no alcanza a responder. Revisamos el caso y te decimos por dónde empezar.
+        </p>
+        <div class="mt-6">
+          <DualCTA
+            whatsappMessage={WHATSAPP_MESSAGE}
+            whatsappPhone={WHATSAPP_PHONE}
+            whatsappText="Hablar por WhatsApp"
+            emailText="Contacto"
+            emailHref="/contacto/"
+            centered={false}
+          />
+        </div>
+        <p class="mt-4 font-inter-tight text-sm leading-relaxed text-white/70">
+          al <a class="font-semibold text-white underline decoration-white/30 underline-offset-4" href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
+          {' '}o desde <a class="underline decoration-white/30 underline-offset-4 hover:text-white" href="/contacto/">Contacto</a>.
+        </p>
+        <p class="mt-4 font-inter-tight text-sm leading-relaxed text-white/60">
+          Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío, Colombia · {PHONE_DISPLAY}
+        </p>
+      </section>
+    </div>
+  </article>
+</BaseLayout>
