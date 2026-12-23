@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CITIES, HUB_PATH, LOCAL_SERVICES, cityPath, servicePath } from '../data/local-coverage';
 import { FAQ_ITEMS as HOTEL_FAQS } from '../data/marketing-para-hoteles-quindio';
+import { NICHE_LANDINGS } from '../data/niche-landings';
 
 const ORIGIN = 'https://www.77studio.co';
 
@@ -119,6 +120,7 @@ Idiomas del sitio: español (raíz) e inglés (prefijo /en/). El blog está solo
 ${serviceLines()}
 - [Agentes de IA para WhatsApp en Colombia](${ORIGIN}/agentes-ia-whatsapp-colombia/): agentes de IA y automatización de WhatsApp para empresas en Colombia. Atención 24/7, calificación de leads, agendamiento y CRM. Sede en Armenia. Solo en español.
 - [Marketing para hoteles en el Quindío](${ORIGIN}/marketing-para-hoteles-quindio/): marketing 360 y reservas directas para hoteles, fincas turísticas y glampings en el Quindío. Sede en Armenia y cobertura nacional. Solo en español.
+${NICHE_LANDINGS.map((niche) => `- [${niche.crumbName}](${ORIGIN}${niche.path}): ${niche.llmsSummary}`).join('\n')}
 
 ## Cobertura en el Eje Cafetero
 
@@ -193,6 +195,18 @@ Agentes de IA y automatización de WhatsApp para empresas en Colombia: atención
 Preguntas frecuentes de esta página:
 
 ${HOTEL_FAQS.map((faq) => `- **${faq.question}** ${faq.answer}`).join('\n')}
+
+${NICHE_LANDINGS.map(
+  (niche) => `### ${niche.crumbName}
+
+${niche.llmsSummary}
+
+- Español: ${ORIGIN}${niche.path}
+
+Preguntas frecuentes de esta página:
+
+${niche.faqs.map((faq) => `- **${faq.question}** ${faq.answer}`).join('\n')}`
+).join('\n\n')}
 
 ## Cobertura local
 
