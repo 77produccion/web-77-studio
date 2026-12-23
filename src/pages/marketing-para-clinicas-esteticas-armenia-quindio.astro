@@ -1,0 +1,8 @@
+---
+import NicheLandingView from '@/components/local/NicheLanding.astro';
+import { getNicheLanding } from '@/data/niche-landings';
+
+const niche = getNicheLanding('marketing-para-clinicas-esteticas-armenia-quindio');
+---
+
+<NicheLandingView niche={niche} />
