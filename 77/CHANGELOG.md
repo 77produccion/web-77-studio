@@ -5,6 +5,14 @@ Todos los cambios notables en este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
+## [Unreleased] - 2026-12-23
+
+### Added
+- **Landings SEO de nichos 1 a 16**: 16 páginas indexables, cada una con canonical propio, respuesta directa con 77 Studio SAS, Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405, desde 2018) y cobertura nacional, sistema en cuatro piezas, visibilidad en IA, 7 FAQ y JSON-LD `Service`, `FAQPage` y `BreadcrumbList`. WhatsApp y teléfono solo en +57 314 849 0955. Sin `AggregateRating`, sin LinkedIn y sin cifras inventadas. El nicho automotriz enlaza `/casos/casa-tuning/` sin precios, contratos, placas ni datos privados. No se publica el caso de Bio Habitat. Rutas: `/marketing-para-medicos-armenia-quindio/`, `/marketing-para-odontologos-armenia-quindio/`, `/marketing-para-inmobiliarias-armenia-quindio/`, `/marketing-para-constructoras-armenia-quindio/`, `/marketing-para-restaurantes-armenia-quindio/`, `/marketing-para-arquitectos-armenia-quindio/`, `/marketing-para-ingenieros-armenia-quindio/`, `/marketing-para-clinicas-esteticas-armenia-quindio/`, `/marketing-para-abogados-armenia-quindio/`, `/marketing-para-talleres-automotriz-armenia-quindio/`, `/marketing-para-energia-solar-quindio/`, `/marketing-para-veterinarias-armenia-quindio/`, `/marketing-para-colegios-academias-armenia-quindio/`, `/marketing-para-distribuidoras-b2b-armenia-quindio/`, `/marketing-para-opticas-laboratorios-armenia-quindio/`, `/marketing-para-cafes-fincas-cafeteras-quindio/`. Entran al sitemap por la integración de Astro. `llms.txt` y `llms-full.txt` las describen.
+
+### Changed
+- **Enlazado interno**: `/eje-cafetero/armenia/`, `/marketing/` y `/agentes-ia-whatsapp-colombia/` enlazan las 16 landings nuevas y la de hoteles.
+
 ## [Unreleased] - 2026-12-21
 
 ### Added
