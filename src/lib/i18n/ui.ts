@@ -66,7 +66,7 @@ export const uiTranslations = {
       serviceSelectPlaceholder: 'Selecciona un área de interés...',
       servicesOptions: [
         { value: 'marketing', label: 'Marketing Digital & Meta/Google Ads' },
-        { value: 'web', label: 'Desarrollo Web & Landing Pages (Astro)' },
+        { value: 'web', label: 'Desarrollo Web & Landing Pages' },
         { value: 'ia-automatizacion', label: 'IA + Automatización de Procesos / CRM' },
         { value: 'productos-digitales', label: 'Productos Digitales / Software / SaaS' },
         { value: 'integral', label: 'Solución Integral (Varios Servicios)' }
