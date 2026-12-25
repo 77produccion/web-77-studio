@@ -76,11 +76,6 @@ export function getWhatsAppUrl(
   const message = formatWhatsAppMessage(rawMessage);
   const text = encodeURIComponent(message);
 
-  // Las landings que fijan el +57 usan wa.me. El resto del sitio sigue en api.whatsapp.com.
-  if (phone && cleanPhone === '573148490955') {
-    return `https://wa.me/${cleanPhone}?text=${text}`;
-  }
-
-  return `https://api.whatsapp.com/send?phone=${cleanPhone}&text=${text}`;
+  return `https://wa.me/${cleanPhone}?text=${text}`;
 }
 

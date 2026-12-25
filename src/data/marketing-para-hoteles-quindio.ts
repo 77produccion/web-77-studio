@@ -5,7 +5,7 @@
  * No hay AggregateRating ni un nodo Hotel para Bio Habitat.
  */
 
-import { PHONE_E164, POSTAL_ADDRESS } from '@/utils/nap';
+import { PHONE_E164, PHONE_WHATSAPP, POSTAL_ADDRESS } from '@/utils/nap';
 
 export const PAGE_PATH = '/marketing-para-hoteles-quindio/';
 export const PAGE_URL = 'https://www.77studio.co/marketing-para-hoteles-quindio/';
@@ -14,7 +14,7 @@ export const PAGE_DESCRIPTION =
   'Marketing para hoteles, fincas turísticas y glampings en el Quindío para aumentar reservas directas. Sede en Armenia y cobertura nacional. 77 Studio.';
 export const PAGE_H1 = 'Marketing para hoteles en el Quindío: más reservas directas, menos comisión';
 
-export const WHATSAPP_PHONE = '573148490955';
+export const WHATSAPP_PHONE = PHONE_WHATSAPP;
 export const WHATSAPP_MESSAGE =
   'Hola 77 Studio 👋 Tengo un hotel, finca o glamping en el Quindío y quiero más reservas directas.';
 

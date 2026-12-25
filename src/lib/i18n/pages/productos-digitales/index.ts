@@ -13,7 +13,7 @@ export const productosTranslations = {
       headlineHighlight: "la construimos.",
       subheadline: "Convertimos necesidades operativas e ideas de negocio en productos digitales rápidos, seguros y escalables, diseñados alrededor de tus procesos reales.",
       whatsappBtn: "Cuéntanos qué quieres construir",
-      emailBtn: "Enviar requerimientos por email"
+      emailBtn: "Abrir el formulario"
     },
     capabilities: {
       badge: "Capacidades de Desarrollo",
@@ -38,7 +38,7 @@ export const productosTranslations = {
       headlineHighlight: "we build it.",
       subheadline: "We transform complex operational workflows and business ideas into robust, scalable, and beautifully designed digital products centered around real user needs.",
       whatsappBtn: "Tell Us What You Want to Build",
-      emailBtn: "Submit Requirements via Email"
+      emailBtn: "Open the contact form"
     },
     capabilities: {
       badge: "Engineering Capabilities",

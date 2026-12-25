@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DualCTA from '@/components/DualCTA.astro';
-import { PHONE_DISPLAY, PHONE_E164 } from '@/utils/nap';
+import { PHONE_DISPLAY, PHONE_E164, PHONE_WHATSAPP, PHONE_WHATSAPP_DISPLAY } from '@/utils/nap';
 import { nicheJsonLd } from '@/data/niche-landings/schema';
 import { WHATSAPP_PHONE, type NicheLanding } from '@/data/niche-landings/types';
 import { inlineMd } from '@/utils/inline-md';
@@ -67,7 +67,9 @@ const linkClass = 'underline decoration-black/20 underline-offset-4 hover:text-o
           />
         </div>
         <p class="mt-4 font-inter-tight text-sm text-background-13/60">
-          WhatsApp y teléfono: <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
+          WhatsApp (Sofía): <a class={`${linkClass} font-semibold`} href={`https://wa.me/${PHONE_WHATSAPP}`} target="_blank" rel="noopener noreferrer">{PHONE_WHATSAPP_DISPLAY}</a>
+          {' · '}
+          Teléfono: <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
         </p>
       </div>
     </header>
@@ -148,7 +150,7 @@ const linkClass = 'underline decoration-black/20 underline-offset-4 hover:text-o
       <section aria-labelledby="cobertura">
         <h2 id="cobertura" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Cobertura: Quindío y el resto de Colombia</h2>
         <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
-          La sede está en <strong class="font-semibold text-background-13">Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío</strong>, desde 2018. El teléfono y WhatsApp es <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>. La cobertura es nacional.
+          La sede está en <strong class="font-semibold text-background-13">Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío</strong>, desde 2018. El teléfono es <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a> y el WhatsApp de Sofía es <a class={`${linkClass} font-semibold`} href={`https://wa.me/${PHONE_WHATSAPP}`} target="_blank" rel="noopener noreferrer">{PHONE_WHATSAPP_DISPLAY}</a>. La cobertura es nacional.
         </p>
         <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">{niche.coverageLead}</p>
         <ul class="mt-3 flex flex-wrap gap-2">

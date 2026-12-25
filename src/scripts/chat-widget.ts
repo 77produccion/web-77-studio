@@ -47,7 +47,7 @@ export function init77ChatWidget() {
   widgetEl.dataset.initialized = 'true';
 
   const apiEndpoint = widgetEl.dataset.apiEndpoint || '/api/chat/';
-  const whatsappUrl = widgetEl.dataset.whatsappUrl || `https://api.whatsapp.com/send?phone=${WHATSAPP_CONFIG.defaultPhone}`;
+  const whatsappUrl = widgetEl.dataset.whatsappUrl || `https://wa.me/${WHATSAPP_CONFIG.defaultPhone}`;
 
   const chatTriggerBtn = document.getElementById('chatTriggerBtn');
   const chatWindow = document.getElementById('chatWindow');

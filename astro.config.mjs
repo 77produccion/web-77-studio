@@ -53,6 +53,23 @@ function criticalCss() {
           const next = await beasties.process(html);
           if (next !== html) await writeFile(file, next);
         }
+        const astroDir = join(clientRoot, '_astro');
+        const cssOnDisk = new Set(
+          existsSync(astroDir)
+            ? (await readdir(astroDir)).filter((name) => name.endsWith('.css'))
+            : [],
+        );
+        /** @type {string[]} */
+        const missingCss = [];
+        for (const file of await walkHtml(clientRoot)) {
+          const html = await readFile(file, 'utf8');
+          for (const match of html.matchAll(/\/_astro\/([^"'\\\s>]+\.css)/g)) {
+            if (!cssOnDisk.has(match[1])) missingCss.push(`${file}: ${match[1]}`);
+          }
+        }
+        if (missingCss.length > 0) {
+          throw new Error(`HTML references missing CSS assets:\n${missingCss.join('\n')}`);
+        }
       },
     },
   };
@@ -130,6 +147,19 @@ export default defineConfig({
     }
   },
   vite: {
-    plugins: [/** @type {any} */ (tailwindcss())]
+    plugins: [/** @type {any} */ (tailwindcss())],
+    build: {
+      rollupOptions: {
+        output: {
+          assetFileNames: (assetInfo) => {
+            const name = assetInfo.names?.[0] ?? assetInfo.name ?? '';
+            if (typeof name === 'string' && name.endsWith('.css')) {
+              return '_astro/site.[hash][extname]';
+            }
+            return '_astro/[name].[hash][extname]';
+          },
+        },
+      },
+    },
   }
 });

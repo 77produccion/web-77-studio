@@ -11,6 +11,7 @@ interface Props {
 const currentLang = (Astro.props.lang || (Astro.currentLocale as SupportedLocale) || 'es') as SupportedLocale;
 const { originPage = 'home', className = '' } = Astro.props;
 const t = uiTranslations[currentLang].contactForm;
+const phoneRequired = currentLang !== 'en';
 ---
 
 <div class={`rounded-[24px] border border-black/10 bg-white p-7 sm:p-9 shadow-sm ${className}`}>
@@ -78,13 +79,13 @@ const t = uiTranslations[currentLang].contactForm;
 
       <div>
         <label for="contact-phone" class="block font-ibm-plex-mono text-xs font-medium text-background-13 mb-1.5">
-          {t.phoneLabel} <span class="text-opai-purple">*</span>
+          {t.phoneLabel} {phoneRequired && <span class="text-opai-purple">*</span>}
         </label>
         <input
           type="tel"
           id="contact-phone"
           name="phone"
-          required
+          required={phoneRequired}
           placeholder={t.phonePlaceholder}
           class="w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-sm text-background-13 font-inter-tight placeholder:text-background-13/40 focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all"
         />
@@ -145,7 +146,7 @@ const t = uiTranslations[currentLang].contactForm;
     <p class="font-inter-tight text-[11px] text-background-13/50 text-center">
       {t.privacyNote}{' '}
       <a href="/politica-de-privacidad/" class="underline decoration-black/20 underline-offset-2 hover:text-background-13">
-        {currentLang === 'en' ? 'Privacy policy' : 'Política de privacidad'}
+        {currentLang === 'en' ? 'Privacy policy (ES)' : 'Política de privacidad'}
       </a>
     </p>
 

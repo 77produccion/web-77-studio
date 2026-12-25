@@ -33,7 +33,7 @@ export const DEFAULT_SEO: SEOMetadata = {
     "Digital Studio",
     "Creative Partner",
     "Marketing Digital Colombia USA",
-    "Desarrollo Web Astro",
+    "Desarrollo Web",
     "Automatización de Procesos",
     "Inteligencia Artificial para Empresas",
     "SaaS y Productos Digitales"

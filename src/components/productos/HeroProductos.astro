@@ -51,6 +51,9 @@ const t = getProductosTranslations(currentLang);
     <div data-opai-animate data-delay="0.4" class="mt-14 relative mx-auto max-w-5xl" id="saas-mockup-container">
       <div class="relative rounded-[28px] border border-black/10 bg-white p-3 sm:p-5 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.08)] backdrop-blur-xl">
         
+        <p class="mb-3 px-3 font-ibm-plex-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-opai-purple">
+          {currentLang === 'en' ? 'Sample view · demonstrative mockup' : 'Vista de ejemplo · maqueta demostrativa'}
+        </p>
         <!-- App Window Header -->
         <div class="flex items-center justify-between border-b border-black/5 pb-3 px-3">
           <div class="flex items-center gap-2">
@@ -61,7 +64,7 @@ const t = getProductosTranslations(currentLang);
           </div>
           <div class="flex items-center gap-2 font-ibm-plex-mono text-xs">
             <span class="inline-block h-2 w-2 rounded-full bg-emerald-500 animate-ping"></span>
-            <span class="text-background-13/80 font-semibold">Producción v2.4 (Active)</span>
+            <span class="text-background-13/80 font-semibold">{currentLang === 'en' ? 'Production v2.4 (Active)' : 'Producción v2.4 (Active)'}</span>
           </div>
         </div>
 

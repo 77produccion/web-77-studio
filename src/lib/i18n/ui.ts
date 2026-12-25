@@ -29,7 +29,7 @@ export const uiTranslations = {
       presence: 'Armenia, Colombia · Miami, USA · Remoto Global',
       serviceLinks: [
         { label: 'Marketing Digital & Ads', href: '/marketing/' },
-        { label: 'Desarrollo Web Astro', href: '/web/' },
+        { label: 'Desarrollo Web', href: '/web/' },
         { label: 'IA + Automatización', href: '/ia-automatizacion/' },
         { label: 'Productos Digitales (SaaS)', href: '/productos-digitales/' },
       ],
@@ -144,18 +144,18 @@ export const uiTranslations = {
       presence: 'Armenia, Colombia · Miami, USA · Global Remote',
       serviceLinks: [
         { label: 'Digital Marketing & Ads', href: '/en/marketing/' },
-        { label: 'Astro Web Development', href: '/en/web/' },
+        { label: 'Web Development', href: '/en/web/' },
         { label: 'AI + Automation', href: '/en/ia-automatizacion/' },
         { label: 'Digital Products (SaaS)', href: '/en/productos-digitales/' },
       ],
       companyLinks: [
         { label: 'About Us', href: '/en/nosotros/' },
-        { label: 'Blog', href: '/blog/' },
-        { label: 'Case Studies', href: '/en/#casos' },
+        { label: 'Blog (ES)', href: '/blog/' },
+        { label: 'Case Studies', href: '/en/#casos-de-exito' },
         { label: '4-Step Methodology', href: '/en/#proceso' },
         { label: 'Contact & Diagnostic', href: '/en/contacto/' },
-        { label: 'Coffee Axis', href: '/eje-cafetero/' },
-        { label: 'Privacy policy', href: '/politica-de-privacidad/' },
+        { label: 'Coffee Axis (ES)', href: '/eje-cafetero/' },
+        { label: 'Privacy policy (ES)', href: '/politica-de-privacidad/' },
       ]
     },
     cta: {
@@ -175,8 +175,8 @@ export const uiTranslations = {
       companyPlaceholder: 'e.g. Acme Corp',
       emailLabel: 'Work Email',
       emailPlaceholder: 'michael@company.com',
-      phoneLabel: 'Phone / WhatsApp',
-      phonePlaceholder: '+57 300 123 4567',
+      phoneLabel: 'Phone / WhatsApp (optional)',
+      phonePlaceholder: '+1 (555) 123-4567',
       serviceLabel: 'What service or solution are you primarily looking for?',
       serviceSelectPlaceholder: 'Select an area of interest...',
       servicesOptions: [

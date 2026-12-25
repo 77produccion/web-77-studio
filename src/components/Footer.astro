@@ -1,7 +1,7 @@
 ---
 // src/components/Footer.astro
 import { uiTranslations, type SupportedLocale } from '@/lib/i18n/ui';
-import { ADDRESS_LINE, PHONE_DISPLAY, PHONE_E164, SOCIAL_PROFILES, STREET_ADDRESS } from '@/utils/nap';
+import { ADDRESS_LINE, BUSINESS_NAME_US, EMAIL, PHONE_DISPLAY, PHONE_E164, SOCIAL_PROFILES, STREET_ADDRESS } from '@/utils/nap';
 
 interface Props {
   lang?: SupportedLocale;
@@ -30,6 +30,9 @@ const homeUrl = currentLang === 'en' ? '/en/' : '/';
         
         <p class="font-inter-tight text-background-13/70 text-sm max-w-sm leading-relaxed">
           {t.footer.tagline}
+        </p>
+        <p class="font-inter-tight text-sm text-background-13/80">
+          <a href={`mailto:${EMAIL}`} class="font-semibold text-background-13 hover:text-opai-purple">{EMAIL}</a>
         </p>
       </div>
 
@@ -109,7 +112,9 @@ const homeUrl = currentLang === 'en' ? '/en/' : '/';
               />
               <span class="font-semibold block text-background-13 text-xs font-ibm-plex-mono">UNITED STATES</span>
             </div>
+            <span class="text-xs font-semibold text-background-13 block">{BUSINESS_NAME_US}</span>
             <span class="text-xs text-background-13/60">Miami, FL · North America & Global</span>
+            <a href={`mailto:${EMAIL}`} class="mt-1 inline-block text-xs font-semibold text-background-13 hover:text-opai-purple">{EMAIL}</a>
           </div>
         </div>
       </div>

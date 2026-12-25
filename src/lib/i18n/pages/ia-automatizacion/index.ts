@@ -14,7 +14,7 @@ export const iaTranslations = {
       subheadlineHighlight: "Implementa inteligencia artificial donde realmente puede generar valor.",
       subheadline: "Ayudamos a empresas a automatizar procesos, conectar herramientas y aplicar IA para ahorrar tiempo, reducir trabajo manual y operar mejor.",
       whatsappBtn: "Hablar por WhatsApp",
-      emailBtn: "Contactar por email"
+      emailBtn: "Abrir el formulario"
     },
     solutions: {
       badge: "Qué podemos hacer",
@@ -117,7 +117,7 @@ export const iaTranslations = {
       title: "¿Qué proceso de tu empresa podría funcionar mejor?",
       desc: "Cuéntanos qué tarea consume demasiado tiempo, qué proceso quieres mejorar o dónde te gustaría implementar IA.",
       whatsappBtn: "Hablar por WhatsApp",
-      emailBtn: "Contactar por email"
+      emailBtn: "Abrir el formulario"
     }
   },
   en: {
@@ -132,7 +132,7 @@ export const iaTranslations = {
       subheadlineHighlight: "Deploy artificial intelligence where it actually generates value.",
       subheadline: "We help companies automate workflows, connect software tools, and apply AI to save time, eliminate manual busywork, and operate better.",
       whatsappBtn: "Chat on WhatsApp",
-      emailBtn: "Contact via Email"
+      emailBtn: "Open the contact form"
     },
     solutions: {
       badge: "What We Can Do",
@@ -235,7 +235,7 @@ export const iaTranslations = {
       title: "Which process in your company could run better?",
       desc: "Tell us which task is taking up too much time, which workflow needs improvement, or where you would like to implement AI.",
       whatsappBtn: "Chat on WhatsApp",
-      emailBtn: "Contact via Email"
+      emailBtn: "Open the contact form"
     }
   }
 } as const;
