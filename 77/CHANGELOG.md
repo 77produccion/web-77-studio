@@ -5,6 +5,11 @@ Todos los cambios notables en este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
+## [Unreleased] - 2026-12-25
+
+### Changed
+- **Roster del equipo (`TeamRosterSection.astro`)**: se retiran David González y Brandon Marín de la portada y de `/nosotros/` (español e inglés). El mosaico pasa de 10 a 8 columnas para que el resto del equipo quede continuo, sin huecos.
+
 ## [Unreleased] - 2026-12-23
 
 ### Added
