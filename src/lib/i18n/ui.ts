@@ -77,7 +77,9 @@ export const uiTranslations = {
       submittingButton: 'Enviando información...',
       successTitle: '¡Mensaje recibido con éxito!',
       successMessage: 'Gracias por ponerte en contacto. Nuestro equipo revisará tus requerimientos y te contactará en menos de 24 horas.',
-      errorMessage: 'Hubo un inconveniente al enviar el formulario. Por favor contáctanos directamente por WhatsApp.',
+      errorMessage: 'Hubo un inconveniente al enviar el formulario. Escríbenos por correo o por WhatsApp y te respondemos igual.',
+      errorEmailLink: 'Escribir por correo',
+      errorWhatsappLink: 'Escribir por WhatsApp',
       privacyNote: 'Tus datos están 100% protegidos. No enviamos spam ni compartimos tu información.'
     },
     chat: {
@@ -192,7 +194,9 @@ export const uiTranslations = {
       submittingButton: 'Sending information...',
       successTitle: 'Message received successfully!',
       successMessage: 'Thank you for reaching out. Our team will review your requirements and get in touch in less than 24 hours.',
-      errorMessage: 'There was an issue sending the form. Please contact us directly via WhatsApp.',
+      errorMessage: 'There was an issue sending the form. Email us or message us on WhatsApp and we will reply the same way.',
+      errorEmailLink: 'Email us',
+      errorWhatsappLink: 'Message us on WhatsApp',
       privacyNote: 'Your data is 100% secure. No spam, no shared information.'
     },
     chat: {

@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "check": "astro check"
+    "check": "astro check",
+    "test": "node --experimental-strip-types --test src/utils/google-tag.test.ts src/utils/tracking-clicks.test.ts src/lib/contact-lead.test.ts"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.1.0",
