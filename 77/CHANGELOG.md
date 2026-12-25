@@ -16,6 +16,19 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ### Changed
 - **Roster del equipo (`TeamRosterSection.astro`)**: se retiran David González y Brandon Marín de la portada y de `/nosotros/` (español e inglés). El mosaico pasa de 10 a 8 columnas para que el resto del equipo quede continuo, sin huecos.
 - **Mosaico del roster a 9 columnas**: al incorporar a Yorman Sandoval, la grilla pasa de `grid-cols-8` a `grid-cols-9` y el ancho mínimo móvil queda en `720px` para que las 9 tarjetas se vean proporcionales. El equipo queda en 9 integrantes.
+- **WhatsApp comercial**: las landings `/marketing-para-...`, hoteles del Quindío y las páginas ricas del Eje Cafetero dejan de forzar `573148490955`. Botones, widget y `wa.me` usan Sofía `+1 202-933-7792`. El `tel:` y el NAP siguen en `+57 314 849 0955`.
+- **Blog**: siete artículos que todavía invitaban a escribir por WhatsApp al `+57 314 849 0955` pasan a Sofía `+1 202-933-7792` con enlace `wa.me/12029337792`.
+- **Formulario en español**: la opción de servicio queda como `Desarrollo Web & Landing Pages`, sin `(Astro)`, también en la etiqueta que el correo de Resend usa para el servicio `web`.
+- **Teléfono opcional en inglés**: el formulario de `/en/` puede enviarse sin teléfono. El servidor acepta el campo vacío y, si viene un número, sigue exigiendo entre 7 y 15 dígitos. La ficha `77/07-contacto/index.mdx` queda alineada con esa validación.
+- **Testimonios de la portada**: se retira el texto de relleno de Aguardiente Antioqueño. Yamaha del Café y Universidad del Valle quedan sin enlace externo. En `/en/` las citas pasan a inglés.
+- **Contacto visible**: `gerencia@77studio.co` aparece en `/contacto/`, `/en/contacto/` y el pie. Los CTA que abren el formulario dejan de decir que escriben por email.
+- **Copy comercial**: `/nosotros/` y las landings locales hablan de socio de crecimiento y tecnología. El pie usa `Desarrollo Web`. Se suavizan promesas de resultados garantizados. `/casos/` ya no dice que el índice queda listo para sumar más casos.
+- **Experiencia `/en/`**: Case Studies apunta a `/en/#casos-de-exito`. El teléfono del formulario es opcional y usa formato `+1`. El pie muestra `77 Studio LLC`. Los enlaces a páginas solo en español quedan marcados `(ES)`.
+
+### Fixed
+- **CSS compartido (`astro.config.mjs`)**: Vite nombraba el bundle global `_astro/marketing-para-abogados-armenia-quindio.[hash].css`. Un HTML cacheado de un deploy anterior pedía un hash viejo (`ZqbtGW3b`) y devolvía 404. El CSS pasa a `_astro/site.[hash].css` y el build falla si el HTML referencia un CSS inexistente.
+- **Erratas**: `se traduzca` en `/nosotros/` y `Automatízalo` en `/casos/casa-tuning/`.
+- **Maqueta de `/productos-digitales/`**: el tablero de ejemplo queda etiquetado como vista demostrativa, también en inglés.
 
 ## [Unreleased] - 2026-12-23
 

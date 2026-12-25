@@ -15,7 +15,7 @@ export type ContactService = (typeof SERVICE_VALUES)[number];
 
 const SERVICE_LABELS: Record<ContactService, string> = {
   marketing: 'Marketing Digital & Meta/Google Ads',
-  web: 'Desarrollo Web & Landing Pages (Astro)',
+  web: 'Desarrollo Web & Landing Pages',
   'ia-automatizacion': 'IA + Automatización de Procesos / CRM',
   'productos-digitales': 'Productos Digitales / Software / SaaS',
   integral: 'Solución Integral (Varios Servicios)',
@@ -242,7 +242,8 @@ export function buildLead(
   const message = plainText(fields.message || '', 4000);
   const digits = phone.replace(/\D/g, '');
 
-  if (name.length < 2 || !isEmail(email) || digits.length < 7 || digits.length > 15 || !isService(service)) {
+  const phoneOk = phone.length === 0 || (digits.length >= 7 && digits.length <= 15);
+  if (name.length < 2 || !isEmail(email) || !phoneOk || !isService(service)) {
     return null;
   }
 

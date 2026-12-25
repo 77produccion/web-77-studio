@@ -67,7 +67,7 @@ export const HUB_PATH = '/eje-cafetero/';
 export const LOCAL_SERVICES: LocalService[] = [
   {
     slug: 'marketing-digital',
-    name: 'Agencia de marketing digital',
+    name: 'Marketing digital',
     short: 'Estrategia, Meta Ads, Google Ads y contenido',
     parentPath: '/marketing/',
     parentLabel: 'Marketing',
@@ -179,7 +179,7 @@ export const CITIES: CityPage[] = [
     name: 'Armenia',
     department: 'Quindío',
     hasOffice: true,
-    title: 'Agencia de marketing digital, automatización e IA en Armenia | 77 Studio',
+    title: 'Socio de crecimiento y tecnología en Armenia | Marketing, automatización e IA | 77 Studio',
     description:
       'Sede principal en Armenia, Quindío. Marketing digital, automatización, agentes de IA y páginas web para empresas de la ciudad, del Quindío y de toda Colombia.',
     keywords: [
@@ -189,7 +189,7 @@ export const CITIES: CityPage[] = [
       'diseño de páginas web en Armenia',
       'agencia de marketing Armenia Quindío',
     ],
-    h1: 'Agencia de marketing digital, automatización e IA en Armenia',
+    h1: 'Socio de crecimiento y tecnología en Armenia: marketing, automatización e IA',
     eyebrow: 'Sede principal · Armenia, Quindío',
     lead: [
       '77 Studio tiene la sede principal en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, al norte de la ciudad. Desde esa sede acompañamos empresas de Armenia y del Quindío, y también de Pereira, Manizales y el resto de Colombia, con reuniones presenciales y trabajo remoto.',
@@ -284,7 +284,7 @@ export const CITIES: CityPage[] = [
     name: 'Pereira',
     department: 'Risaralda',
     hasOffice: false,
-    title: 'Agencia de marketing digital, automatización e IA en Pereira | 77 Studio',
+    title: 'Socio de crecimiento y tecnología en Pereira | Marketing, automatización e IA | 77 Studio',
     description:
       'Marketing digital, automatización, agentes de IA y páginas web para empresas de Pereira, Dosquebradas y La Virginia. Sede en Armenia y cobertura en toda Colombia.',
     keywords: [
@@ -294,7 +294,7 @@ export const CITIES: CityPage[] = [
       'diseño de páginas web en Pereira',
       'marketing digital Dosquebradas',
     ],
-    h1: 'Agencia de marketing digital, automatización e IA en Pereira',
+    h1: 'Socio de crecimiento y tecnología en Pereira: marketing, automatización e IA',
     eyebrow: 'Pereira · Cobertura nacional',
     lead: [
       'La sede de 77 Studio está en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En Pereira acompañamos empresas de la ciudad, Dosquebradas, La Virginia, Santa Rosa de Cabal y Cartago con reuniones presenciales y trabajo remoto. El teléfono es +57 314 849 0955.',
@@ -382,7 +382,7 @@ export const CITIES: CityPage[] = [
     name: 'Manizales',
     department: 'Caldas',
     hasOffice: false,
-    title: 'Agencia de marketing digital, automatización e IA en Manizales | 77 Studio',
+    title: 'Socio de crecimiento y tecnología en Manizales | Marketing, automatización e IA | 77 Studio',
     description:
       'Marketing digital, automatización, agentes de IA y páginas web para empresas de Manizales, Villamaría y Chinchiná. Sede en Armenia y cobertura en toda Colombia.',
     keywords: [
@@ -392,10 +392,10 @@ export const CITIES: CityPage[] = [
       'diseño de páginas web en Manizales',
       'marketing digital Villamaría Chinchiná',
     ],
-    h1: 'Agencia de marketing digital, automatización e IA en Manizales',
+    h1: 'Socio de crecimiento y tecnología en Manizales: marketing, automatización e IA',
     eyebrow: 'Manizales · Cobertura nacional',
     lead: [
-      'La sede de 77 Studio está en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En Manizales acompañamos empresas de la ciudad, Villamaría y Chinchiná con reuniones presenciales y trabajo remoto. El contacto es +57 314 849 0955, por WhatsApp o por el formulario.',
+      'La sede de 77 Studio está en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En Manizales acompañamos empresas de la ciudad, Villamaría y Chinchiná con reuniones presenciales y trabajo remoto. El teléfono es +57 314 849 0955 y el WhatsApp de Sofía es +1 202-933-7792, o puedes usar el formulario.',
       'Manizales es una ciudad universitaria, cafetera y de ladera. El cliente suele estar en el celular, entre el campus, el centro y Villamaría, que en la práctica funciona como la misma ciudad. Una página pesada o un anuncio que no dice para quién es se caen rápido en ese contexto.',
     ],
     economyTitle: 'Qué pide el mercado de Manizales',
@@ -501,7 +501,7 @@ export const HUB = {
   faqs: [
     {
       question: '¿Dónde está la sede de 77 Studio?',
-      answer: 'En la Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío, Colombia. Teléfono y WhatsApp: +57 314 849 0955. La empresa opera como 77 Studio SAS en Colombia y 77 Studio LLC en Estados Unidos.',
+      answer: 'En la Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío, Colombia. Teléfono: +57 314 849 0955. WhatsApp (Sofía): +1 202-933-7792. La empresa opera como 77 Studio SAS en Colombia y 77 Studio LLC en Estados Unidos.',
     },
     {
       question: '¿Tienen oficinas en Pereira o Manizales?',

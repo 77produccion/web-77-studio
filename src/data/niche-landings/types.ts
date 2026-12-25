@@ -56,7 +56,7 @@ export interface NicheLanding {
   };
 }
 
-export const WHATSAPP_PHONE = '573148490955';
+export { PHONE_WHATSAPP as WHATSAPP_PHONE } from '@/utils/nap';
 
 export const QUINDIO_PLACES = [
   'Armenia',

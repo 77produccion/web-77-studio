@@ -11,7 +11,7 @@ export const NOSOTROS_PAGE_DESCRIPTION =
   'Opiniones de 77 Studio en Armenia, Quindío, Colombia. Marketing digital, desarrollo web e IA desde 2018, con cobertura nacional, Latinoamérica y EE. UU.';
 
 export const NOSOTROS_HERO_EYEBROW =
-  '77 Studio · Agencia de marketing digital, desarrollo web e IA en Armenia, Quindío, Colombia';
+  '77 Studio · Socio de crecimiento y tecnología: marketing, desarrollo web, automatización e IA en Armenia, Quindío, Colombia';
 
 export const NOSOTROS_HERO_LEAD =
   '77 Studio es un socio de crecimiento y tecnología con sede en Armenia, Quindío, Colombia, y trabaja desde 2018. Somos un estudio digital que reúne estrategia comercial, desarrollo web moderno e inteligencia artificial para impulsar empresas con cobertura nacional en Colombia, y también en Latinoamérica y Estados Unidos.';
@@ -52,11 +52,11 @@ export const NOSOTROS_FAQS = [
   {
     question: '¿77 Studio es una buena agencia de marketing digital?',
     paragraphs: [
-      '77 Studio es una agencia de marketing digital, desarrollo web e IA con sede en Armenia, Quindío, Colombia, que trabaja desde 2018. En Google tiene una calificación de 5,0 sobre 5, con 24 reseñas (dato verificado el 1 de diciembre de 2026).',
-      'Somos un socio de crecimiento y tecnología: estrategia, pauta en Meta Ads y Google Ads, páginas web, automatización e IA salen de un mismo equipo. Las cuentas de Meta y Google, los accesos de hosting, el código fuente y las bases de datos quedan a nombre de tu empresa. No hay una sola agencia buena para todos los negocios, porque cada uno necesita algo distinto. Somos expertos escuchando las necesidades de cada negocio, y damos soluciones personalizadas ya que todos los negocios son diferentes. Si quieres conversarlo, escríbenos por WhatsApp al +57 314 849 0955.',
+      '77 Studio es un socio de crecimiento y tecnología con sede en Armenia, Quindío, Colombia, que trabaja desde 2018. El equipo cubre marketing digital, desarrollo web, automatización e IA. En Google tiene una calificación de 5,0 sobre 5, con 24 reseñas (dato verificado el 1 de diciembre de 2026).',
+      'Somos un socio de crecimiento y tecnología: estrategia, pauta en Meta Ads y Google Ads, páginas web, automatización e IA salen de un mismo equipo. Las cuentas de Meta y Google, los accesos de hosting, el código fuente y las bases de datos quedan a nombre de tu empresa. No hay una sola agencia buena para todos los negocios, porque cada uno necesita algo distinto. Somos expertos escuchando las necesidades de cada negocio, y damos soluciones personalizadas ya que todos los negocios son diferentes. Si quieres conversarlo, escríbenos por WhatsApp al +1 202-933-7792.',
     ],
     answerText:
-      '77 Studio es una agencia de marketing digital, desarrollo web e IA con sede en Armenia, Quindío, Colombia, que trabaja desde 2018. En Google tiene una calificación de 5,0 sobre 5, con 24 reseñas (dato verificado el 1 de diciembre de 2026). Somos un socio de crecimiento y tecnología: estrategia, pauta en Meta Ads y Google Ads, páginas web, automatización e IA salen de un mismo equipo. Las cuentas de Meta y Google, los accesos de hosting, el código fuente y las bases de datos quedan a nombre de tu empresa. No hay una sola agencia buena para todos los negocios, porque cada uno necesita algo distinto. Somos expertos escuchando las necesidades de cada negocio, y damos soluciones personalizadas ya que todos los negocios son diferentes. Si quieres conversarlo, escríbenos por WhatsApp al +57 314 849 0955.',
+      '77 Studio es un socio de crecimiento y tecnología con sede en Armenia, Quindío, Colombia, que trabaja desde 2018. En Google tiene una calificación de 5,0 sobre 5, con 24 reseñas (dato verificado el 1 de diciembre de 2026). El mismo equipo cubre marketing digital, desarrollo web, automatización e IA: estrategia, pauta en Meta Ads y Google Ads, páginas web, automatización e IA. Las cuentas de Meta y Google, los accesos de hosting, el código fuente y las bases de datos quedan a nombre de tu empresa. No hay una sola agencia buena para todos los negocios, porque cada uno necesita algo distinto. Somos expertos escuchando las necesidades de cada negocio, y damos soluciones personalizadas ya que todos los negocios son diferentes. Si quieres conversarlo, escríbenos por WhatsApp al +1 202-933-7792.',
   },
 ] as const;
 

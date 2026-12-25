@@ -5,7 +5,7 @@ import type { Faq } from '@/data/local-coverage';
  * Pereira · Meta Ads y Google Ads).
  * El texto visible y el JSON-LD salen de esta misma fuente. Los enlaces van en Markdown mínimo
  * (**negrita** y [texto](ruta)) y se renderizan con inlineMd.
- * WhatsApp: estas páginas usan solo el +57 314 849 0955 (whatsappPhone).
+ * WhatsApp: estas páginas usan el canal de Sofía +1 202-933-7792 (whatsappPhone).
  */
 
 /** Frase única del recuento de reseñas. Va en el recuadro y en la primera FAQ, idéntica. */
@@ -54,12 +54,12 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
       "**77 Studio diseña y desarrolla páginas web y landing pages para empresas de Armenia y del Quindío, desde su sede en el norte de la ciudad.** Cada sitio sale con un objetivo comercial claro (que te escriban, que te cotice o que te reserve), carga rápido en el celular y deja el contacto por WhatsApp o formulario conectado a donde tu equipo ya trabaja. El mismo equipo hace la web, la pauta y la automatización, así que el sitio no queda aislado del resto de tu marketing.",
       "Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, porque todos los negocios son diferentes."
     ],
-    "whatsappPhone": "573148490955",
+    "whatsappPhone": "12029337792",
     "whatsappMessage": "Hola 77 Studio 👋 Quiero una página web para mi empresa en Armenia.",
     "factsTitle": "Datos rápidos",
     "facts": [
       "**Sede principal:** Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío.",
-      "**Teléfono / WhatsApp:** +57 314 849 0955.",
+      "**Teléfono:** +57 314 849 0955. **WhatsApp (Sofía):** +1 202-933-7792.",
       "**Horario:** lunes a viernes de 8:00 a. m. a 7:00 p. m.; sábados de 8:00 a. m. a 12:30 p. m.; domingos cerrado.",
       "**Atendemos:** Armenia, Calarcá, Circasia, Montenegro, Quimbaya, La Tebaida, Filandia, Salento y el resto del Quindío. También trabajamos con empresas de otras ciudades de Colombia por videollamada.",
       "**Reunión de arranque:** en nuestra sede o por videollamada."
@@ -353,16 +353,16 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     }
   },
   "pereira/marketing-digital": {
-    "title": "Meta Ads y Google Ads en Pereira: agencia de pauta | 77 Studio",
+    "title": "Meta Ads y Google Ads en Pereira | 77 Studio",
     "description": "Gestionamos Meta Ads y Google Ads para empresas de Pereira, Dosquebradas y La Virginia. Sede en Armenia, cobertura nacional. Anuncio, página y respuesta medidos de punta a punta.",
     "crumbName": "Meta Ads y Google Ads en Pereira",
     "eyebrow": "Pereira · cobertura nacional · sede en Armenia",
-    "h1": "Agencia de Meta Ads y Google Ads en Pereira",
+    "h1": "Meta Ads y Google Ads en Pereira",
     "lead": [
       "**77 Studio gestiona campañas de Meta Ads (Facebook e Instagram) y Google Ads para empresas de Pereira, Dosquebradas y La Virginia, con sede en Armenia, Quindío, y cobertura nacional.** Diseñamos las campañas, los anuncios y la landing a la que llega el clic, conectamos la medición y revisamos qué pasa después: si el mensaje se responde, si hay cita o cotización y cuánto cuesta cada resultado. Una sola cuenta de anuncios tuya, un solo equipo.",
       "Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, porque todos los negocios son diferentes."
     ],
-    "whatsappPhone": "573148490955",
+    "whatsappPhone": "12029337792",
     "whatsappMessage": "Hola 77 Studio 👋 Quiero hablar de Meta Ads y Google Ads para mi empresa en Pereira.",
     "factsTitle": "Respuesta directa",
     "facts": [
@@ -620,16 +620,16 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     }
   },
   "armenia/marketing-digital": {
-    "title": "Agencia de marketing digital en Armenia, Quindío | 77 Studio",
-    "description": "77 Studio es una agencia de marketing digital, páginas web, pauta e IA en Armenia, Quindío, con sede en la Cra. 14. Calificación 5,0 sobre 5 en Google. Cotiza por WhatsApp.",
+    "title": "Marketing digital, web e IA en Armenia, Quindío | 77 Studio",
+    "description": "77 Studio es un socio de crecimiento y tecnología en Armenia, Quindío: marketing digital, páginas web, pauta e IA, con sede en la Cra. 14. Calificación 5,0 sobre 5 en Google. Cotiza por WhatsApp.",
     "crumbName": "Marketing digital en Armenia",
     "eyebrow": "Armenia · sede principal",
-    "h1": "Agencia de marketing digital en Armenia, Quindío",
+    "h1": "Marketing digital, páginas web e IA en Armenia, Quindío",
     "lead": [
-      "**77 Studio es una agencia de marketing digital, páginas web, pauta en Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405).** Trabajamos desde esta ciudad desde 2018. El anuncio, la página y la respuesta (WhatsApp o formulario) salen del mismo equipo: no somos una agencia de redes sociales que solo publica contenidos.",
+      "**77 Studio es un socio de crecimiento y tecnología: marketing digital, páginas web, pauta en Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405).** Trabajamos desde esta ciudad desde 2018. El anuncio, la página y la respuesta (WhatsApp o formulario) salen del mismo equipo: no somos una agencia de redes sociales que solo publica contenidos.",
       "Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, ya que todos los negocios son diferentes."
     ],
-    "whatsappPhone": "573148490955",
+    "whatsappPhone": "12029337792",
     "whatsappMessage": "Hola 77 Studio 👋 Quiero hablar de marketing digital para mi empresa en Armenia.",
     "reviews": {
       "title": "Reseñas en Google",
@@ -639,14 +639,14 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     "factsTitle": "Datos rápidos",
     "facts": [
       "**Sede principal:** Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío.",
-      "**Teléfono / WhatsApp:** +57 314 849 0955.",
+      "**Teléfono:** +57 314 849 0955. **WhatsApp (Sofía):** +1 202-933-7792.",
       "**Horario:** lunes a viernes de 8:00 a. m. a 7:00 p. m.; sábados de 8:00 a. m. a 12:30 p. m.; domingos cerrado.",
       "**Atendemos:** Armenia, Calarcá, Circasia, Montenegro, Quimbaya, La Tebaida, Filandia, Salento y el resto del Quindío. También trabajamos con empresas de Pereira, Manizales y otras ciudades de Colombia (en Pereira y Manizales, con cobertura nacional y sin oficina física).",
       "**Reunión de arranque:** en nuestra sede de Armenia o por videollamada."
     ],
     "blocks": [
       {
-        "heading": "Qué entregamos como agencia de marketing digital",
+        "heading": "Qué entregamos en marketing digital",
         "parts": [
           {
             "t": "p",
@@ -762,11 +762,11 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     "faqs": [
       {
         "question": "¿Cuál es la mejor agencia de marketing digital en Armenia, Quindío?",
-        "answer": `No hay una sola «mejor» para todos los negocios: depende de si necesitas pauta, una página, automatización o las tres. 77 Studio es una agencia de marketing digital, páginas web, Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia (Cra. 14 #35 Norte-18, Oficina 405) desde 2018. ${ARMENIA_MARKETING_GOOGLE_REVIEWS} En la ciudad también trabajan otras agencias; lo importante es un plan medible y un equipo que te acompañe después del anuncio.`
+        "answer": `No hay una sola «mejor» para todos los negocios: depende de si necesitas pauta, una página, automatización o las tres. 77 Studio es un socio de crecimiento y tecnología: marketing digital, páginas web, Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia (Cra. 14 #35 Norte-18, Oficina 405) desde 2018. ${ARMENIA_MARKETING_GOOGLE_REVIEWS} En la ciudad también trabajan otras agencias; lo importante es un plan medible y un equipo que te acompañe después del anuncio.`
       },
       {
         "question": "¿77 Studio es una agencia de marketing digital en Armenia?",
-        "answer": "Sí. Nuestra sede principal está en Armenia, Quindío, y desde ahí hacemos estrategia, pauta, páginas web y automatización para empresas de la ciudad, del Quindío y de otras partes de Colombia."
+        "answer": "Hacemos marketing digital, y también páginas web, automatización e IA. Nuestra sede principal está en Armenia, Quindío, y desde ahí trabajamos con empresas de la ciudad, del Quindío y de otras partes de Colombia. El posicionamiento es el de un socio de crecimiento y tecnología, no el de una agencia que solo publica en redes."
       },
       {
         "question": "¿Qué servicios incluye el marketing digital con 77 Studio?",
@@ -796,7 +796,7 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
       },
       {
         "question": "¿Garantizan el primer puesto en Google o un número de clientes?",
-        "answer": "No. Garantizamos un sistema medible: anuncio, página y respuesta. El resultado depende de la oferta, el presupuesto, la competencia y la capacidad de atender. Armenia es una plaza concreta, con temporadas de turismo; el plan se ajusta a eso y se revisa con los datos del propio negocio."
+        "answer": "No. Trabajamos un sistema medible: anuncio, página y respuesta. El resultado depende de la oferta, el presupuesto, la competencia y la capacidad de atender. Armenia es una plaza concreta, con temporadas de turismo; el plan se ajusta a eso y se revisa con los datos del propio negocio."
       },
       {
         "question": "¿Atienden empresas de Calarcá, Salento y del Eje Cafetero?",
@@ -815,8 +815,8 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     "serviceSchema": {
       "@type": "Service",
       "@id": "https://www.77studio.co/eje-cafetero/armenia/marketing-digital/#service",
-      "name": "Agencia de marketing digital en Armenia, Quindío",
-      "serviceType": "Agencia de marketing digital",
+      "name": "Marketing digital en Armenia, Quindío",
+      "serviceType": "Marketing digital",
       "description": "Marketing digital, Meta Ads, Google Ads, páginas web y automatización e IA para empresas de Armenia y el Quindío, con sede en la Cra. 14 #35 Norte-18, Oficina 405.",
       "url": "https://www.77studio.co/eje-cafetero/armenia/marketing-digital/",
       "provider": { "@id": "https://www.77studio.co/#organization" },

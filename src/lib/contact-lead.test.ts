@@ -88,7 +88,7 @@ describe('contact lead delivery', () => {
     assert.match(email.text, /Empresa: Acme/);
     assert.match(email.text, /Correo: ana@acme.com/);
     assert.match(email.text, /Teléfono: \+57 300 123 4567/);
-    assert.match(email.text, /Desarrollo Web & Landing Pages \(Astro\) \(web\)/);
+    assert.match(email.text, /Desarrollo Web & Landing Pages \(web\)/);
     assert.match(email.text, /Necesitamos una landing\./);
     assert.match(email.text, /Página de origen: marketing/);
     assert.match(email.text, /URL: https:\/\/www\.77studio\.co\/marketing\//);
@@ -144,6 +144,18 @@ describe('contact lead delivery', () => {
     assert.equal(sent[0].from, fromEmail);
     assert.equal(sent[0].to, 'gerencia@77studio.co');
     assert.equal(sent[0].replyTo, 'ana@acme.com');
+  });
+
+  it('accepts an empty phone and still rejects a short one', async () => {
+    const empty = await submit({ ...VALID, phone: '', lang: 'en' }, { origin: 'https://77studio.co' });
+    assert.equal(empty.response.status, 200);
+    assert.deepEqual(empty.body, { ok: true });
+    assert.equal(empty.sent.length, 1);
+    assert.match(empty.sent[0].text, /Teléfono: $/m);
+
+    const short = await submit({ ...VALID, phone: '123' }, { origin: 'https://77studio.co' });
+    assert.equal(short.response.status, 400);
+    assert.equal(short.sent.length, 0);
   });
 
   it('rejects invalid leads and does not send them', async () => {
