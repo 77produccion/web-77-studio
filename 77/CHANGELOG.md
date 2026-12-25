@@ -7,8 +7,12 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ---
 ## [Unreleased] - 2026-12-25
 
+### Added
+- **Yorman Sandoval en el roster (`TeamRosterSection.astro`)**: se suma como Editor de Video / Video Editor, en el área audiovisual justo después de Juan Nieto. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/yorman-sandoval.png` y `.webp`.
+
 ### Changed
 - **Roster del equipo (`TeamRosterSection.astro`)**: se retiran David González y Brandon Marín de la portada y de `/nosotros/` (español e inglés). El mosaico pasa de 10 a 8 columnas para que el resto del equipo quede continuo, sin huecos.
+- **Mosaico del roster a 9 columnas**: al incorporar a Yorman Sandoval, la grilla pasa de `grid-cols-8` a `grid-cols-9` y el ancho mínimo móvil queda en `720px` para que las 9 tarjetas se vean proporcionales. El equipo queda en 9 integrantes.
 
 ## [Unreleased] - 2026-12-23
 
