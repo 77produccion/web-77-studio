@@ -13,7 +13,7 @@ export const webTranslations = {
       headlineHighlight: "convierta visitantes en clientes.",
       subheadline: "Diseñamos experiencias digitales ultrarrápidas, limpias y persuasivas, pensadas para explicar tu propuesta de valor, transmitir autoridad y facilitar la acción comercial.",
       whatsappBtn: "Quiero mejorar mi web",
-      emailBtn: "Contarnos el proyecto por email"
+      emailBtn: "Abrir el formulario"
     },
     capabilities: {
       badge: "Qué Desarrollamos",
@@ -51,7 +51,7 @@ export const webTranslations = {
       headlineHighlight: "converts visitors into clients.",
       subheadline: "We design ultra-fast, visually polished, and persuasive web experiences engineered to clarify your value proposition, build authority, and drive commercial action.",
       whatsappBtn: "Revamp My Website",
-      emailBtn: "Submit Project via Email"
+      emailBtn: "Open the contact form"
     },
     capabilities: {
       badge: "What We Build",

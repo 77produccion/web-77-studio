@@ -1,6 +1,8 @@
 /** NAP del Google Business Profile verificado. Misma cadena en footer, contacto y JSON-LD. */
 
 export const BUSINESS_NAME = '77 Studio';
+export const BUSINESS_NAME_US = '77 Studio LLC';
+export const EMAIL = 'gerencia@77studio.co';
 
 export const PHONE_E164 = '+573148490955';
 export const PHONE_DISPLAY = '+57 314 849 0955';

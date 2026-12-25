@@ -109,7 +109,7 @@ const pageJsonLd = {
       },
       availableChannel: {
         '@type': 'ServiceChannel',
-        serviceUrl: `https://api.whatsapp.com/send?phone=${PHONE_WHATSAPP}`,
+        serviceUrl: `https://wa.me/${PHONE_WHATSAPP}`,
         servicePhone: {
           '@type': 'ContactPoint',
           telephone: `+${PHONE_WHATSAPP}`,
@@ -189,7 +189,7 @@ const pageJsonLd = {
           name: '¿Sirve para empresas en el Eje Cafetero o solo en Bogotá y Medellín?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sí sirve para el Eje Cafetero y para el resto de Colombia. 77 Studio tiene la sede en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405) y trabaja con empresas de Pereira, Dosquebradas, Manizales, Villamaría y el resto del país, además de equipos en Estados Unidos. Las reuniones de arranque pueden ser en la oficina o por videollamada. Teléfono y WhatsApp: +57 314 849 0955.',
+            text: 'Sí sirve para el Eje Cafetero y para el resto de Colombia. 77 Studio tiene la sede en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405) y trabaja con empresas de Pereira, Dosquebradas, Manizales, Villamaría y el resto del país, además de equipos en Estados Unidos. Las reuniones de arranque pueden ser en la oficina o por videollamada. Teléfono: +57 314 849 0955. WhatsApp (Sofía): +1 202-933-7792.',
           },
         },
       ],

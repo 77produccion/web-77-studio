@@ -14,6 +14,118 @@ const titleHighlight = isEn ? "Clients & Partners" : "Clientes & Aliados";
 const subtitle = isEn 
   ? "Leading companies and institutions that have transformed their digital channels and accelerated sales with 77 Studio."
   : "Empresas e instituciones líderes que han transformado su canal digital y acelerado sus ventas con 77 Studio.";
+
+type Testimonial = {
+  bg: string;
+  logo: string;
+  logoAlt: string;
+  quoteEs: string;
+  quoteEn: string;
+  name: string;
+  company: string;
+  href?: string;
+  linkTitleEs?: string;
+  linkTitleEn?: string;
+};
+
+const columns: Testimonial[][] = [
+  [
+    {
+      bg: '/img/clientes/yamaha-del-cafe.webp',
+      logo: '/img/clientes/yamaha-logo.webp',
+      logoAlt: 'Yamaha del Café',
+      quoteEs: '“En <strong>3 meses duplicamos los leads</strong> de la sala de ventas. Antes pautábamos sin saber si funcionaba. Ahora tenemos datos y un equipo que los entiende.”',
+      quoteEn: '“In <strong>3 months we doubled showroom leads</strong>. We used to run ads without knowing if they worked. Now we have data and a team that understands it.”',
+      name: 'Carlos Rivera',
+      company: 'Yamaha del Café',
+    },
+    {
+      bg: '/img/clientes/bio-habitat-hotel.webp',
+      logo: '/img/clientes/bio-habitat-logo.webp',
+      logoAlt: 'Biohabitat Hotel',
+      quoteEs: '“Pasamos de depender del <strong>voz a voz a tener reservas recurrentes</strong> desde redes. El posicionamiento que logramos no lo habíamos conseguido solos.”',
+      quoteEn: '“We went from relying on <strong>word of mouth to getting recurring bookings</strong> from social channels. We had not reached that positioning on our own.”',
+      name: 'Juan David Jaramillo',
+      company: isEn ? 'Hotel Biohabitat' : 'Hotel Biohabitat',
+      href: 'https://www.eltiempo.com/vida/viajar/biohabitat-el-hotel-de-moda-en-el-eje-cafetero-447270',
+      linkTitleEs: 'Ver artículo en El Tiempo',
+      linkTitleEn: 'Read the El Tiempo article',
+    },
+    {
+      bg: '/img/clientes/uniquindio.webp',
+      logo: '/img/clientes/uniquindio-logo.webp',
+      logoAlt: 'Universidad del Quindío',
+      quoteEs: '“Optimizamos la <strong>captación de estudiantes</strong> para programas de posgrado con segmentación avanzada de Meta &amp; Google Ads.”',
+      quoteEn: '“We improved <strong>student acquisition</strong> for graduate programs with advanced Meta &amp; Google Ads targeting.”',
+      name: 'Dr. Hernán Jaramillo',
+      company: isEn ? 'Universidad del Quindío' : 'Universidad del Quindío',
+      href: 'https://cronicadelquindio.com/quindio/medicina-uniquindio-40-anos-de-historia/',
+      linkTitleEs: 'Ver noticia institucional',
+      linkTitleEn: 'Read the institutional news story',
+    },
+  ],
+  [
+    {
+      bg: '/img/clientes/epic-constructora.webp',
+      logo: '/img/clientes/epic-const-logo.webp',
+      logoAlt: 'Constructora EPIC',
+      quoteEs: '“77 Studio nos ayudó a construir un <strong>embudo que educa al prospecto y nos avisa cuando está listo</strong>. Cerramos más rápido con menos esfuerzo comercial.”',
+      quoteEn: '“77 Studio helped us build a <strong>funnel that educates prospects and alerts us when they are ready</strong>. We close faster with less sales effort.”',
+      name: 'Maria Jose Giraldo',
+      company: 'Constructora EPIC',
+      href: 'https://www.facebook.com/p/Constructora-EPIC-100063991517680/',
+      linkTitleEs: 'Ver página oficial',
+      linkTitleEn: 'View the official page',
+    },
+    {
+      bg: '/img/clientes/sena.webp',
+      logo: '/img/clientes/sena-logo.svg',
+      logoAlt: 'SENA',
+      quoteEs: '“Modelamos automatizaciones clave para el <strong>seguimiento de convocatorias de innovación y tecnología</strong> con respuesta inteligente de IA en segundos.”',
+      quoteEn: '“We modeled key automations for <strong>follow-up on innovation and technology calls</strong>, with AI replies in seconds.”',
+      name: 'Ing. Ricardo Morales',
+      company: 'SENA Regional Quindío',
+      href: 'https://caracol.com.co/emisora/2016/08/03/armenia/1470183874_943280.html',
+      linkTitleEs: 'Ver noticia Caracol',
+      linkTitleEn: 'Read the Caracol news story',
+    },
+  ],
+  [
+    {
+      bg: '/img/clientes/univalle.webp',
+      logo: '/img/clientes/univalle-logo.webp',
+      logoAlt: 'Universidad del Valle',
+      quoteEs: '“Implementamos embudos de <strong>respuesta ultra-rápida que redujeron el costo de adquisición</strong> de prospectos cualificados para nuestros programas.”',
+      quoteEn: '“We implemented <strong>ultra-fast response funnels that lowered acquisition cost</strong> for qualified prospects in our programs.”',
+      name: 'Dra. Camila Restrepo',
+      company: 'Universidad del Valle',
+    },
+    {
+      bg: '/img/clientes/sievert-logo.webp',
+      logo: '/img/clientes/sievert-logo.webp',
+      logoAlt: 'Sievert',
+      quoteEs: '“Estructuramos un <strong>motor digital B2B de generación de demanda constante</strong> para nuestros servicios industriales de alta ingeniería.”',
+      quoteEn: '“We structured a <strong>B2B digital engine for steady demand generation</strong> for our high-engineering industrial services.”',
+      name: 'Ing. Felipe Valencia',
+      company: 'Sievert Colombia',
+      href: 'https://www.sievert.com.co/',
+      linkTitleEs: 'Ver sitio web de Sievert',
+      linkTitleEn: 'Visit the Sievert website',
+    },
+    {
+      bg: '/img/clientes/especial-impresores.webp',
+      logo: '/img/clientes/especial-logo.webp',
+      logoAlt: 'Especial Impresores',
+      quoteEs: '“Logramos un <strong>retorno de inversión medible en pauta digital</strong> para soluciones gráficas y empaques corporativos a escala nacional.”',
+      quoteEn: '“We achieved a <strong>measurable return on digital ad spend</strong> for graphic solutions and corporate packaging at a national scale.”',
+      name: 'Alejandro Gómez',
+      company: 'Especial Impresores',
+      href: 'https://especial.com.co/',
+      linkTitleEs: 'Ver sitio web Especial',
+      linkTitleEn: 'Visit the Especial website',
+    },
+  ],
+];
 ---
 
 <section class="vertical-testimonials-section bg-slate-50 border-t border-b border-black/5 py-20 sm:py-28 relative overflow-hidden" id="casos-de-exito">
@@ -31,427 +143,29 @@ const subtitle = isEn
 
     <!-- Testimonials Scroll Marquee Grid -->
     <div class="testimonials-marquee-container">
-      
-      <!-- COLUMNA 1: DESPLAZAMIENTO HACIA ARRIBA (EJE Y) -->
-      <div class="marquee-column">
-        
-        <!-- Card 1: Yamaha del Café -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/yamaha-del-cafe.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://cronicadelquindio.com/armenia/cuidado-perfiles-falsos-siguen-estafando-a-nombre-de-yamaha-del-cafe/" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver publicación">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/yamaha-logo.webp" alt="Yamaha del Café" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “En <strong>3 meses duplicamos los leads</strong> de la sala de ventas. Antes pautábamos sin saber si funcionaba. Ahora tenemos datos y un equipo que los entiende.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Carlos Rivera</span>
-              <span class="author-company">Yamaha del Café</span>
+      {columns.map((column) => (
+        <div class="marquee-column">
+          {[...column, ...column].map((item) => (
+            <div class="testimonial-card-v">
+              <img src={item.bg} alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
+              {item.href && (
+                <a href={item.href} target="_blank" rel="noopener" class="testimonial-external-link" title={isEn ? item.linkTitleEn : item.linkTitleEs}>↗</a>
+              )}
+              <div class="testimonial-card-header">
+                <img src={item.logo} alt={item.logoAlt} class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
+                <div class="testimonial-stars">★★★★★</div>
+              </div>
+              <p class="testimonial-quote-text" set:html={isEn ? item.quoteEn : item.quoteEs} />
+              <div class="testimonial-author-block">
+                <div class="testimonial-author-info">
+                  <span class="author-name">{item.name}</span>
+                  <span class="author-company">{item.company}</span>
+                </div>
+              </div>
             </div>
-          </div>
+          ))}
         </div>
-
-        <!-- Card 2: Biohabitat Hotel -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/bio-habitat-hotel.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.eltiempo.com/vida/viajar/biohabitat-el-hotel-de-moda-en-el-eje-cafetero-447270" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver artículo en El Tiempo">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/bio-habitat-logo.webp" alt="Biohabitat Hotel" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Pasamos de depender del <strong>voz a voz a tener reservas recurrentes</strong> desde redes. El posicionamiento que logramos no lo habíamos conseguido solos.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Juan David Jaramillo</span>
-              <span class="author-company">Hotel Biohabitat</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 3: Universidad del Quindío -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/uniquindio.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://cronicadelquindio.com/quindio/medicina-uniquindio-40-anos-de-historia/" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver noticia institucional">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/uniquindio-logo.webp" alt="Universidad del Quindío" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Optimizamos la <strong>captación de estudiantes</strong> para programas de posgrado con segmentación avanzada de Meta &amp; Google Ads.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Dr. Hernán Jaramillo</span>
-              <span class="author-company">Universidad del Quindío</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Duplicados para loop continuo -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/yamaha-del-cafe.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://cronicadelquindio.com/armenia/cuidado-perfiles-falsos-siguen-estafando-a-nombre-de-yamaha-del-cafe/" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/yamaha-logo.webp" alt="Yamaha del Café" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “En <strong>3 meses duplicamos los leads</strong> de la sala de ventas. Antes pautábamos sin saber si funcionaba. Ahora tenemos datos y un equipo que los entiende.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Carlos Rivera</span>
-              <span class="author-company">Yamaha del Café</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/bio-habitat-hotel.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.eltiempo.com/vida/viajar/biohabitat-el-hotel-de-moda-en-el-eje-cafetero-447270" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/bio-habitat-logo.webp" alt="Biohabitat Hotel" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Pasamos de depender del <strong>voz a voz a tener reservas recurrentes</strong> desde redes. El posicionamiento que logramos no lo habíamos conseguido solos.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Juan David Jaramillo</span>
-              <span class="author-company">Hotel Biohabitat</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/uniquindio.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://cronicadelquindio.com/quindio/medicina-uniquindio-40-anos-de-historia/" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/uniquindio-logo.webp" alt="Universidad del Quindío" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Optimizamos la <strong>captación de estudiantes</strong> para programas de posgrado con segmentación avanzada de Meta &amp; Google Ads.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Dr. Hernán Jaramillo</span>
-              <span class="author-company">Universidad del Quindío</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- COLUMNA 2: DESPLAZAMIENTO HACIA ABAJO (EJE Y REVERSO) - DUPLICADA PARA EVITAR VACÍOS -->
-      <div class="marquee-column">
-        
-        <!-- Card 4: Aguardiente Antioqueño -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/aguardiente-antioqueño.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/aguar-antio-logo.webp" alt="Aguardiente Antioqueño" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “El Aguardiente Antioqueño es un <strong>aguardiente seco producido por la Fábrica de Licores de Antioquia</strong> con tres variantes estratégicas: tapa azul, tapa roja y tapa verde.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Miguel Cervantes</span>
-              <span class="author-company">Aguardiente Antioqueño</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 6: Constructora EPIC -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/epic-constructora.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.facebook.com/p/Constructora-EPIC-100063991517680/" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver página oficial">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/epic-const-logo.webp" alt="Constructora EPIC" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “77 Studio nos ayudó a construir un <strong>embudo que educa al prospecto y nos avisa cuando está listo</strong>. Cerramos más rápido con menos esfuerzo comercial.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Maria Jose Giraldo</span>
-              <span class="author-company">Constructora EPIC</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Copia 2 (Para completar altura mayor a 660px del viewport) -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/aguardiente-antioqueño.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/aguar-antio-logo.webp" alt="Aguardiente Antioqueño" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “El Aguardiente Antioqueño es un <strong>aguardiente seco producido por la Fábrica de Licores de Antioquia</strong> con tres variantes estratégicas: tapa azul, tapa roja y tapa verde.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Miguel Cervantes</span>
-              <span class="author-company">Aguardiente Antioqueño</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/epic-constructora.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.facebook.com/p/Constructora-EPIC-100063991517680/" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/epic-const-logo.webp" alt="Constructora EPIC" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “77 Studio nos ayudó a construir un <strong>embudo que educa al prospecto y nos avisa cuando está listo</strong>. Cerramos más rápido con menos esfuerzo comercial.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Maria Jose Giraldo</span>
-              <span class="author-company">Constructora EPIC</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Duplicados para loop continuo -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/aguardiente-antioqueño.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/aguar-antio-logo.webp" alt="Aguardiente Antioqueño" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “El Aguardiente Antioqueño es un <strong>aguardiente seco producido por la Fábrica de Licores de Antioquia</strong> con tres variantes estratégicas: tapa azul, tapa roja y tapa verde.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Miguel Cervantes</span>
-              <span class="author-company">Aguardiente Antioqueño</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/epic-constructora.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.facebook.com/p/Constructora-EPIC-100063991517680/" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/epic-const-logo.webp" alt="Constructora EPIC" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “77 Studio nos ayudó a construir un <strong>embudo que educa al prospecto y nos avisa cuando está listo</strong>. Cerramos más rápido con menos esfuerzo comercial.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Maria Jose Giraldo</span>
-              <span class="author-company">Constructora EPIC</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/aguardiente-antioqueño.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/aguar-antio-logo.webp" alt="Aguardiente Antioqueño" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “El Aguardiente Antioqueño es un <strong>aguardiente seco producido por la Fábrica de Licores de Antioquia</strong> con tres variantes estratégicas: tapa azul, tapa roja y tapa verde.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Miguel Cervantes</span>
-              <span class="author-company">Aguardiente Antioqueño</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/epic-constructora.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.facebook.com/p/Constructora-EPIC-100063991517680/" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/epic-const-logo.webp" alt="Constructora EPIC" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “77 Studio nos ayudó a construir un <strong>embudo que educa al prospecto y nos avisa cuando está listo</strong>. Cerramos más rápido con menos esfuerzo comercial.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Maria Jose Giraldo</span>
-              <span class="author-company">Constructora EPIC</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- COLUMNA 3: DESPLAZAMIENTO HACIA ARRIBA (EJE Y) -->
-      <div class="marquee-column">
-        
-        <!-- Card 7: SENA -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/sena.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://caracol.com.co/emisora/2016/08/03/armenia/1470183874_943280.html" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver noticia Caracol">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/sena-logo.svg" alt="SENA" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Modelamos automatizaciones clave para el <strong>seguimiento de convocatorias de innovación y tecnología</strong> con respuesta inteligente de IA en segundos.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Ing. Ricardo Morales</span>
-              <span class="author-company">SENA Regional Quindío</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 8: Universidad del Valle -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/univalle.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://laravel.universidadesyprofesiones.com/universidades/universidad-del-valle/sociologia" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver programas">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/univalle-logo.webp" alt="Universidad del Valle" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Implementamos embudos de <strong>respuesta ultra-rápida que redujeron el costo de adquisición</strong> de prospectos cualificados para nuestros programas.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Dra. Camila Restrepo</span>
-              <span class="author-company">Universidad del Valle</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 9: Sievert -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/sievert-logo.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.sievert.com.co/" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver sitio web de Sievert">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/sievert-logo.webp" alt="Sievert" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Estructuramos un <strong>motor digital B2B de generación de demanda constante</strong> para nuestros servicios industriales de alta ingeniería.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Ing. Felipe Valencia</span>
-              <span class="author-company">Sievert Colombia</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 10: Especial Impresores -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/especial-impresores.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://especial.com.co/" target="_blank" rel="noopener" class="testimonial-external-link" title="Ver sitio web Especial">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/especial-logo.webp" alt="Especial Impresores" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Logramos un <strong>retorno de inversión medible en pauta digital</strong> para soluciones gráficas y empaques corporativos a escala nacional.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Alejandro Gómez</span>
-              <span class="author-company">Especial Impresores</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Duplicados para loop continuo -->
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/sena.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://caracol.com.co/emisora/2016/08/03/armenia/1470183874_943280.html" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/sena-logo.svg" alt="SENA" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Modelamos automatizaciones clave para el <strong>seguimiento de convocatorias de innovación y tecnología</strong> con respuesta inteligente de IA en segundos.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Ing. Ricardo Morales</span>
-              <span class="author-company">SENA Regional Quindío</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/univalle.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://laravel.universidadesyprofesiones.com/universidades/universidad-del-valle/sociologia" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/univalle-logo.webp" alt="Universidad del Valle" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Implementamos embudos de <strong>respuesta ultra-rápida que redujeron el costo de adquisición</strong> de prospectos cualificados para nuestros programas.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Dra. Camila Restrepo</span>
-              <span class="author-company">Universidad del Valle</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/sievert-logo.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://www.sievert.com.co/" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/sievert-logo.webp" alt="Sievert" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Estructuramos un <strong>motor digital B2B de generación de demanda constante</strong> para nuestros servicios industriales de alta ingeniería.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Ing. Felipe Valencia</span>
-              <span class="author-company">Sievert Colombia</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card-v">
-          <img src="/img/clientes/especial-impresores.webp" alt="" class="testimonial-card-bg-img" loading="lazy" decoding="async" />
-          <a href="https://especial.com.co/" target="_blank" rel="noopener" class="testimonial-external-link">↗</a>
-          <div class="testimonial-card-header">
-            <img src="/img/clientes/especial-logo.webp" alt="Especial Impresores" class="testimonial-client-logo" width="160" height="44" loading="lazy" decoding="async">
-            <div class="testimonial-stars">★★★★★</div>
-          </div>
-          <p class="testimonial-quote-text">
-            “Logramos un <strong>retorno de inversión medible en pauta digital</strong> para soluciones gráficas y empaques corporativos a escala nacional.”
-          </p>
-          <div class="testimonial-author-block">
-            <div class="testimonial-author-info">
-              <span class="author-name">Alejandro Gómez</span>
-              <span class="author-company">Especial Impresores</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
+      ))}
     </div>
   </div>
 </section>

@@ -10,9 +10,25 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ### Added
 - **Yorman Sandoval en el roster (`TeamRosterSection.astro`)**: se suma como Editor de Video / Video Editor, en el área audiovisual justo después de Juan Nieto. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/yorman-sandoval.png` y `.webp`.
 
+### Fixed
+- **Remitente del formulario (`src/lib/contact-lead.ts`, `src/pages/api/contact.ts`)**: se confirma que `POST /api/contact/` acepta `CONTACT_FROM_EMAIL` con nombre visible y un subdominio verificado en Resend, por ejemplo `77 Studio <notificaciones@portal.77studio.co>`. El destino sigue siendo `CONTACT_TO_EMAIL` o `gerencia@77studio.co`. El honeypot `fax_number`, el rechazo de éxito falso y `form_submit` / `generate_lead` solo tras `{ ok: true }` se mantienen.
+
 ### Changed
 - **Roster del equipo (`TeamRosterSection.astro`)**: se retiran David González y Brandon Marín de la portada y de `/nosotros/` (español e inglés). El mosaico pasa de 10 a 8 columnas para que el resto del equipo quede continuo, sin huecos.
 - **Mosaico del roster a 9 columnas**: al incorporar a Yorman Sandoval, la grilla pasa de `grid-cols-8` a `grid-cols-9` y el ancho mínimo móvil queda en `720px` para que las 9 tarjetas se vean proporcionales. El equipo queda en 9 integrantes.
+- **WhatsApp comercial**: las landings `/marketing-para-...`, hoteles del Quindío y las páginas ricas del Eje Cafetero dejan de forzar `573148490955`. Botones, widget y `wa.me` usan Sofía `+1 202-933-7792`. El `tel:` y el NAP siguen en `+57 314 849 0955`.
+- **Blog**: siete artículos que todavía invitaban a escribir por WhatsApp al `+57 314 849 0955` pasan a Sofía `+1 202-933-7792` con enlace `wa.me/12029337792`.
+- **Formulario en español**: la opción de servicio queda como `Desarrollo Web & Landing Pages`, sin `(Astro)`, también en la etiqueta que el correo de Resend usa para el servicio `web`.
+- **Teléfono opcional en inglés**: el formulario de `/en/` puede enviarse sin teléfono. El servidor acepta el campo vacío y, si viene un número, sigue exigiendo entre 7 y 15 dígitos. La ficha `77/07-contacto/index.mdx` queda alineada con esa validación.
+- **Testimonios de la portada**: se retira el texto de relleno de Aguardiente Antioqueño. Yamaha del Café y Universidad del Valle quedan sin enlace externo. En `/en/` las citas pasan a inglés.
+- **Contacto visible**: `gerencia@77studio.co` aparece en `/contacto/`, `/en/contacto/` y el pie. Los CTA que abren el formulario dejan de decir que escriben por email.
+- **Copy comercial**: `/nosotros/` y las landings locales hablan de socio de crecimiento y tecnología. El pie usa `Desarrollo Web`. Se suavizan promesas de resultados garantizados. `/casos/` ya no dice que el índice queda listo para sumar más casos.
+- **Experiencia `/en/`**: Case Studies apunta a `/en/#casos-de-exito`. El teléfono del formulario es opcional y usa formato `+1`. El pie muestra `77 Studio LLC`. Los enlaces a páginas solo en español quedan marcados `(ES)`.
+
+### Fixed
+- **CSS compartido (`astro.config.mjs`)**: Vite nombraba el bundle global `_astro/marketing-para-abogados-armenia-quindio.[hash].css`. Un HTML cacheado de un deploy anterior pedía un hash viejo (`ZqbtGW3b`) y devolvía 404. El CSS pasa a `_astro/site.[hash].css` y el build falla si el HTML referencia un CSS inexistente.
+- **Erratas**: `se traduzca` en `/nosotros/` y `Automatízalo` en `/casos/casa-tuning/`.
+- **Maqueta de `/productos-digitales/`**: el tablero de ejemplo queda etiquetado como vista demostrativa, también en inglés.
 
 ## [Unreleased] - 2026-12-23
 
@@ -31,6 +47,9 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 - **Enlazado interno**: el bloque de turismo de `/eje-cafetero/armenia/`, `/marketing/` y `/agentes-ia-whatsapp-colombia/` enlazan la landing de hoteles. El post `/blog/reservas-directas-hotel-finca-quindio/` también, y su `title` y `description` quedan más concretos para el resultado de búsqueda. El slug no cambia.
 
 ## [Unreleased] - 2026-12-02
+
+### Fixed
+- **Formulario de contacto (`ContactForm.astro`, `src/pages/api/contact.ts`, `src/lib/contact-lead.ts`)**: el envío deja de simularse. `POST /api/contact/` valida los campos, ignora el honeypot `fax_number` y manda el lead por Resend a `gerencia@77studio.co` (o a `CONTACT_TO_EMAIL`) con la página de origen y los UTM/`gclid` si vienen. Hacen falta `RESEND_API_KEY` y `CONTACT_FROM_EMAIL` en Vercel; sin ellas la respuesta es un error y no un éxito falso. El aviso de recibido, `form_submit` y `generate_lead` con `method: 'form'` salen solo si el servidor responde `{ ok: true }`. Si falla, el formulario ofrece correo y WhatsApp. `click_whatsapp`, `click_email`, `chat_message_submit` y el `generate_lead` de WhatsApp y del chat siguen igual. Un `mailto:` sigue emitiendo `click_email`.
 
 ### Changed
 - **Landing de marketing digital en Armenia (`src/data/rich-landings.ts`, `src/data/local-service-pages.ts`, `src/components/local/LocalCoverageView.astro`)**: la URL `/eje-cafetero/armenia/marketing-digital/` usa la copia ampliada (respuesta rápida, reseñas de Google en texto visible, prueba con clientes, 11 FAQ y FAQPage). El WhatsApp de esa página, y el de las otras landings con `whatsappPhone`, sale por `wa.me/573148490955`. No hay `AggregateRating`.

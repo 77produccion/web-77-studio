@@ -29,7 +29,7 @@ export const uiTranslations = {
       presence: 'Armenia, Colombia · Miami, USA · Remoto Global',
       serviceLinks: [
         { label: 'Marketing Digital & Ads', href: '/marketing/' },
-        { label: 'Desarrollo Web Astro', href: '/web/' },
+        { label: 'Desarrollo Web', href: '/web/' },
         { label: 'IA + Automatización', href: '/ia-automatizacion/' },
         { label: 'Productos Digitales (SaaS)', href: '/productos-digitales/' },
       ],
@@ -66,7 +66,7 @@ export const uiTranslations = {
       serviceSelectPlaceholder: 'Selecciona un área de interés...',
       servicesOptions: [
         { value: 'marketing', label: 'Marketing Digital & Meta/Google Ads' },
-        { value: 'web', label: 'Desarrollo Web & Landing Pages (Astro)' },
+        { value: 'web', label: 'Desarrollo Web & Landing Pages' },
         { value: 'ia-automatizacion', label: 'IA + Automatización de Procesos / CRM' },
         { value: 'productos-digitales', label: 'Productos Digitales / Software / SaaS' },
         { value: 'integral', label: 'Solución Integral (Varios Servicios)' }
@@ -77,7 +77,9 @@ export const uiTranslations = {
       submittingButton: 'Enviando información...',
       successTitle: '¡Mensaje recibido con éxito!',
       successMessage: 'Gracias por ponerte en contacto. Nuestro equipo revisará tus requerimientos y te contactará en menos de 24 horas.',
-      errorMessage: 'Hubo un inconveniente al enviar el formulario. Por favor contáctanos directamente por WhatsApp.',
+      errorMessage: 'Hubo un inconveniente al enviar el formulario. Escríbenos por correo o por WhatsApp y te respondemos igual.',
+      errorEmailLink: 'Escribir por correo',
+      errorWhatsappLink: 'Escribir por WhatsApp',
       privacyNote: 'Tus datos están 100% protegidos. No enviamos spam ni compartimos tu información.'
     },
     chat: {
@@ -144,18 +146,18 @@ export const uiTranslations = {
       presence: 'Armenia, Colombia · Miami, USA · Global Remote',
       serviceLinks: [
         { label: 'Digital Marketing & Ads', href: '/en/marketing/' },
-        { label: 'Astro Web Development', href: '/en/web/' },
+        { label: 'Web Development', href: '/en/web/' },
         { label: 'AI + Automation', href: '/en/ia-automatizacion/' },
         { label: 'Digital Products (SaaS)', href: '/en/productos-digitales/' },
       ],
       companyLinks: [
         { label: 'About Us', href: '/en/nosotros/' },
-        { label: 'Blog', href: '/blog/' },
-        { label: 'Case Studies', href: '/en/#casos' },
+        { label: 'Blog (ES)', href: '/blog/' },
+        { label: 'Case Studies', href: '/en/#casos-de-exito' },
         { label: '4-Step Methodology', href: '/en/#proceso' },
         { label: 'Contact & Diagnostic', href: '/en/contacto/' },
-        { label: 'Coffee Axis', href: '/eje-cafetero/' },
-        { label: 'Privacy policy', href: '/politica-de-privacidad/' },
+        { label: 'Coffee Axis (ES)', href: '/eje-cafetero/' },
+        { label: 'Privacy policy (ES)', href: '/politica-de-privacidad/' },
       ]
     },
     cta: {
@@ -175,8 +177,8 @@ export const uiTranslations = {
       companyPlaceholder: 'e.g. Acme Corp',
       emailLabel: 'Work Email',
       emailPlaceholder: 'michael@company.com',
-      phoneLabel: 'Phone / WhatsApp',
-      phonePlaceholder: '+57 300 123 4567',
+      phoneLabel: 'Phone / WhatsApp (optional)',
+      phonePlaceholder: '+1 (555) 123-4567',
       serviceLabel: 'What service or solution are you primarily looking for?',
       serviceSelectPlaceholder: 'Select an area of interest...',
       servicesOptions: [
@@ -192,7 +194,9 @@ export const uiTranslations = {
       submittingButton: 'Sending information...',
       successTitle: 'Message received successfully!',
       successMessage: 'Thank you for reaching out. Our team will review your requirements and get in touch in less than 24 hours.',
-      errorMessage: 'There was an issue sending the form. Please contact us directly via WhatsApp.',
+      errorMessage: 'There was an issue sending the form. Email us or message us on WhatsApp and we will reply the same way.',
+      errorEmailLink: 'Email us',
+      errorWhatsappLink: 'Message us on WhatsApp',
       privacyNote: 'Your data is 100% secure. No spam, no shared information.'
     },
     chat: {

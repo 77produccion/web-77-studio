@@ -276,7 +276,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
   {
     city: 'manizales',
     service: 'marketing-digital',
-    title: 'Agencia de marketing digital en Manizales | 77 Studio',
+    title: 'Marketing digital en Manizales | 77 Studio',
     description:
       'Pauta y estrategia para empresas de Manizales, Villamaría y Chinchiná. Google Ads y Meta Ads conectados a la página y a WhatsApp. Sede en Armenia y cobertura nacional.',
     keywords: [
@@ -285,7 +285,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
       'pauta publicitaria Caldas',
       'marketing Villamaría',
     ],
-    h1: 'Agencia de marketing digital en Manizales',
+    h1: 'Marketing digital, pauta y seguimiento en Manizales',
     lead: [
       'Manizales es un mercado más pequeño y más estacional que Pereira. La matrícula, el calendario académico y los ritmos del café mueven la demanda por semanas, no por un goteo parejo. Una campaña que dice lo mismo todo el año se gasta el público rápido.',
       'La campaña de Manizales se lleva desde la sede en Armenia, con cobertura nacional. En el anuncio nombramos Manizales, Villamaría o Chinchiná cuando la empresa atiende allá, porque la gente busca así. Las reuniones pueden ser presenciales o por videollamada.',

@@ -1,3 +1,5 @@
+import { clickEventForHref } from '../utils/tracking-clicks';
+
 type DataLayerEntry = Record<string, unknown>;
 
 declare global {
@@ -265,12 +267,13 @@ document.addEventListener(
     const href = anchor.getAttribute('href');
     if (!href || href.startsWith('javascript:')) return;
 
-    if (href.startsWith('mailto:')) {
+    const directEvent = clickEventForHref(href);
+    if (directEvent === 'click_email') {
       pushEvent('click_email', { link_location: linkLocation });
       return;
     }
 
-    if (href.startsWith('tel:')) {
+    if (directEvent === 'click_phone') {
       pushEvent('click_phone', { link_location: linkLocation });
       return;
     }

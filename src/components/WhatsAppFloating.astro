@@ -116,7 +116,7 @@ const whatsappUrl = getWhatsAppUrl(customMessage || whatsappContext, cleanPhone,
     const actionBtn = document.getElementById('whatsappTooltipAction');
 
     const phone = widget.dataset.phone || WHATSAPP_CONFIG.defaultPhone;
-    const targetUrl = widget.dataset.url || triggerBtn?.href || `https://api.whatsapp.com/send?phone=${phone}`;
+    const targetUrl = widget.dataset.url || triggerBtn?.href || `https://wa.me/${phone}`;
     const autoDelay = parseInt(widget.dataset.autoDelay || '3500', 10);
 
     const STORAGE_KEY = '77_wa_balloon_dismissed';
