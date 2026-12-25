@@ -8,6 +8,7 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ## [Unreleased] - 2026-12-25
 
 ### Added
+- **Isabella Pernía en el roster (`TeamRosterSection.astro`)**: se suma como Editora de Video / Video Editor, en el área audiovisual junto a Yorman Sandoval y Juan Nieto. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/isabella-pernia.png` y `.webp`.
 - **Yorman Sandoval en el roster (`TeamRosterSection.astro`)**: se suma como Editor de Video / Video Editor, en el área audiovisual justo después de Juan Nieto. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/yorman-sandoval.png` y `.webp`.
 
 ### Fixed
@@ -16,6 +17,7 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ### Changed
 - **Roster del equipo (`TeamRosterSection.astro`)**: se retiran David González y Brandon Marín de la portada y de `/nosotros/` (español e inglés). El mosaico pasa de 10 a 8 columnas para que el resto del equipo quede continuo, sin huecos.
 - **Mosaico del roster a 9 columnas**: al incorporar a Yorman Sandoval, la grilla pasa de `grid-cols-8` a `grid-cols-9` y el ancho mínimo móvil queda en `720px` para que las 9 tarjetas se vean proporcionales. El equipo queda en 9 integrantes.
+- **Mosaico del roster a 10 columnas**: al incorporar a Isabella Pernía, la grilla pasa de `grid-cols-9` a `grid-cols-10` y el ancho mínimo móvil queda en `800px` para que las 10 tarjetas se vean proporcionales. El equipo queda en 10 integrantes.
 - **WhatsApp comercial**: las landings `/marketing-para-...`, hoteles del Quindío y las páginas ricas del Eje Cafetero dejan de forzar `573148490955`. Botones, widget y `wa.me` usan Sofía `+1 202-933-7792`. El `tel:` y el NAP siguen en `+57 314 849 0955`.
 - **Blog**: siete artículos que todavía invitaban a escribir por WhatsApp al `+57 314 849 0955` pasan a Sofía `+1 202-933-7792` con enlace `wa.me/12029337792`.
 - **Formulario en español**: la opción de servicio queda como `Desarrollo Web & Landing Pages`, sin `(Astro)`, también en la etiqueta que el correo de Resend usa para el servicio `web`.
