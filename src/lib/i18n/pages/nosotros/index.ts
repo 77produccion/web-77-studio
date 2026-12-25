@@ -1,17 +1,24 @@
 // src/lib/i18n/pages/nosotros/index.ts
 import type { SupportedLocale } from '../../ui';
+import {
+  NOSOTROS_HERO_EYEBROW,
+  NOSOTROS_HERO_LEAD,
+  NOSOTROS_PAGE_DESCRIPTION,
+  NOSOTROS_PAGE_TITLE,
+} from '@/data/nosotros-brand';
 
 export const nosotrosTranslations = {
   es: {
     meta: {
-      title: "Nosotros | 77 Studio, socio de crecimiento y tecnología",
-      description: "Equipo de 77 Studio SAS y 77 Studio LLC. Marketing, desarrollo web, automatización e IA para empresas en Colombia, LatAm y Estados Unidos."
+      title: NOSOTROS_PAGE_TITLE,
+      description: NOSOTROS_PAGE_DESCRIPTION
     },
     hero: {
       badge: "Quiénes Somos",
+      eyebrow: NOSOTROS_HERO_EYEBROW,
       headline: "Creatividad para llamar la atención. ",
       headlineHighlight: "Tecnología para escalar.",
-      subheadline: "Somos un estudio digital que reúne estrategia comercial, desarrollo web moderno e inteligencia artificial para impulsar empresas en Colombia, Estados Unidos y Latinoamérica.",
+      subheadline: NOSOTROS_HERO_LEAD,
       whatsappBtn: "Hablemos de tu equipo",
       emailBtn: "Conoce nuestras capacidades"
     },
