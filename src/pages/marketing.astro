@@ -9,6 +9,7 @@ import CreativeShowcase from '@/components/marketing/CreativeShowcase.astro';
 import MarketingProcess from '@/components/marketing/MarketingProcess.astro';
 import MarketingContactSection from '@/components/marketing/MarketingContactSection.astro';
 import CoverageBand from '@/components/local/CoverageBand.astro';
+import NicheLandingLinks from '@/components/local/NicheLandingLinks.astro';
 import { getMarketingTranslations } from '@/lib/i18n/pages/marketing';
 
 const t = getMarketingTranslations('es');
@@ -37,6 +38,12 @@ const t = getMarketingTranslations('es');
 
   <!-- 06. Metodología de Marketing en 4 Pasos -->
   <MarketingProcess />
+
+  <NicheLandingLinks
+    headingId="landings-nicho"
+    title="Marketing por nicho en el Quindío"
+    intro="Landings de sector para hoteles, salud, comercio, obra, educación y café. Cada una está enfocada en su nicho. La sede está en Armenia y la cobertura es nacional."
+  />
 
   <CoverageBand service="marketing-digital" />
 

@@ -64,13 +64,13 @@ const teamMembers: TeamMember[] = [
     mosaicOffsetY: '2px'
   },
   {
-    id: 'david-gonzalez',
-    firstName: 'DAVID',
-    fullName: 'DAVID GONZÁLEZ',
-    role: isEn ? 'FILMMAKER' : 'FILMMAKER',
-    image: '/img/equipo/david-gonzalez.webp',
+    id: 'yorman-sandoval',
+    firstName: 'YORMAN',
+    fullName: 'YORMAN SANDOVAL',
+    role: isEn ? 'VIDEO EDITOR' : 'EDITOR DE VIDEO',
+    image: '/img/equipo/yorman-sandoval.webp',
     spotlightScale: 1.0,
-    mosaicScale: 1.18,
+    mosaicScale: 1.12,
     mosaicOffsetY: '0px'
   },
   {
@@ -82,16 +82,6 @@ const teamMembers: TeamMember[] = [
     spotlightScale: 1.0,
     mosaicScale: 1.10,
     mosaicOffsetY: '3px'
-  },
-  {
-    id: 'brandon-marin',
-    firstName: 'BRANDON',
-    fullName: 'BRANDON MARÍN',
-    role: isEn ? 'GRAPHIC DESIGNER' : 'DISEÑADOR GRÁFICO',
-    image: '/img/equipo/brandon-marin.webp',
-    spotlightScale: 1.0,
-    mosaicScale: 1.14,
-    mosaicOffsetY: '2px'
   },
   {
     id: 'alexa-zamora',
@@ -218,7 +208,7 @@ const cardDegrades = [
             <!-- Subtle Radial Glow Behind Person -->
             <div class="absolute bottom-10 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gradient-to-t from-opai-purple/15 to-transparent blur-[70px] pointer-events-none"></div>
 
-            <!-- All 10 Cutout Images pre-rendered for zero latency and buttery smooth crossfades -->
+            <!-- All roster cutout images pre-rendered for zero latency and buttery smooth crossfades -->
             {teamMembers.map((member, idx) => {
               const scale = member.spotlightScale || 1.0;
               return (
@@ -268,7 +258,7 @@ const cardDegrades = [
     <div class="w-full max-w-5xl mx-auto py-1 px-1 overflow-x-auto scrollbar-thin">
       <!-- Connected Strip Container (No Gap, Attached Cards, Continuous Border) -->
       <div 
-        class="grid grid-cols-10 gap-0 w-full min-w-[700px] sm:min-w-0 rounded-2xl overflow-hidden border border-black/15 bg-slate-900 shadow-md divide-x divide-white/10"
+        class="grid grid-cols-9 gap-0 w-full min-w-[720px] sm:min-w-0 rounded-2xl overflow-hidden border border-black/15 bg-slate-900 shadow-md divide-x divide-white/10"
         id="roster-grid-container"
       >
         {teamMembers.map((member, index) => {

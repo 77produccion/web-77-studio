@@ -5,6 +5,31 @@ Todos los cambios notables en este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
+## [Unreleased] - 2026-12-25
+
+### Added
+- **Yorman Sandoval en el roster (`TeamRosterSection.astro`)**: se suma como Editor de Video / Video Editor, en el área audiovisual justo después de Juan Nieto. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/yorman-sandoval.png` y `.webp`.
+
+### Changed
+- **Roster del equipo (`TeamRosterSection.astro`)**: se retiran David González y Brandon Marín de la portada y de `/nosotros/` (español e inglés). El mosaico pasa de 10 a 8 columnas para que el resto del equipo quede continuo, sin huecos.
+- **Mosaico del roster a 9 columnas**: al incorporar a Yorman Sandoval, la grilla pasa de `grid-cols-8` a `grid-cols-9` y el ancho mínimo móvil queda en `720px` para que las 9 tarjetas se vean proporcionales. El equipo queda en 9 integrantes.
+
+## [Unreleased] - 2026-12-23
+
+### Added
+- **Landings SEO de nichos 1 a 16**: 16 páginas indexables, cada una con canonical propio, respuesta directa con 77 Studio SAS, Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405, desde 2018) y cobertura nacional, sistema en cuatro piezas, visibilidad en IA, 7 FAQ y JSON-LD `Service`, `FAQPage` y `BreadcrumbList`. WhatsApp y teléfono solo en +57 314 849 0955. Sin `AggregateRating`, sin LinkedIn y sin cifras inventadas. El nicho automotriz enlaza `/casos/casa-tuning/` sin precios, contratos, placas ni datos privados. No se publica el caso de Bio Habitat. Rutas: `/marketing-para-medicos-armenia-quindio/`, `/marketing-para-odontologos-armenia-quindio/`, `/marketing-para-inmobiliarias-armenia-quindio/`, `/marketing-para-constructoras-armenia-quindio/`, `/marketing-para-restaurantes-armenia-quindio/`, `/marketing-para-arquitectos-armenia-quindio/`, `/marketing-para-ingenieros-armenia-quindio/`, `/marketing-para-clinicas-esteticas-armenia-quindio/`, `/marketing-para-abogados-armenia-quindio/`, `/marketing-para-talleres-automotriz-armenia-quindio/`, `/marketing-para-energia-solar-quindio/`, `/marketing-para-veterinarias-armenia-quindio/`, `/marketing-para-colegios-academias-armenia-quindio/`, `/marketing-para-distribuidoras-b2b-armenia-quindio/`, `/marketing-para-opticas-laboratorios-armenia-quindio/`, `/marketing-para-cafes-fincas-cafeteras-quindio/`. Entran al sitemap por la integración de Astro. `llms.txt` y `llms-full.txt` las describen.
+
+### Changed
+- **Enlazado interno**: `/eje-cafetero/armenia/`, `/marketing/` y `/agentes-ia-whatsapp-colombia/` enlazan las 16 landings nuevas y la de hoteles.
+
+## [Unreleased] - 2026-12-21
+
+### Added
+- **Marketing para hoteles en el Quindío (`/marketing-para-hoteles-quindio/`)**: landing de SEO/AEO para hoteles boutique, fincas turísticas y glampings. Respuesta directa con la entidad 77 Studio SAS, Armenia, Quindío, sistema en cuatro piezas, WhatsApp con IA (fechas, tarifas, cómo llegar, políticas, calendario, PSE y paso a humano), visibilidad en IA sin prometer recomendaciones, testimonio público de Bio Habitat Hotel (sin cifras) y 8 FAQ. JSON-LD con `Service`, `FAQPage` y `BreadcrumbList`. El `Organization` de esta página lleva `legalName` 77 Studio SAS y no incluye `AggregateRating`. WhatsApp y teléfono solo en +57 314 849 0955. Entra al sitemap por la integración de Astro. `llms.txt` describe la página y `llms-full.txt` incluye sus FAQ.
+
+### Changed
+- **Enlazado interno**: el bloque de turismo de `/eje-cafetero/armenia/`, `/marketing/` y `/agentes-ia-whatsapp-colombia/` enlazan la landing de hoteles. El post `/blog/reservas-directas-hotel-finca-quindio/` también, y su `title` y `description` quedan más concretos para el resultado de búsqueda. El slug no cambia.
+
 ## [Unreleased] - 2026-12-02
 
 ### Fixed

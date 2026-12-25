@@ -15,6 +15,7 @@ import {
 import { OPENING_HOURS_NOTE, PHONE_DISPLAY, PHONE_E164, PHONE_WHATSAPP_DISPLAY } from '@/utils/nap';
 import { inlineMd } from '@/utils/inline-md';
 import type { RichLanding } from '@/data/rich-landings';
+import NicheLandingLinks from '@/components/local/NicheLandingLinks.astro';
 
 interface Crumb {
   name: string;
@@ -129,11 +130,19 @@ const showHours = !rich && (kind === 'hub' || city?.hasOffice);
             {city.sectors.map((sector) => (
               <div class="rounded-[20px] border border-stroke-2 bg-white p-5">
                 <h3 class="font-sora text-lg font-semibold text-background-13/90">{sector.title}</h3>
-                <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{sector.text}</p>
+                <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70" set:html={inlineMd(sector.text)} />
               </div>
             ))}
           </div>
         </section>
+        {city.slug === 'armenia' && (
+          <NicheLandingLinks
+            compact
+            headingId="nichos-armenia"
+            title="Marketing por nicho desde Armenia"
+            intro="Páginas de sector para empresas de Armenia y el Quindío. Cada landing está enfocada en su nicho."
+          />
+        )}
         <section aria-labelledby="servicios-ciudad">
           <h2 id="servicios-ciudad" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Servicios para esta ciudad</h2>
           <div class="mt-4 grid gap-3">

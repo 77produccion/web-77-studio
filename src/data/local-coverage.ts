@@ -208,7 +208,7 @@ export const CITIES: CityPage[] = [
       },
       {
         title: 'Turismo y hospitalidad',
-        text: 'Hoteles, operadores y restaurantes reciben las mismas preguntas por WhatsApp: fechas, cupos, cómo llegar, qué incluye. Si eso se responde a mano, se pierden reservas en temporada.',
+        text: 'Hoteles, fincas turísticas, glampings, operadores y restaurantes reciben las mismas preguntas por WhatsApp: fechas, cupos, cómo llegar, qué incluye. Si eso se responde a mano, se pierden reservas en temporada. Para hoteles, fincas turísticas y glampings, el sistema de reservas directas está en [marketing para hoteles en el Quindío](/marketing-para-hoteles-quindio/).',
       },
       {
         title: 'Comercio y servicios',

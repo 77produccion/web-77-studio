@@ -1,0 +1,211 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DualCTA from '@/components/DualCTA.astro';
+import { PHONE_DISPLAY, PHONE_E164 } from '@/utils/nap';
+import { nicheJsonLd } from '@/data/niche-landings/schema';
+import { WHATSAPP_PHONE, type NicheLanding } from '@/data/niche-landings/types';
+import { inlineMd } from '@/utils/inline-md';
+
+interface Props {
+  niche: NicheLanding;
+}
+
+const { niche } = Astro.props;
+const ld = nicheJsonLd(niche);
+const crumbs = [
+  { name: '77 Studio', path: '/' },
+  { name: 'Marketing', path: '/marketing/' },
+  { name: niche.crumbName, path: niche.path },
+];
+const linkClass = 'underline decoration-black/20 underline-offset-4 hover:text-opai-purple';
+---
+
+<BaseLayout
+  title={niche.title}
+  description={niche.description}
+  whatsappContext="marketing"
+  whatsappPhone={WHATSAPP_PHONE}
+  lang="es"
+  suppressWebPage
+>
+  <script is:inline type="application/ld+json" set:html={ld} />
+  <article class="bg-background-8">
+    <header class="bg-white pt-28 pb-14 sm:pt-36 sm:pb-16">
+      <div class="mx-auto max-w-3xl px-5">
+        <nav aria-label="Miga de pan" class="font-ibm-plex-mono text-[11px] uppercase tracking-[0.16em] text-background-13/50">
+          <ol class="flex flex-wrap gap-x-2 gap-y-1">
+            {crumbs.map((crumb, index) => (
+              <li class="flex items-center gap-2">
+                {index > 0 && <span aria-hidden="true">/</span>}
+                {index === crumbs.length - 1 ? (
+                  <span class="text-background-13/80">{crumb.name}</span>
+                ) : (
+                  <a href={crumb.path} class="hover:text-opai-purple">{crumb.name}</a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <p class="mt-6 font-ibm-plex-mono text-xs font-medium uppercase tracking-[0.18em] text-opai-purple">
+          {niche.eyebrow}
+        </p>
+        <h1 class="mt-3 font-sora text-4xl font-bold leading-[1.12] tracking-tight text-background-13 sm:text-5xl">{niche.h1}</h1>
+        <p id="respuesta-directa" class="mt-5 font-inter-tight text-lg leading-relaxed text-background-13/80">
+          {niche.directAnswer}
+        </p>
+        <p class="mt-4 font-inter-tight text-lg leading-relaxed text-background-13/70">
+          {niche.intro}
+        </p>
+        <div class="mt-8">
+          <DualCTA
+            whatsappMessage={niche.whatsappMessage}
+            whatsappPhone={WHATSAPP_PHONE}
+            whatsappText="Hablar por WhatsApp"
+            emailText="Contacto"
+            emailHref="/contacto/"
+            centered={false}
+          />
+        </div>
+        <p class="mt-4 font-inter-tight text-sm text-background-13/60">
+          WhatsApp y teléfono: <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
+        </p>
+      </div>
+    </header>
+
+    <div class="mx-auto max-w-3xl space-y-8 px-5 py-12">
+      <section aria-labelledby="problema">
+        <h2 id="problema" class="font-sora text-2xl font-semibold tracking-tight text-background-13">{niche.problemTitle}</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75" set:html={inlineMd(niche.problemIntro)} />
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          {niche.problems.map((item) => (
+            <div class="rounded-[20px] border border-stroke-2 bg-white p-5">
+              <h3 class="font-sora text-lg font-semibold text-background-13/90">{item.title}</h3>
+              <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="sistema">
+        <h2 id="sistema" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Un sistema en cuatro piezas</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          {niche.systemIntro}
+          {' '}
+          El servicio general de pauta está en <a class={linkClass} href="/marketing/">marketing</a>.
+          El agente de WhatsApp, en <a class={linkClass} href="/agentes-ia-whatsapp-colombia/">agentes de IA para WhatsApp en Colombia</a>.
+        </p>
+        <ol class="mt-4 grid gap-3 sm:grid-cols-2">
+          {niche.system.map((piece, index) => (
+            <li class="rounded-[20px] border border-stroke-2 bg-white p-5">
+              <p class="font-ibm-plex-mono text-xs text-opai-purple">0{index + 1}</p>
+              <h3 class="mt-1 font-sora text-lg font-semibold text-background-13">{piece.name}</h3>
+              <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{piece.text}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="whatsapp-nicho">
+        <h2 id="whatsapp-nicho" class="font-sora text-2xl font-semibold tracking-tight text-background-13">{niche.whatsappTitle}</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">{niche.whatsappIntro}</p>
+        <ul class="mt-4 list-disc space-y-2 pl-5 font-inter-tight leading-relaxed text-background-13/75">
+          {niche.whatsappPoints.map((point) => (
+            <li>{point}</li>
+          ))}
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          {niche.whatsappClose}
+          {' '}
+          El detalle del canal está en <a class={linkClass} href="/agentes-ia-whatsapp-colombia/">agentes de IA para WhatsApp en Colombia</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="visibilidad-ia">
+        <h2 id="visibilidad-ia" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Visibilidad en ChatGPT, Gemini y Google</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">{niche.aiIntro}</p>
+        <ul class="mt-4 list-disc space-y-2 pl-5 font-inter-tight leading-relaxed text-background-13/75">
+          {niche.aiPoints.map((point) => (
+            <li>{point}</li>
+          ))}
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          Cómo ver los clics que llegan desde las respuestas de Google está en <a class={linkClass} href="/blog/search-console-clics-desde-la-ia-de-google/">clics desde la IA de Google en Search Console</a>.
+        </p>
+      </section>
+
+      {niche.caseStudy && (
+        <section aria-labelledby="caso-publicado">
+          <h2 id="caso-publicado" class="font-sora text-2xl font-semibold tracking-tight text-background-13">{niche.caseStudy.title}</h2>
+          {niche.caseStudy.paragraphs.map((paragraph) => (
+            <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">{paragraph}</p>
+          ))}
+          <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+            El caso publicado está en <a class={linkClass} href={niche.caseStudy.href}>{niche.caseStudy.label}</a>.
+          </p>
+        </section>
+      )}
+
+      <section aria-labelledby="cobertura">
+        <h2 id="cobertura" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Cobertura: Quindío y el resto de Colombia</h2>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          La sede está en <strong class="font-semibold text-background-13">Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío</strong>, desde 2018. El teléfono y WhatsApp es <a class={`${linkClass} font-semibold`} href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>. La cobertura es nacional.
+        </p>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">{niche.coverageLead}</p>
+        <ul class="mt-3 flex flex-wrap gap-2">
+          {niche.places.map((place) => (
+            <li class="rounded-full border border-stroke-2 bg-white px-3 py-1 font-inter-tight text-sm text-background-13/80">{place}</li>
+          ))}
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">
+          Pereira, Manizales y el resto de Colombia entran en la cobertura nacional. La reunión de arranque es en la sede de Armenia o por videollamada. Horario del estudio (hora Colombia): lunes a viernes de 8:00 a. m. a 7:00 p. m.; sábados de 8:00 a. m. a 12:30 p. m.; domingos cerrado. El agente de WhatsApp del negocio puede responder fuera de ese horario.
+        </p>
+      </section>
+
+      <section aria-labelledby="para-quien">
+        <h2 id="para-quien" class="font-sora text-2xl font-semibold tracking-tight text-background-13">{niche.audienceTitle}</h2>
+        <ul class="mt-4 list-disc space-y-2 pl-5 font-inter-tight leading-relaxed text-background-13/75">
+          {niche.audienceItems.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+        <p class="mt-4 font-inter-tight leading-relaxed text-background-13/75">{niche.audienceClose}</p>
+      </section>
+
+      <section aria-labelledby="faq">
+        <h2 id="faq" class="font-sora text-2xl font-semibold tracking-tight text-background-13">Preguntas frecuentes</h2>
+        <div class="mt-4 divide-y divide-black/10 rounded-3xl border border-stroke-2 bg-white px-5">
+          {niche.faqs.map((faq) => (
+            <details class="group py-4">
+              <summary class="cursor-pointer list-none font-sora text-base font-semibold text-background-13/90 marker:content-none">
+                {faq.question}
+              </summary>
+              <p class="mt-2 font-inter-tight text-sm leading-relaxed text-background-13/70">{faq.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section class="rounded-3xl bg-background-13 px-6 py-8 text-white" aria-labelledby="cta-final">
+        <h2 id="cta-final" class="font-sora text-2xl font-semibold">{niche.ctaTitle}</h2>
+        <p class="mt-3 max-w-xl font-inter-tight text-sm leading-relaxed text-white/70">{niche.ctaText}</p>
+        <div class="mt-6">
+          <DualCTA
+            whatsappMessage={niche.whatsappMessage}
+            whatsappPhone={WHATSAPP_PHONE}
+            whatsappText="Hablar por WhatsApp"
+            emailText="Contacto"
+            emailHref="/contacto/"
+            centered={false}
+          />
+        </div>
+        <p class="mt-4 font-inter-tight text-sm leading-relaxed text-white/70">
+          al <a class="font-semibold text-white underline decoration-white/30 underline-offset-4" href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
+          {' '}o desde <a class="underline decoration-white/30 underline-offset-4 hover:text-white" href="/contacto/">Contacto</a>.
+        </p>
+        <p class="mt-4 font-inter-tight text-sm leading-relaxed text-white/60">
+          Cra. 14 #35 Norte-18, Oficina 405, Armenia, Quindío, Colombia · {PHONE_DISPLAY}
+        </p>
+      </section>
+    </div>
+  </article>
+</BaseLayout>
