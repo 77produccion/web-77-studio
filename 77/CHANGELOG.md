@@ -7,8 +7,12 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ---
 ## [Unreleased] - 2026-12-25
 
+### Added
+- **Yorman Sandoval en el roster (`TeamRosterSection.astro`)**: se suma como Editor de Video / Video Editor, en el área audiovisual justo después de Juan Nieto. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/yorman-sandoval.png` y `.webp`.
+
 ### Changed
 - **Roster del equipo (`TeamRosterSection.astro`)**: se retiran David González y Brandon Marín de la portada y de `/nosotros/` (español e inglés). El mosaico pasa de 10 a 8 columnas para que el resto del equipo quede continuo, sin huecos.
+- **Mosaico del roster a 9 columnas**: al incorporar a Yorman Sandoval, la grilla pasa de `grid-cols-8` a `grid-cols-9` y el ancho mínimo móvil queda en `720px` para que las 9 tarjetas se vean proporcionales. El equipo queda en 9 integrantes.
 - **WhatsApp comercial**: las landings `/marketing-para-...`, hoteles del Quindío y las páginas ricas del Eje Cafetero dejan de forzar `573148490955`. Botones, widget y `wa.me` usan Sofía `+1 202-933-7792`. El `tel:` y el NAP siguen en `+57 314 849 0955`.
 - **Testimonios de la portada**: se retira el texto de relleno de Aguardiente Antioqueño. Yamaha del Café y Universidad del Valle quedan sin enlace externo. En `/en/` las citas pasan a inglés.
 - **Contacto visible**: `gerencia@77studio.co` aparece en `/contacto/`, `/en/contacto/` y el pie. Los CTA que abren el formulario dejan de decir que escriben por email.
