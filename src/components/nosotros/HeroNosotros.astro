@@ -53,6 +53,12 @@ const heroImages = [
   <div class="relative z-10 mx-auto max-w-[1290px] px-4 sm:px-6">
     <div class="text-center max-w-4xl mx-auto">
       
+      {!isEn && 'eyebrow' in t.hero && (
+        <p class="mb-4 font-ibm-plex-mono text-[11px] font-medium tracking-[0.08em] text-opai-purple sm:text-xs">
+          {t.hero.eyebrow}
+        </p>
+      )}
+
       <!-- Main Headline -->
       <h1 data-text-reveal class="font-sora text-4xl sm:text-6xl lg:text-[62px] font-bold tracking-tight text-background-13 leading-[1.12] mb-6 drop-shadow-sm">
         {t.hero.headline}<span class="bg-gradient-to-r from-background-13 via-opai-purple to-background-13 bg-clip-text text-transparent">{t.hero.headlineHighlight}</span>

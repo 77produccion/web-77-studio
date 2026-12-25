@@ -3,14 +3,18 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import HeroNosotros from '@/components/nosotros/HeroNosotros.astro';
 import TeamRosterSection from '@/components/nosotros/TeamRosterSection.astro';
+import NosotrosReviewsSection from '@/components/nosotros/NosotrosReviewsSection.astro';
+import NosotrosBrandFaq from '@/components/nosotros/NosotrosBrandFaq.astro';
 import EvolutionTimeline from '@/components/nosotros/EvolutionTimeline.astro';
 import PhilosophySection from '@/components/nosotros/PhilosophySection.astro';
 import TeamCapabilitiesGrid from '@/components/nosotros/TeamCapabilitiesGrid.astro';
 import GlobalPresenceSection from '@/components/nosotros/GlobalPresenceSection.astro';
 import NosotrosContactSection from '@/components/nosotros/NosotrosContactSection.astro';
 import { getNosotrosTranslations } from '@/lib/i18n/pages/nosotros';
+import { nosotrosFaqJsonLd } from '@/data/nosotros-brand';
 
 const t = getNosotrosTranslations('es');
+const faqLd = JSON.stringify(nosotrosFaqJsonLd()).replace(/</g, '\\u003c');
 ---
 
 <BaseLayout
@@ -19,11 +23,17 @@ const t = getNosotrosTranslations('es');
   whatsappContext="nosotros"
   heroImage="/img/bgs/full-team.webp"
 >
+  <script is:inline type="application/ld+json" set:html={faqLd} />
+
   <!-- 01. Hero Section con propuesta de valor institucional y modelo operativo -->
   <HeroNosotros />
 
   <!-- 02. Roster Interactivo del Equipo (Fighter Selection Stage) -->
   <TeamRosterSection />
+
+  <!-- 02b. Opiniones visibles y preguntas de marca -->
+  <NosotrosReviewsSection />
+  <NosotrosBrandFaq />
 
   <!-- 03. Línea de Evolución y Madurez Técnica -->
   <EvolutionTimeline />
