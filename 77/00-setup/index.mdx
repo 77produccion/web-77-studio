@@ -142,10 +142,11 @@ PUBLIC_API_URL=https://api.77.studio/v1/leads
 # Formulario comercial (/api/contact/). No uses PUBLIC_API_URL para esto:
 # el sitio no tiene credenciales de ese CRM. El correo sale por Resend.
 # RESEND_API_KEY y CONTACT_FROM_EMAIL son obligatorias en Vercel (Production y Preview).
-# CONTACT_FROM_EMAIL tiene que ser un remitente del dominio verificado en Resend.
+# CONTACT_FROM_EMAIL tiene que ser un remitente del dominio o subdominio verificado en Resend.
+# Un subdominio como portal.77studio.co es válido si está verificado; no hace falta que sea exactamente 77studio.co.
 # CONTACT_TO_EMAIL es opcional; si falta, el destino es gerencia@77studio.co.
 RESEND_API_KEY=
-CONTACT_FROM_EMAIL=77 Studio <notificaciones@77studio.co>
+CONTACT_FROM_EMAIL=77 Studio <notificaciones@portal.77studio.co>
 CONTACT_TO_EMAIL=gerencia@77studio.co
 
 # Medición y publicidad

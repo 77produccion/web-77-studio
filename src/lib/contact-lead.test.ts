@@ -128,6 +128,24 @@ describe('contact lead delivery', () => {
     assert.equal(sent[0].from, 'notificaciones@77studio.co');
   });
 
+  it('accepts the verified portal subdomain as the Resend sender', async () => {
+    const fromEmail = '77 Studio <notificaciones@portal.77studio.co>';
+    const { response, sent, body } = await submit(VALID, {
+      origin: 'https://web-77-studio.vercel.app',
+      env: {
+        resendApiKey: 're_test_key',
+        fromEmail,
+        toEmail: 'gerencia@77studio.co',
+      },
+    });
+    assert.equal(response.status, 200);
+    assert.deepEqual(body, { ok: true });
+    assert.equal(sent.length, 1);
+    assert.equal(sent[0].from, fromEmail);
+    assert.equal(sent[0].to, 'gerencia@77studio.co');
+    assert.equal(sent[0].replyTo, 'ana@acme.com');
+  });
+
   it('rejects invalid leads and does not send them', async () => {
     const cases = [
       { ...VALID, email: 'no-es-correo' },
@@ -292,6 +310,21 @@ describe('readContactEnv', () => {
         resendApiKey: 're_live',
         fromEmail: 'notificaciones@77studio.co',
         toEmail: undefined,
+      },
+    );
+  });
+
+  it('keeps the Vercel sender on portal.77studio.co and the studio inbox', () => {
+    assert.deepEqual(
+      readContactEnv({
+        RESEND_API_KEY: 're_live',
+        CONTACT_FROM_EMAIL: '77 Studio <notificaciones@portal.77studio.co>',
+        CONTACT_TO_EMAIL: 'gerencia@77studio.co',
+      }),
+      {
+        resendApiKey: 're_live',
+        fromEmail: '77 Studio <notificaciones@portal.77studio.co>',
+        toEmail: 'gerencia@77studio.co',
       },
     );
   });

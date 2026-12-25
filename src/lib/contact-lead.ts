@@ -105,7 +105,7 @@ export function isEmail(value: string): boolean {
   return value.length <= 160 && EMAIL_PATTERN.test(value) && !value.includes('..');
 }
 
-/** Acepta `correo@dominio` o `Nombre <correo@dominio>`. */
+/** Acepta `correo@dominio` o `Nombre <correo@dominio>`. El dominio puede ser un subdominio verificado, p. ej. `portal.77studio.co`. */
 export function parseMailbox(value: string): string | undefined {
   const trimmed = value.trim();
   const wrapped = trimmed.match(/^(.*)<([^<>]+)>\s*$/);
