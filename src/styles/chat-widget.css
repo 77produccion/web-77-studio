@@ -700,6 +700,25 @@
 }
 
 /* Adaptabilidad Móvil */
+@media (max-width: 1023px) {
+  .ai-chat-widget {
+    bottom: 16px;
+    right: 16px;
+  }
+
+  .chat-trigger-btn,
+  .trigger-badge-count {
+    display: none !important;
+  }
+
+  .chat-window {
+    width: calc(100vw - 32px);
+    height: min(560px, 82vh);
+    bottom: 0;
+    right: 0;
+  }
+}
+
 @media (max-width: 480px) {
   .ai-chat-widget {
     bottom: 16px;
@@ -711,10 +730,5 @@
     height: min(560px, 82vh);
     bottom: 0;
     right: 0;
-  }
-
-  .chat-trigger-btn {
-    width: 58px;
-    height: 58px;
   }
 }

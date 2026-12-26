@@ -5,6 +5,11 @@ Todos los cambios notables en este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
+## [Unreleased] - 2026-12-26
+
+### Fixed
+- **UX móvil de contacto (`WhatsAppFloating.astro`, `MobileContactFab.astro`, `Header.astro`, `ContactForm.astro`, `animations.ts`)**: el globo de WhatsApp ya no se abre solo por timer, scroll ni hover. En viewports menores a 1024 px queda un único botón flotante compacto que abre WhatsApp o el chat de Sofía solo con clic, y se oculta junto con el chat mientras el menú móvil está abierto. El ancla `#contacto` apunta al bloque del formulario, con `scroll-margin-top` para el header fijo; el formulario se muestra sin `opacity: 0` ni blur al entrar por hash, al cargar `/#contacto` o `/en/#contacto`, y en móvil/tablet. Los campos usan `text-base` (16 px), `autocomplete` estándar y validación en el idioma de la página, sin el tooltip nativo en inglés. El selector `ES / EN` del menú móvil mide al menos 44×44 px y el `body` bloquea el scroll mientras el menú está abierto. `click_whatsapp`, `chat_open`, `form_submit` y `generate_lead` siguen igual; `POST /api/contact/` y el honeypot `fax_number` no cambian.
+
 ## [Unreleased] - 2026-12-25
 
 ### Added

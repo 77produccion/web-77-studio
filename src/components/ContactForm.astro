@@ -15,6 +15,7 @@ const { originPage = 'home', className = '' } = Astro.props;
 const t = uiTranslations[currentLang].contactForm;
 const phoneRequired = currentLang !== 'en';
 const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
+const fieldClass = "w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-base text-background-13 font-inter-tight placeholder:text-background-13/40 focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all";
 ---
 
 <div class={`rounded-[24px] border border-black/10 bg-white p-7 sm:p-9 shadow-sm ${className}`}>
@@ -28,7 +29,19 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
     </p>
   </div>
 
-  <form id="lead-contact-form" class="relative space-y-4" action="/api/contact/" method="POST">
+  <form
+    id="lead-contact-form"
+    class="relative space-y-4"
+    action="/api/contact/"
+    method="POST"
+    novalidate
+    data-lang={currentLang}
+    data-phone-required={phoneRequired ? 'true' : 'false'}
+    data-validation-required={t.validationRequired}
+    data-validation-email={t.validationEmail}
+    data-validation-select={t.validationSelect}
+    data-validation-phone={t.validationPhone}
+  >
     <!-- Hidden Origin & Language Field for Analytics -->
     <input type="hidden" name="origin_page" value={originPage} id="form-origin-page" />
     <input type="hidden" name="lang" value={currentLang} id="form-lang" />
@@ -50,9 +63,11 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
           id="contact-name"
           name="name"
           required
+          autocomplete="name"
           placeholder={t.namePlaceholder}
-          class="w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-sm text-background-13 font-inter-tight placeholder:text-background-13/40 focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all"
+          class={fieldClass}
         />
+        <p class="contact-field-error mt-1.5 hidden font-inter-tight text-xs text-red-700" id="contact-name-error"></p>
       </div>
 
       <div>
@@ -63,8 +78,9 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
           type="text"
           id="contact-company"
           name="company"
+          autocomplete="organization"
           placeholder={t.companyPlaceholder}
-          class="w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-sm text-background-13 font-inter-tight placeholder:text-background-13/40 focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all"
+          class={fieldClass}
         />
       </div>
     </div>
@@ -80,9 +96,12 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
           id="contact-email"
           name="email"
           required
+          autocomplete="email"
+          inputmode="email"
           placeholder={t.emailPlaceholder}
-          class="w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-sm text-background-13 font-inter-tight placeholder:text-background-13/40 focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all"
+          class={fieldClass}
         />
+        <p class="contact-field-error mt-1.5 hidden font-inter-tight text-xs text-red-700" id="contact-email-error"></p>
       </div>
 
       <div>
@@ -94,9 +113,12 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
           id="contact-phone"
           name="phone"
           required={phoneRequired}
+          autocomplete="tel"
+          inputmode="tel"
           placeholder={t.phonePlaceholder}
-          class="w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-sm text-background-13 font-inter-tight placeholder:text-background-13/40 focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all"
+          class={fieldClass}
         />
+        <p class="contact-field-error mt-1.5 hidden font-inter-tight text-xs text-red-700" id="contact-phone-error"></p>
       </div>
     </div>
 
@@ -109,13 +131,14 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
         id="contact-service"
         name="service"
         required
-        class="w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-sm text-background-13 font-inter-tight focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all"
+        class={fieldClass}
       >
         <option value="" disabled selected>{t.serviceSelectPlaceholder}</option>
         {t.servicesOptions.map((opt) => (
           <option value={opt.value}>{opt.label}</option>
         ))}
       </select>
+      <p class="contact-field-error mt-1.5 hidden font-inter-tight text-xs text-red-700" id="contact-service-error"></p>
     </div>
 
     <!-- Message -->
@@ -128,7 +151,7 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
         name="message"
         rows="3"
         placeholder={t.messagePlaceholder}
-        class="w-full rounded-xl border border-black/10 bg-slate-50 px-4 py-3 text-sm text-background-13 font-inter-tight placeholder:text-background-13/40 focus:bg-white focus:border-opai-purple focus:outline-none focus:ring-2 focus:ring-opai-purple/20 transition-all"
+        class={fieldClass}
       ></textarea>
     </div>
 
@@ -195,16 +218,84 @@ const whatsappUrl = getWhatsAppUrl('contacto', undefined, currentLang);
     delete form?.dataset.submitting;
   }
 
+  function fieldErrorEl(field: HTMLElement) {
+    return document.getElementById(`${field.id}-error`);
+  }
+
+  function setFieldError(field: HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement, message: string) {
+    const errorEl = fieldErrorEl(field);
+    field.setAttribute('aria-invalid', message ? 'true' : 'false');
+    if (message) {
+      field.setAttribute('aria-describedby', `${field.id}-error`);
+      if (errorEl) {
+        errorEl.textContent = message;
+        errorEl.classList.remove('hidden');
+      }
+    } else {
+      field.removeAttribute('aria-describedby');
+      if (errorEl) {
+        errorEl.textContent = '';
+        errorEl.classList.add('hidden');
+      }
+    }
+  }
+
+  function validateContactForm(currentForm: HTMLFormElement) {
+    const requiredMsg = currentForm.dataset.validationRequired || 'Completa este campo.';
+    const emailMsg = currentForm.dataset.validationEmail || 'Escribe un correo válido.';
+    const selectMsg = currentForm.dataset.validationSelect || 'Selecciona un área de interés.';
+    const phoneMsg = currentForm.dataset.validationPhone || 'Escribe un teléfono o WhatsApp válido.';
+    const phoneRequired = currentForm.dataset.phoneRequired === 'true';
+    const fields = [
+      currentForm.querySelector<HTMLInputElement>('#contact-name'),
+      currentForm.querySelector<HTMLInputElement>('#contact-email'),
+      currentForm.querySelector<HTMLInputElement>('#contact-phone'),
+      currentForm.querySelector<HTMLSelectElement>('#contact-service'),
+    ];
+
+    let firstInvalid: HTMLElement | null = null;
+
+    fields.forEach((field) => {
+      if (!field) return;
+      const value = field.value.trim();
+      let message = '';
+
+      if (field.id === 'contact-service') {
+        if (!value) message = selectMsg;
+      } else if (field.id === 'contact-phone') {
+        if (!value && phoneRequired) message = requiredMsg;
+        else if (value && value.replace(/\D/g, '').length < 7) message = phoneMsg;
+      } else if (!value) {
+        message = requiredMsg;
+      } else if (field.id === 'contact-email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        message = emailMsg;
+      }
+
+      setFieldError(field, message);
+      if (message && !firstInvalid) firstInvalid = field;
+    });
+
+    if (firstInvalid) {
+      firstInvalid.focus();
+      return false;
+    }
+    return true;
+  }
+
   if (form) {
     if (submittedAtInput) {
       submittedAtInput.value = new Date().toISOString();
     }
 
+    form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('input, select, textarea').forEach((field) => {
+      field.addEventListener('input', () => setFieldError(field, ''));
+      field.addEventListener('change', () => setFieldError(field, ''));
+    });
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (form.dataset.submitting === 'true') return;
-      if (!form.checkValidity()) {
-        form.reportValidity();
+      if (!validateContactForm(form)) {
         return;
       }
 
