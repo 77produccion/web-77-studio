@@ -23,39 +23,33 @@ const t = getHomeTranslations('es');
   description={t.meta.description}
   whatsappContext="home"
 >
-  <!-- 01. Hero Section con métricas en vivo y CTAs duales -->
+  <!-- 01. Hero: propuesta de valor y CTAs -->
   <HeroHome />
 
   <div class="home-below-fold">
-  <!-- Metrics and Integrations Section (Light-Adapted) -->
-  <MetricsAndIntegrations />
+    <!-- 02. Servicios, inmediatamente después del Hero -->
+    <EcosystemSection />
 
-  <!-- 02. Presencia Internacional Colombia ↔ USA -->
-  <InternationalPresence />
+    <!-- El reto, como puente hacia resultados -->
+    <PainPointsSection />
 
-  <CoverageBand />
+    <!-- 03. Resultados y prueba social: métricas, logos, casos y testimonios -->
+    <MetricsAndIntegrations />
+    <CaseSpotlight variant="home" />
+    <TestimonialsSection />
 
-  <!-- Roster Interactivo del Equipo (Stage de Mosaicos) -->
-  <TeamRosterSection />
+    <!-- Presencia, cobertura, filosofía y proceso, antes del equipo -->
+    <InternationalPresence />
+    <CoverageBand />
+    <PhilosophySection />
+    <ProcessSection />
 
-  <!-- 03. El Reto: 5 Puntos de Dolor del Cliente -->
-  <PainPointsSection />
+    <!-- 04. Equipo, justo antes del contacto -->
+    <div id="equipo" class="home-equipo-anchor">
+      <TeamRosterSection />
+    </div>
 
-  <!-- 04. Un Solo Partner Digital: Diagrama de Ecosistema Integrado -->
-  <EcosystemSection />
-
-  <!-- 05. Filosofía de Trabajo y Acordeón Interactivo -->
-  <PhilosophySection />
-
-  <!-- 06b. Prueba Social & Testimonios Reales -->
-  <TestimonialsSection />
-
-  <CaseSpotlight variant="home" />
-
-  <!-- 07. Proceso de Trabajo en 4 Pasos -->
-  <ProcessSection />
-
-  <!-- 08. Sección de Contacto Dual (WhatsApp + Formulario Comercial) -->
-  <ContactSection />
+    <!-- 05. Formulario de contacto y cierre -->
+    <ContactSection />
   </div>
 </BaseLayout>

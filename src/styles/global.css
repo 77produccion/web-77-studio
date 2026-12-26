@@ -236,14 +236,27 @@
   contain-intrinsic-size: auto 720px;
 }
 
-/* El hash #contacto necesita el layout real; si no, el salto cae miles de px arriba. */
+/* El hash necesita el layout real; si no, el salto cae miles de px arriba. */
 html:has(#contacto:target) .home-below-fold > *,
+html:has(#servicios:target) .home-below-fold > *,
+html:has(#casos-de-exito:target) .home-below-fold > *,
+html:has(#casos:target) .home-below-fold > *,
+html:has(#equipo:target) .home-below-fold > *,
+html:has(#proceso:target) .home-below-fold > *,
+html:has(#resultados:target) .home-below-fold > *,
 .home-below-fold.is-hash-ready > * {
   content-visibility: visible;
 }
 
 #contacto,
-.contact-form-anchor {
+.contact-form-anchor,
+#servicios,
+#casos-de-exito,
+#casos,
+#equipo,
+#proceso,
+#resultados,
+.home-equipo-anchor {
   scroll-margin-top: 7rem;
 }
 

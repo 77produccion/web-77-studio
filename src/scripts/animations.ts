@@ -164,13 +164,19 @@ function revealAnimated(el: HTMLElement | null) {
   });
 }
 
-function revealContactAnchor() {
+function revealHomeHashLayout() {
   if (typeof window === 'undefined') return;
-  if (window.location.hash !== '#contacto') return;
+  if (!window.location.hash) return;
 
   document.querySelectorAll<HTMLElement>('.home-below-fold').forEach((wrap) => {
     wrap.classList.add('is-hash-ready');
   });
+}
+
+function revealContactAnchor() {
+  if (typeof window === 'undefined') return;
+  revealHomeHashLayout();
+  if (window.location.hash !== '#contacto') return;
 
   const target = document.getElementById('contacto');
   revealAnimated(target);
@@ -197,9 +203,11 @@ function revealContactAnchor() {
 
 if (typeof window !== 'undefined') {
   window.addEventListener('hashchange', () => {
+    revealHomeHashLayout();
     revealContactAnchor();
   });
   window.addEventListener('load', () => {
+    revealHomeHashLayout();
     revealContactAnchor();
   });
   document.addEventListener('click', (event) => {
