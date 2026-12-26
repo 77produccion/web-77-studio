@@ -2,6 +2,7 @@
 // src/pages/en/index.astro
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import HeroHome from '@/components/home/HeroHome.astro';
+import CaseSpotlight from '@/components/casos/CaseSpotlight.astro';
 import MetricsAndIntegrations from '@/components/home/MetricsAndIntegrations.astro';
 import InternationalPresence from '@/components/home/InternationalPresence.astro';
 import TeamRosterSection from '@/components/nosotros/TeamRosterSection.astro';
@@ -24,37 +25,33 @@ const t = getHomeTranslations(lang);
   whatsappContext="home"
   lang={lang}
 >
-  <!-- 01. Hero Section with Live Metrics and Dual CTAs -->
+  <!-- 01. Hero: value proposition and CTAs -->
   <HeroHome lang={lang} />
 
   <div class="home-below-fold">
-  <!-- Metrics and Integrations Section -->
-  <MetricsAndIntegrations lang={lang} />
+    <!-- 02. Services, immediately after the Hero -->
+    <EcosystemSection lang={lang} />
 
-  <!-- 02. International Presence Colombia ↔ USA -->
-  <InternationalPresence lang={lang} />
+    <!-- The challenge, as a bridge into results -->
+    <PainPointsSection lang={lang} />
 
-  <CoverageBand lang={lang} />
+    <!-- 03. Results and social proof: metrics, logos, cases, and testimonials -->
+    <MetricsAndIntegrations lang={lang} />
+    <CaseSpotlight variant="home" lang={lang} />
+    <TestimonialsSection lang={lang} />
 
-  <!-- Team Roster Stage (Fighter Selection) -->
-  <TeamRosterSection lang={lang} />
+    <!-- Presence, coverage, philosophy, and process, before the team -->
+    <InternationalPresence lang={lang} />
+    <CoverageBand lang={lang} />
+    <PhilosophySection lang={lang} />
+    <ProcessSection lang={lang} />
 
-  <!-- 03. The Challenge: 5 Client Growth Bottlenecks -->
-  <PainPointsSection lang={lang} />
+    <!-- 04. Team, immediately before contact -->
+    <div id="equipo" class="home-equipo-anchor">
+      <TeamRosterSection lang={lang} />
+    </div>
 
-  <!-- 04. One Single Digital Partner: Integrated Ecosystem -->
-  <EcosystemSection lang={lang} />
-
-  <!-- 05. Philosophy Section & Interactive Accordion -->
-  <PhilosophySection lang={lang} />
-
-  <!-- 06. Real Testimonials & Social Proof -->
-  <TestimonialsSection lang={lang} />
-
-  <!-- 07. 4-Step Working Process -->
-  <ProcessSection lang={lang} />
-
-  <!-- 08. Direct Commercial Contact (WhatsApp + Consultation Form) -->
-  <ContactSection lang={lang} />
+    <!-- 05. Contact form and closing -->
+    <ContactSection lang={lang} />
   </div>
 </BaseLayout>
