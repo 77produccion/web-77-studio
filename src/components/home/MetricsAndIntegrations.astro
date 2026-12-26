@@ -85,19 +85,19 @@ const platforms = [
 ];
 ---
 
-<section class="py-16 sm:py-24 bg-slate-50 border-t border-black/5">
-  <div class="mx-auto max-w-[1290px] px-4 sm:px-6 space-y-16">
+<section id="resultados" class="py-12 sm:py-20 lg:py-24 bg-slate-50 border-t border-black/5">
+  <div class="mx-auto max-w-[1290px] px-4 sm:px-6 space-y-10 sm:space-y-16">
     
-    <!-- 4 Metrics Grid -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <!-- 4 Metrics Grid: 2×2 on mobile, 4 columns from desktop -->
+    <div class="metrics-grid grid grid-cols-2 lg:grid-cols-4 items-stretch gap-3 sm:gap-4 lg:gap-6">
       {metrics.map((m) => (
-        <div class="metric-card rounded-3xl bg-white p-8 sm:p-10 border border-black/5 shadow-[0_8px_30px_rgb(0,0,0,0.02)]">
+        <div class="metric-card min-w-0 rounded-2xl sm:rounded-3xl bg-white p-3.5 sm:p-6 lg:p-8 border border-black/5 shadow-[0_8px_30px_rgb(0,0,0,0.02)]">
           <!-- Background Grainy Gradient Aura (Pure CSS 0-KB payload) -->
           <div class="card-aura-bg" style={`background-image: ${m.auraGradient}`}></div>
-          <div class="metric-card-content flex flex-col items-center text-center space-y-2.5">
-            <span class="font-sora text-4xl sm:text-5xl font-extrabold text-background-13 leading-none">{m.value}</span>
-            <span class="font-sora text-base font-semibold text-background-13/90 leading-tight">{m.label}</span>
-            <span class="font-inter-tight text-xs text-background-13/60 leading-relaxed">{m.desc}</span>
+          <div class="metric-card-content flex h-full flex-col items-center justify-center text-center space-y-1.5 sm:space-y-2.5">
+            <span class="font-sora text-2xl sm:text-4xl lg:text-5xl font-extrabold text-background-13 leading-none">{m.value}</span>
+            <span class="font-sora text-[11px] sm:text-sm lg:text-base font-semibold text-background-13/90 leading-tight">{m.label}</span>
+            <span class="font-inter-tight text-[10px] sm:text-xs text-background-13/60 leading-snug sm:leading-relaxed">{m.desc}</span>
           </div>
         </div>
       ))}
@@ -268,13 +268,30 @@ const platforms = [
 </script>
 
 <style>
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 1024px) {
+    .metrics-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
   /* Metric Cards SpotLight Aura */
   .metric-card {
     position: relative;
     overflow: hidden;
+    min-height: 8.75rem;
     transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.5s ease, box-shadow 0.5s ease;
     --mouse-x: 50%;
     --mouse-y: 50%;
+  }
+
+  @media (min-width: 640px) {
+    .metric-card {
+      min-height: 11.5rem;
+    }
   }
   
   .metric-card:hover {
