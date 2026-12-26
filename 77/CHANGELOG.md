@@ -7,7 +7,11 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 ---
 ## [Unreleased] - 2026-12-26
 
+### Added
+- **Jonás Sánchez en el roster (`TeamRosterSection.astro`)**: se suma como Editor de Video / Video Editor, en el área audiovisual junto a Yorman Sandoval e Isabella Pernía. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/jonas-sanchez.png` y `.webp`.
+
 ### Changed
+- **Mosaico del roster a 11 columnas**: al incorporar a Jonás Sánchez, la grilla pasa de `grid-cols-10` a `grid-cols-11` y el ancho mínimo móvil queda en `880px` para que las 11 tarjetas se vean proporcionales. El equipo queda en 11 integrantes.
 - **Portada móvil más corta (`InternationalPresence.astro`, `CoverageBand.astro`, `PhilosophySection.astro`, `ProcessSection.astro`)**: en `/` y `/en/`, a `≤ 768px`, se reduce el padding de presencia, cobertura, filosofía y proceso. Filosofía pasa a una grilla `2×2` de `<details>` y el proceso a 4 tarjetas compactas `2×2` con la descripción en el DOM. El orden de secciones y el layout de escritorio (`1440px`) se mantienen.
 - **Orden de conversión de la portada (`src/pages/index.astro`, `src/pages/en/index.astro`)**: `/` y `/en/` quedan en Hero → Servicios (`#servicios`) → Resultados y prueba social (métricas, logos, casos y testimonios) → presencia, cobertura, filosofía y proceso → Equipo (`#equipo`, 10 integrantes) → `#contacto`. Las 4 métricas (`+310%`, `< 45s`, `-42%`, `100%`) salen de debajo del Hero y entran en Resultados. En móvil (`≤ 640px`) se ven en una grilla compacta `2×2`; desde `1024px` siguen en 4 columnas. `/en/` suma el mismo `CaseSpotlight` que la portada en español.
 
