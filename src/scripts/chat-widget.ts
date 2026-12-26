@@ -106,11 +106,11 @@ export function init77ChatWidget() {
     }
   }
 
-  // 2. Restaurar Estado desde sessionStorage
+  // 2. Restaurar historial desde sessionStorage. El panel siempre inicia cerrado
+  // al cargar o navegar; solo se abre con un clic explícito del usuario.
   function loadSavedState() {
     try {
       const savedHistory = sessionStorage.getItem(STORAGE_KEY_HISTORY);
-      const isOpen = sessionStorage.getItem(STORAGE_KEY_OPEN) === 'true';
       const isBadgeHidden = sessionStorage.getItem(STORAGE_KEY_BADGE) === 'true';
 
       if (isBadgeHidden && triggerBadgeCount) {
@@ -124,11 +124,15 @@ export function init77ChatWidget() {
         appendInitialWelcome();
       }
 
-      if (isOpen && chatWindow) {
-        chatWindow.classList.add('open');
+      if (chatWindow) {
+        chatWindow.classList.remove('open');
       }
+      sessionStorage.setItem(STORAGE_KEY_OPEN, 'false');
     } catch (err) {
       console.warn('No se pudo restaurar estado de sessionStorage:', err);
+      if (chatWindow) {
+        chatWindow.classList.remove('open');
+      }
       appendInitialWelcome();
     }
   }
