@@ -236,6 +236,40 @@
   contain-intrinsic-size: auto 720px;
 }
 
+/* El hash #contacto necesita el layout real; si no, el salto cae miles de px arriba. */
+html:has(#contacto:target) .home-below-fold > *,
+.home-below-fold.is-hash-ready > * {
+  content-visibility: visible;
+}
+
+#contacto,
+.contact-form-anchor {
+  scroll-margin-top: 7rem;
+}
+
+#contacto:target,
+#contacto:target [data-opai-animate],
+.contact-form-anchor[data-opai-animate],
+.contact-form-anchor [data-opai-animate] {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+@media (max-width: 1023px) {
+  .contact-form-anchor[data-opai-animate],
+  .contact-form-anchor [data-opai-animate],
+  #contacto[data-opai-animate] {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+body.mobile-nav-open {
+  overflow: hidden;
+}
+
 /* El hero no espera a JavaScript para verse. */
 .hero-static,
 .hero-static [data-text-reveal],

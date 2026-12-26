@@ -1,0 +1,220 @@
+---
+// src/components/MobileContactFab.astro
+import { getWhatsAppUrl, type WhatsAppContext } from '@/utils/whatsapp';
+import { uiTranslations, type SupportedLocale } from '@/lib/i18n/ui';
+
+interface Props {
+  whatsappContext?: WhatsAppContext;
+  whatsappPhone?: string;
+  lang?: SupportedLocale;
+}
+
+const currentLang = (Astro.props.lang || (Astro.currentLocale as SupportedLocale) || 'es') as SupportedLocale;
+const { whatsappContext = 'home', whatsappPhone } = Astro.props;
+const t = uiTranslations[currentLang].mobileFab;
+const whatsappUrl = getWhatsAppUrl(whatsappContext, whatsappPhone, currentLang);
+---
+
+<div class="mobile-contact-fab" id="mobileContactFab">
+  <div class="mobile-contact-fab-actions" id="mobileContactFabActions" hidden>
+    <a
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mobile-contact-fab-action mobile-contact-fab-whatsapp"
+      data-track-event="click_whatsapp"
+      data-track-variant="mobile_fab"
+      data-track-location="mobile_fab"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+      </svg>
+      <span>{t.whatsapp}</span>
+    </a>
+    <button
+      type="button"
+      class="mobile-contact-fab-action mobile-contact-fab-chat"
+      id="mobileChatOpenBtn"
+    >
+      <img src="/img/77studio.webp" alt="" width="18" height="18" />
+      <span>{t.chat}</span>
+    </button>
+  </div>
+
+  <button
+    type="button"
+    class="mobile-contact-fab-btn"
+    id="mobileContactFabBtn"
+    aria-expanded="false"
+    aria-controls="mobileContactFabActions"
+    aria-label={t.openLabel}
+    data-open-label={t.openLabel}
+    data-close-label={t.closeLabel}
+  >
+    <svg class="mobile-contact-fab-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8M8 14h5" />
+      <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a8.5 8.5 0 01-12.4 7.5L3 21l1.6-4.2A8.5 8.5 0 1121 12z" />
+    </svg>
+    <svg class="mobile-contact-fab-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  </button>
+</div>
+
+<style>
+  .mobile-contact-fab {
+    display: none;
+  }
+
+  @media (max-width: 1023px) {
+    .mobile-contact-fab {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 99999;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .mobile-contact-fab.is-chat-open {
+      display: none;
+    }
+  }
+
+  .mobile-contact-fab-btn {
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 999px;
+    background: #191d2a;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
+    cursor: pointer;
+  }
+
+  .mobile-contact-fab-btn svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .mobile-contact-fab-icon-close,
+  .mobile-contact-fab.is-open .mobile-contact-fab-icon-open {
+    display: none;
+  }
+
+  .mobile-contact-fab.is-open .mobile-contact-fab-icon-close {
+    display: block;
+  }
+
+  .mobile-contact-fab-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 168px;
+  }
+
+  .mobile-contact-fab-actions[hidden] {
+    display: none;
+  }
+
+  .mobile-contact-fab-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+    color: #0a0a0a;
+    font-family: var(--font-ibm-plex-mono, ui-monospace, monospace);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+    cursor: pointer;
+  }
+
+  .mobile-contact-fab-action svg,
+  .mobile-contact-fab-action img {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+    object-fit: contain;
+  }
+
+  .mobile-contact-fab-whatsapp {
+    background: #128c7e;
+    color: #fff;
+  }
+
+  .mobile-contact-fab-chat {
+    background: #6d28d9;
+    color: #fff;
+  }
+</style>
+
+<script>
+  function initMobileContactFab() {
+    const root = document.getElementById('mobileContactFab');
+    const toggle = document.getElementById('mobileContactFabBtn');
+    const actions = document.getElementById('mobileContactFabActions');
+    const chatBtn = document.getElementById('mobileChatOpenBtn');
+    if (!root || !toggle || !actions || root.dataset.initialized === 'true') return;
+    root.dataset.initialized = 'true';
+
+    const openLabel = toggle.getAttribute('data-open-label') || 'Open';
+    const closeLabel = toggle.getAttribute('data-close-label') || 'Close';
+
+    function setOpen(open: boolean) {
+      root.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? closeLabel : openLabel);
+      if (open) actions.removeAttribute('hidden');
+      else actions.setAttribute('hidden', '');
+    }
+
+    toggle.addEventListener('click', () => {
+      setOpen(!root.classList.contains('is-open'));
+    });
+
+    chatBtn?.addEventListener('click', () => {
+      setOpen(false);
+      const trigger = document.getElementById('chatTriggerBtn');
+      if (trigger) {
+        trigger.click();
+        return;
+      }
+      const openChat = (window as Window & { open77Chat?: () => void }).open77Chat;
+      openChat?.();
+    });
+
+    const chatWindow = document.getElementById('chatWindow');
+    if (chatWindow) {
+      const syncChatOpen = () => {
+        root.classList.toggle('is-chat-open', chatWindow.classList.contains('open'));
+      };
+      syncChatOpen();
+      new MutationObserver(syncChatOpen).observe(chatWindow, { attributes: true, attributeFilter: ['class'] });
+    }
+
+    document.addEventListener('click', (event) => {
+      if (!root.classList.contains('is-open')) return;
+      const target = event.target;
+      if (target instanceof Node && root.contains(target)) return;
+      setOpen(false);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initMobileContactFab);
+  } else {
+    initMobileContactFab();
+  }
+  document.addEventListener('astro:page-load', initMobileContactFab);
+</script>

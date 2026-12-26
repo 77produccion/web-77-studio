@@ -6,6 +6,7 @@ import Footer from '@/components/Footer.astro';
 import MobileStickyBar from '@/components/MobileStickyBar.astro';
 import AIChatWidget from '@/components/chat/AIChatWidget.astro';
 import WhatsAppFloating from '@/components/WhatsAppFloating.astro';
+import MobileContactFab from '@/components/MobileContactFab.astro';
 import { DEFAULT_SEO, buildStructuredData, directoryPath, toPublicUrl } from '@/utils/seo';
 import { alternatePathMap } from '@/utils/public-routes';
 import type { WhatsAppContext } from '@/utils/whatsapp';
@@ -307,6 +308,9 @@ const emitGoogleTag = shouldEmitGoogleTag({
 
     <!-- Asesora Comercial Flotante con IA (Sofía - 77 Studio) - Lado Inferior Derecho -->
     <AIChatWidget whatsappContext={whatsappContext} whatsappPhone={whatsappPhone} lang={currentLang} />
+
+    <!-- Un solo FAB compacto en móvil/tablet: WhatsApp o chat, solo con clic explícito -->
+    <MobileContactFab whatsappContext={whatsappContext} whatsappPhone={whatsappPhone} lang={currentLang} />
 
     <!-- 77 Studio Client-Side Animation Engine -->
     <script src="@/scripts/animations.ts"></script>

@@ -14,7 +14,6 @@ interface Props {
   phone?: string;
   customMessage?: string;
   lang?: SupportedLocale;
-  autoShowDelayMs?: number;
 }
 
 const currentLang = (Astro.props.lang || (Astro.currentLocale as SupportedLocale) || 'es') as SupportedLocale;
@@ -22,7 +21,6 @@ const {
   whatsappContext = 'home',
   phone = WHATSAPP_CONFIG.defaultPhone,
   customMessage,
-  autoShowDelayMs = 3500
 } = Astro.props;
 
 const t = uiTranslations[currentLang].whatsappFloating;
@@ -36,7 +34,6 @@ const whatsappUrl = getWhatsAppUrl(customMessage || whatsappContext, cleanPhone,
   data-track-location="whatsapp_floating"
   data-phone={cleanPhone}
   data-url={whatsappUrl}
-  data-auto-delay={autoShowDelayMs}
 >
   <!-- Globo de atención / CTA Tooltip estilo Joinchat -->
   <div 
@@ -117,16 +114,7 @@ const whatsappUrl = getWhatsAppUrl(customMessage || whatsappContext, cleanPhone,
 
     const phone = widget.dataset.phone || WHATSAPP_CONFIG.defaultPhone;
     const targetUrl = widget.dataset.url || triggerBtn?.href || `https://wa.me/${phone}`;
-    const autoDelay = parseInt(widget.dataset.autoDelay || '3500', 10);
-
     const STORAGE_KEY = '77_wa_balloon_dismissed';
-
-    function showBalloon(trigger = 'auto') {
-      if (!balloon || balloon.classList.contains('is-visible')) return;
-      balloon.classList.add('is-visible');
-      balloon.setAttribute('aria-hidden', 'false');
-      dispatchWhatsAppTooltipState(true, trigger);
-    }
 
     function hideBalloon(trigger = 'close_button') {
       if (!balloon || !balloon.classList.contains('is-visible')) return;
@@ -135,17 +123,8 @@ const whatsappUrl = getWhatsAppUrl(customMessage || whatsappContext, cleanPhone,
       dispatchWhatsAppTooltipState(false, trigger);
     }
 
-    // Auto-mostrar el globo tras delay si no ha sido descartado en la sesión
-    if (autoDelay > 0 && typeof sessionStorage !== 'undefined') {
-      const dismissed = sessionStorage.getItem(STORAGE_KEY);
-      if (!dismissed) {
-        setTimeout(() => {
-          showBalloon('auto');
-        }, autoDelay);
-      }
-    }
-
-    // Cerrar globo
+    // El globo no se abre solo por timer, scroll ni hover.
+    // El botón circular abre WhatsApp directo; el globo solo aparece si el usuario lo pide.
     closeBtn?.addEventListener('click', (e) => {
       e.stopPropagation();
       hideBalloon('close_button');
@@ -175,13 +154,6 @@ const whatsappUrl = getWhatsAppUrl(customMessage || whatsappContext, cleanPhone,
     // Clic en botón CTA del globo
     actionBtn?.addEventListener('click', (e) => {
       handleWhatsAppLaunch('bubble', e);
-    });
-
-    // Hover sobre el disparador en desktop para reabrir si estaba cerrado
-    widget.addEventListener('mouseenter', () => {
-      if (!balloon?.classList.contains('is-visible')) {
-        showBalloon('hover');
-      }
     });
   }
 
