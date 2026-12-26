@@ -4,10 +4,12 @@ import type { SupportedLocale } from '@/lib/i18n/ui';
 
 interface Props {
   lang?: SupportedLocale;
+  compactMobile?: boolean;
 }
 
 const currentLang = (Astro.props.lang || (Astro.currentLocale as SupportedLocale) || 'es') as SupportedLocale;
 const isEn = currentLang === 'en';
+const compactMobile = Boolean(Astro.props.compactMobile);
 
 const principles = [
   {
@@ -45,12 +47,12 @@ const principles = [
 ];
 ---
 
-<section class="py-20 sm:py-28 bg-slate-50 border-t border-black/5 relative overflow-hidden">
+<section class:list={['bg-slate-50 border-t border-black/5 relative overflow-hidden', compactMobile ? 'py-10 sm:py-16 lg:py-28' : 'py-20 sm:py-28']}>
   <div class="mx-auto max-w-[1290px] px-4 sm:px-6">
     
     <!-- Section Header (Centered & Expanded Width) -->
-    <div class="text-center max-w-4xl lg:max-w-5xl mx-auto mb-14 sm:mb-16">
-      <h2 data-text-reveal class="font-sora text-3xl sm:text-4xl lg:text-[44px] xl:text-5xl font-bold tracking-tight text-background-13 leading-[1.2] mb-4 text-balance">
+    <div class:list={['text-center max-w-4xl lg:max-w-5xl mx-auto', compactMobile ? 'mb-6 sm:mb-10 lg:mb-16' : 'mb-14 sm:mb-16']}>
+      <h2 data-text-reveal class:list={['font-sora font-bold tracking-tight text-background-13 leading-[1.2] mb-4 text-balance', compactMobile ? 'text-2xl sm:text-4xl lg:text-[44px] xl:text-5xl' : 'text-3xl sm:text-4xl lg:text-[44px] xl:text-5xl']}>
         {isEn ? (
           <>
             Technology changes. Our obsession <br class="hidden sm:inline" />
@@ -63,18 +65,41 @@ const principles = [
           </>
         )}
       </h2>
-      <p data-opai-animate data-delay="0.2" class="font-inter-tight text-base sm:text-lg text-background-13/75 leading-relaxed max-w-3xl mx-auto text-balance">
+      <p data-opai-animate data-delay="0.2" class:list={['font-inter-tight text-background-13/75 leading-relaxed max-w-3xl mx-auto text-balance', compactMobile ? 'text-sm sm:text-lg' : 'text-base sm:text-lg']}>
         {isEn
           ? "The goal is never accumulating shiny tools or vanity metrics. It is making your enterprise look better, sell better, and operate smoother."
           : "El objetivo no es acumular herramientas ni inflar métricas vanidosas. Es hacer que tu empresa se vea mejor, venda mejor y funcione mejor."}
       </p>
     </div>
 
+    {compactMobile && (
+      <div class="grid grid-cols-2 gap-3 lg:hidden">
+        {principles.map((pr) => (
+          <details class="philosophy-mobile-card rounded-2xl border border-black/10 bg-white p-3.5 shadow-xs">
+            <summary class="cursor-pointer list-none">
+              <h3 class="font-sora text-sm font-bold leading-snug text-background-13">
+                {pr.title}
+              </h3>
+              <span class="mt-2 inline-block font-inter-tight text-[11px] font-medium text-opai-purple">
+                {isEn ? 'Read principle' : 'Ver principio'}
+              </span>
+            </summary>
+            <p class="mt-2 font-inter-tight text-xs leading-relaxed text-background-13/70">
+              {pr.description}
+            </p>
+          </details>
+        ))}
+      </div>
+    )}
+
     <!-- Seamless 1-Row x 4-Columns Horizontal Expanding Accordion (Glued together) -->
     <div 
       data-opai-animate
       data-delay="0.3"
-      class="accordion-container flex flex-col lg:flex-row gap-0 h-[760px] sm:h-[700px] lg:h-[600px] w-full rounded-[24px] sm:rounded-[30px] lg:rounded-[32px] overflow-hidden border border-black/10 shadow-lg bg-background-13"
+      class:list={[
+        'accordion-container flex-col lg:flex-row gap-0 w-full rounded-[24px] sm:rounded-[30px] lg:rounded-[32px] overflow-hidden border border-black/10 shadow-lg bg-background-13',
+        compactMobile ? 'is-compact-mobile lg:h-[600px]' : 'h-[760px] sm:h-[700px] lg:h-[600px]',
+      ]}
     >
       {principles.map((pr) => (
         <article 
@@ -121,9 +146,25 @@ const principles = [
 </section>
 
 <style>
+  .philosophy-mobile-card summary::-webkit-details-marker,
+  .philosophy-mobile-card summary::marker {
+    display: none;
+    content: '';
+  }
+
   /* Accordion Layout Physics */
   .accordion-container {
     display: flex;
+  }
+
+  .accordion-container.is-compact-mobile {
+    display: none;
+  }
+
+  @media (min-width: 1024px) {
+    .accordion-container.is-compact-mobile {
+      display: flex;
+    }
   }
 
   .accordion-card {
