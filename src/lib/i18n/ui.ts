@@ -80,7 +80,17 @@ export const uiTranslations = {
       errorMessage: 'Hubo un inconveniente al enviar el formulario. Escríbenos por correo o por WhatsApp y te respondemos igual.',
       errorEmailLink: 'Escribir por correo',
       errorWhatsappLink: 'Escribir por WhatsApp',
-      privacyNote: 'Tus datos están 100% protegidos. No enviamos spam ni compartimos tu información.'
+      privacyNote: 'Tus datos están 100% protegidos. No enviamos spam ni compartimos tu información.',
+      validationRequired: 'Completa este campo.',
+      validationEmail: 'Escribe un correo válido.',
+      validationSelect: 'Selecciona un área de interés.',
+      validationPhone: 'Escribe un teléfono o WhatsApp válido.'
+    },
+    mobileFab: {
+      openLabel: 'Abrir opciones de contacto',
+      closeLabel: 'Cerrar opciones de contacto',
+      whatsapp: 'WhatsApp',
+      chat: 'Chat con Sofía'
     },
     chat: {
       triggerTitle: 'Chat con Sofía AI',
@@ -197,7 +207,17 @@ export const uiTranslations = {
       errorMessage: 'There was an issue sending the form. Email us or message us on WhatsApp and we will reply the same way.',
       errorEmailLink: 'Email us',
       errorWhatsappLink: 'Message us on WhatsApp',
-      privacyNote: 'Your data is 100% secure. No spam, no shared information.'
+      privacyNote: 'Your data is 100% secure. No spam, no shared information.',
+      validationRequired: 'Please fill out this field.',
+      validationEmail: 'Enter a valid email address.',
+      validationSelect: 'Select an area of interest.',
+      validationPhone: 'Enter a valid phone or WhatsApp number.'
+    },
+    mobileFab: {
+      openLabel: 'Open contact options',
+      closeLabel: 'Close contact options',
+      whatsapp: 'WhatsApp',
+      chat: 'Chat with Sofia'
     },
     chat: {
       triggerTitle: 'Chat with Sofia AI',

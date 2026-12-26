@@ -15,12 +15,19 @@
   align-items: flex-start;
 }
 
-/* En pantallas móviles (< 640px) elevar para dejar espacio al MobileStickyBar */
-@media (max-width: 639px) {
+/* En móvil y tablet el único FAB es el compacto de la derecha. */
+@media (max-width: 1023px) {
   .whatsapp-floating-widget {
-    bottom: 74px;
-    left: 16px;
+    display: none !important;
   }
+}
+
+body.mobile-nav-open .whatsapp-floating-widget,
+body.mobile-nav-open .mobile-contact-fab,
+body.mobile-nav-open .ai-chat-widget {
+  display: none !important;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 /* Contenedor del Botón Disparador */

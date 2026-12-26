@@ -21,8 +21,8 @@ export function init77Animations() {
       }
     });
   }, {
-    threshold: 0.15,
-    rootMargin: '0px 0px -40px 0px'
+    threshold: 0.01,
+    rootMargin: '80px 0px 80px 0px'
   });
 
   animateElements.forEach((el) => {
@@ -151,6 +151,63 @@ export function init77Animations() {
       iconWrapper.style.transform = 'translateX(0)';
       buttonText.style.transform = 'translateX(0)';
     });
+  });
+
+  revealContactAnchor();
+}
+
+function revealAnimated(el: HTMLElement | null) {
+  if (!el) return;
+  el.classList.add('is-in-view');
+  el.querySelectorAll<HTMLElement>('[data-opai-animate]').forEach((child) => {
+    child.classList.add('is-in-view');
+  });
+}
+
+function revealContactAnchor() {
+  if (typeof window === 'undefined') return;
+  if (window.location.hash !== '#contacto') return;
+
+  document.querySelectorAll<HTMLElement>('.home-below-fold').forEach((wrap) => {
+    wrap.classList.add('is-hash-ready');
+  });
+
+  const target = document.getElementById('contacto');
+  revealAnimated(target);
+  revealAnimated(target?.closest('section') ?? null);
+  document.querySelectorAll<HTMLElement>('#lead-contact-form, .contact-form-anchor').forEach((el) => {
+    revealAnimated(el);
+  });
+
+  const scrollToForm = () => {
+    const formAnchor = document.getElementById('contacto');
+    if (!formAnchor) return;
+    const root = document.documentElement;
+    const previous = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    formAnchor.scrollIntoView({ block: 'start', behavior: 'auto' });
+    root.style.scrollBehavior = previous;
+  };
+
+  scrollToForm();
+  window.requestAnimationFrame(scrollToForm);
+  window.setTimeout(scrollToForm, 120);
+  window.setTimeout(scrollToForm, 360);
+}
+
+if (typeof window !== 'undefined') {
+  window.addEventListener('hashchange', () => {
+    revealContactAnchor();
+  });
+  window.addEventListener('load', () => {
+    revealContactAnchor();
+  });
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const link = target.closest('a[href="#contacto"], a[href$="#contacto"]');
+    if (!link) return;
+    window.setTimeout(() => revealContactAnchor(), 0);
   });
 }
 
