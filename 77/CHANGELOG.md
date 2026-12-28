@@ -5,6 +5,14 @@ Todos los cambios notables en este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
+## [Unreleased] - 2026-12-28
+
+### Added
+- **Jesús Guerrero en el roster (`TeamRosterSection.astro`)**: se suma como Editor de Video / Video Editor, en el área audiovisual junto a Yorman Sandoval, Isabella Pernía y Jonás Sánchez. Aparece en la portada y en `/nosotros/` (español e inglés), con cutouts `/img/equipo/jesus-guerrero.png` y `.webp`.
+
+### Changed
+- **Mosaico del roster a 12 columnas**: al incorporar a Jesús Guerrero, la grilla pasa de `grid-cols-11` a `grid-cols-12` y el ancho mínimo móvil queda en `960px` para que las 12 tarjetas se vean proporcionales. El equipo queda en 12 integrantes.
+
 ## [Unreleased] - 2026-12-26
 
 ### Added
