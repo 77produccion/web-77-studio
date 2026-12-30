@@ -297,7 +297,7 @@ export const CITIES: CityPage[] = [
     h1: 'Socio de crecimiento y tecnología en Pereira: marketing, automatización e IA',
     eyebrow: 'Pereira · Cobertura nacional',
     lead: [
-      'La sede de 77 Studio está en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En Pereira acompañamos empresas de la ciudad, Dosquebradas, La Virginia, Santa Rosa de Cabal y Cartago con reuniones presenciales y trabajo remoto. El teléfono es +57 314 849 0955.',
+      'La sede de 77 Studio está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En Pereira acompañamos empresas de la ciudad, Dosquebradas, La Virginia, Santa Rosa de Cabal y Cartago. Las reuniones con clientes en Pereira son virtuales. El teléfono es +57 314 849 0955.',
       'Pereira es un mercado más grande y más competido que el de un pueblo del Quindío. Aquí una empresa le vende al área metropolitana, no a una sola calle. Por eso el trabajo no es “estar en redes”: es captar una búsqueda con intención, tener una página que explique la oferta y no perder el mensaje que llega después del anuncio.',
     ],
     economyTitle: 'Pereira no es una versión grande de Armenia',
@@ -339,19 +339,19 @@ export const CITIES: CityPage[] = [
         'Hace falta una web que cargue rápido en el celular y diga cobertura, servicios y el siguiente paso. En una subasta de Google más competida, una página lenta o confusa se come el clic.',
     },
     processNote:
-      'En Pereira la reunión de diagnóstico puede ser presencial o por videollamada. El equipo sale de la sede en Armenia cuando el proyecto pide ver la operación en Pereira o Dosquebradas.',
+      'Las reuniones con clientes en Pereira son virtuales. La sede está en Armenia, Quindío, y 77 Studio tiene cobertura nacional.',
     municipalitiesIntro:
       'Estos son los municipios que cubrimos junto con Pereira. Cartago queda en el Valle; lo atendemos desde la misma operación porque comercialmente mira hacia Pereira.',
     municipalities: [
       { name: 'Dosquebradas', department: 'Risaralda', note: 'Hace parte del área metropolitana. Muchas empresas dicen “Pereira” y se olvidan de quien busca el servicio con el nombre de Dosquebradas.' },
       { name: 'La Virginia', department: 'Risaralda', note: 'Tercer municipio del área. Comercio y empresas que cruzan el río todos los días y no siempre aparecen en la pauta de la capital.' },
       { name: 'Santa Rosa de Cabal', department: 'Risaralda', note: 'Termales, hotel y la vía a Manizales. La demanda mezcla turismo y servicios para quien vive en el municipio.' },
-      { name: 'Cartago', department: 'Valle del Cauca', note: 'Norte del Valle, a una distancia corta de Pereira. Lo cubrimos en la misma operación nacional, con reuniones presenciales y trabajo remoto.' },
+      { name: 'Cartago', department: 'Valle del Cauca', note: 'Norte del Valle, a una distancia corta de Pereira. Lo cubrimos en la misma operación nacional. Las reuniones con clientes de esta cobertura son virtuales; la sede está en Armenia, Quindío.' },
     ],
     faqs: [
       {
         question: '¿77 Studio tiene oficina en Pereira?',
-        answer: 'Nuestra sede está en Armenia y atendemos empresas de Pereira con reuniones presenciales y trabajo remoto. La dirección de la sede es Cra. 14 #35 Norte-18, Oficina 405. El teléfono es +57 314 849 0955.',
+        answer: 'No. Nuestra sede está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. Las reuniones con clientes en Pereira son virtuales. El teléfono es +57 314 849 0955.',
       },
       {
         question: '¿Trabajan con empresas de Dosquebradas y La Virginia?',
@@ -366,8 +366,8 @@ export const CITIES: CityPage[] = [
         answer: sharedPriceAnswer,
       },
       {
-        question: '¿Pueden ir a una reunión presencial en Pereira?',
-        answer: 'Sí. Combinamos reuniones presenciales en Pereira con trabajo remoto. Coordinamos la visita según el proyecto, desde la sede de Armenia.',
+        question: '¿Las reuniones con clientes en Pereira son virtuales?',
+        answer: 'Sí. Las reuniones con clientes en Pereira son virtuales. La sede de 77 Studio está en Armenia, Quindío, y la cobertura es nacional.',
       },
       {
         question: '¿Hacen manejo de redes sociales en Pereira?',
@@ -395,7 +395,7 @@ export const CITIES: CityPage[] = [
     h1: 'Socio de crecimiento y tecnología en Manizales: marketing, automatización e IA',
     eyebrow: 'Manizales · Cobertura nacional',
     lead: [
-      'La sede de 77 Studio está en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En Manizales acompañamos empresas de la ciudad, Villamaría y Chinchiná con reuniones presenciales y trabajo remoto. El teléfono es +57 314 849 0955 y el WhatsApp de Sofía es +1 202-933-7792, o puedes usar el formulario.',
+      'La sede de 77 Studio está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En Manizales acompañamos empresas de la ciudad, Villamaría y Chinchiná. Las reuniones con clientes en Manizales son virtuales. El teléfono es +57 314 849 0955 y el WhatsApp de Sofía es +1 202-933-7792, o puedes usar el formulario.',
       'Manizales es una ciudad universitaria, cafetera y de ladera. El cliente suele estar en el celular, entre el campus, el centro y Villamaría, que en la práctica funciona como la misma ciudad. Una página pesada o un anuncio que no dice para quién es se caen rápido en ese contexto.',
     ],
     economyTitle: 'Qué pide el mercado de Manizales',
@@ -437,7 +437,7 @@ export const CITIES: CityPage[] = [
         'La página tiene que cargar bien en móvil, porque así llega la mayoría. Y tiene que verse a la altura de una firma o una marca de café que compite con empresas de otras ciudades.',
     },
     processNote:
-      'En Manizales el diagnóstico puede ser presencial o por videollamada. El equipo sale de la sede en Armenia cuando el proyecto pide ver la operación en Manizales o Chinchiná.',
+      'Las reuniones con clientes en Manizales son virtuales. La sede está en Armenia, Quindío, y 77 Studio tiene cobertura nacional.',
     municipalitiesIntro:
       'Además de Manizales, esta es la cobertura cercana que declaramos. Chinchiná queda en el corredor hacia Pereira; Villamaría es contigua a la ciudad.',
     municipalities: [
@@ -447,7 +447,7 @@ export const CITIES: CityPage[] = [
     faqs: [
       {
         question: '¿77 Studio tiene oficina en Manizales?',
-        answer: 'Nuestra sede está en Armenia y atendemos empresas de Manizales con reuniones presenciales y trabajo remoto. La dirección de la sede es Cra. 14 #35 Norte-18, Oficina 405. El teléfono es +57 314 849 0955.',
+        answer: 'No. Nuestra sede está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. Las reuniones con clientes en Manizales son virtuales. El teléfono es +57 314 849 0955.',
       },
       {
         question: '¿Atienden empresas de Villamaría y Chinchiná?',

@@ -368,7 +368,7 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     "facts": [
       "**Qué hacemos:** gestión de Meta Ads y Google Ads, creatividades, landing y medición para empresas de Pereira.",
       "**Dónde:** Pereira, Dosquebradas, La Virginia, Santa Rosa de Cabal y Cartago, y cualquier ciudad de Colombia por videollamada.",
-      "**Quiénes somos:** 77 Studio, socio de crecimiento y tecnología con sede en Armenia, Quindío. En Pereira trabajamos con cobertura nacional: no tenemos oficina física en Pereira. Las reuniones son virtuales; si el negocio ya está cerrado, podemos vernos en persona.",
+      "**Quiénes somos:** 77 Studio, socio de crecimiento y tecnología con sede en Armenia, Quindío. En Pereira trabajamos con cobertura nacional: no tenemos oficina física en Pereira. Las reuniones con clientes en Pereira son virtuales.",
       "**Cuánto cuesta:** depende del alcance. Los honorarios de gestión van aparte de lo que inviertes en anuncios, y esa inversión se paga directamente a Google o Meta desde tu cuenta. Te enviamos propuesta tras una primera conversación."
     ],
     "blocks": [
@@ -455,7 +455,7 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
         "parts": [
           {
             "t": "p",
-            "text": "La sede de 77 Studio está en Armenia (Cra. 14 #35 Norte-18, Oficina 405). En Pereira llevamos la cuenta por videollamada y WhatsApp, con cobertura nacional. No tenemos oficina física en Pereira. Las reuniones son virtuales; una vez cerrado el negocio, sí podemos reunirnos en persona."
+            "text": "La sede de 77 Studio está en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405). En Pereira llevamos la cuenta por videollamada y WhatsApp, con cobertura nacional. No tenemos oficina física en Pereira. Las reuniones con clientes en Pereira son virtuales."
           },
           {
             "t": "p",
@@ -485,7 +485,7 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
       },
       {
         "question": "¿Tienen oficina en Pereira?",
-        "answer": "No. Nuestra sede está en Armenia (Cra. 14 #35 Norte-18, Oficina 405). En Pereira trabajamos por videollamada y WhatsApp, con cobertura nacional. Las reuniones son virtuales; una vez cerrado el negocio, sí podemos reunirnos en persona. Teléfono: +57 314 849 0955."
+        "answer": "No. Nuestra sede está en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405). En Pereira trabajamos por videollamada y WhatsApp, con cobertura nacional. Las reuniones con clientes en Pereira son virtuales. Teléfono: +57 314 849 0955."
       },
       {
         "question": "¿Cuánto cuesta gestionar Meta Ads y Google Ads?",
