@@ -192,7 +192,7 @@ export const CITIES: CityPage[] = [
     h1: 'Socio de crecimiento y tecnología en Armenia: marketing, automatización e IA',
     eyebrow: 'Sede principal · Armenia, Quindío',
     lead: [
-      '77 Studio tiene la sede principal en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, al norte de la ciudad. Si buscas una [agencia de marketing digital en Armenia](/eje-cafetero/armenia/marketing-digital/), desde esa sede acompañamos empresas de Armenia y del Quindío, y también de Pereira, Manizales y el resto de Colombia, con reuniones presenciales y trabajo remoto.',
+      '77 Studio tiene la sede principal en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, al norte de la ciudad. Si buscas una [agencia de marketing digital en Armenia](/eje-cafetero/armenia/marketing-digital/), desde esa sede acompañamos empresas de Armenia y del Quindío con reuniones presenciales y trabajo remoto. A empresas de Pereira, Manizales y el resto de Colombia las atendemos con reuniones virtuales, desde la sede en Armenia, Quindío, y con cobertura nacional.',
       'Somos un socio de crecimiento: marketing, páginas web, automatización e inteligencia artificial en un solo equipo. No administramos redes sociales como servicio suelto. Si el anuncio, el sitio y el WhatsApp no conversan, el presupuesto se va en conversaciones que nadie cierra.',
     ],
     economyTitle: 'Cómo se mueve el negocio en Armenia',
@@ -273,7 +273,7 @@ export const CITIES: CityPage[] = [
       },
       {
         question: '¿También trabajan con empresas por fuera del Quindío?',
-        answer: 'Sí. La sede está en Armenia y la cobertura es nacional. Acompañamos empresas de Pereira, Manizales y de otras ciudades de Colombia, y también equipos en Estados Unidos, con reuniones presenciales y trabajo remoto. 77 Studio opera como 77 Studio SAS en Colombia y 77 Studio LLC en Estados Unidos.',
+        answer: 'Sí. La sede está en Armenia, Quindío, y la cobertura es nacional. Acompañamos empresas de Pereira, Manizales y de otras ciudades de Colombia, y también equipos en Estados Unidos, con reuniones virtuales. 77 Studio opera como 77 Studio SAS en Colombia y 77 Studio LLC en Estados Unidos.',
       },
     ],
     whatsappMessage:
