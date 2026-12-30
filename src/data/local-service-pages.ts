@@ -149,7 +149,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
     h1: 'Automatización de procesos con IA en Pereira',
     lead: [
       'En el área metropolitana el equipo comercial suele cubrir Pereira y Dosquebradas con el mismo celular. La cotización sale, el cliente pide un cambio, y a los tres días nadie sabe en qué quedó. Automatizar ese tramo es el trabajo, más que instalar un software nuevo con otro login.',
-      'Lo implementamos desde la sede en Armenia, con cobertura nacional. La sesión de arranque es presencial en Pereira o por videollamada: vemos quién cotiza, dónde queda el dato y qué pasa si nadie contesta.',
+      'Lo implementamos desde la sede en Armenia, Quindío, con cobertura nacional. La sesión de arranque con clientes en Pereira es virtual: vemos quién cotiza, dónde queda el dato y qué pasa si nadie contesta.',
     ],
     sections: [
       {
@@ -173,7 +173,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
       { title: 'Operación interna', text: 'Aprobaciones simples, alertas de un pedido quieto y un reporte que alguien sí lee el lunes.' },
     ],
     faqs: [
-      { question: '¿Pueden automatizar mi empresa si estoy en Pereira?', answer: 'Sí. La sede está en Armenia y la cobertura es nacional. Hace falta una sesión —presencial o por videollamada— para ver el proceso y accesos a las herramientas que ya usas.' },
+      { question: '¿Pueden automatizar mi empresa si estoy en Pereira?', answer: 'Sí. La sede está en Armenia, Quindío, y la cobertura es nacional. Las reuniones con clientes en Pereira son virtuales. Hace falta una sesión por videollamada para ver el proceso y accesos a las herramientas que ya usas.' },
       { question: '¿Reemplaza al CRM?', answer: 'Si ya tienes CRM, lo conectamos. Si no, no empezamos por comprar la plataforma más grande: empezamos por no perder el dato.' },
       { question: '¿Sirve para varias sedes?', answer: 'Sí. Pereira, Dosquebradas o La Virginia pueden ser un campo del flujo, no tres sistemas distintos, salvo que la operación de verdad esté separada.' },
       { question: '¿Cuánto se demora?', answer: 'Un flujo acotado —entrada de WhatsApp, ficha y recordatorio— se prueba en semanas, no en un proyecto abierto de un año. El plazo exacto sale del mapa del proceso.' },
@@ -241,7 +241,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
     h1: 'Diseño de páginas web en Pereira',
     lead: [
       'En Pereira el clic de Google es más disputado. Si la página tarda o no dice en qué sede atienden, ese clic ya se pagó y no vuelve. Diseñamos sitios y landings para que la oferta se entienda en el celular y el siguiente paso sea escribir o agendar.',
-      'El proyecto se lleva desde la sede en Armenia, con cobertura nacional: revisiones por videollamada y reuniones presenciales en Pereira cuando el trabajo lo pide. La página habla de Pereira, Dosquebradas, La Virginia o Cartago con los locales reales de la empresa.',
+      'El proyecto se lleva desde la sede en Armenia, Quindío, con cobertura nacional. Las reuniones con clientes en Pereira son virtuales. La página habla de Pereira, Dosquebradas, La Virginia o Cartago con los locales reales de la empresa.',
     ],
     sections: [
       {
@@ -288,7 +288,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
     h1: 'Marketing digital, pauta y seguimiento en Manizales',
     lead: [
       'Manizales es un mercado más pequeño y más estacional que Pereira. La matrícula, el calendario académico y los ritmos del café mueven la demanda por semanas, no por un goteo parejo. Una campaña que dice lo mismo todo el año se gasta el público rápido.',
-      'La campaña de Manizales se lleva desde la sede en Armenia, con cobertura nacional. En el anuncio nombramos Manizales, Villamaría o Chinchiná cuando la empresa atiende allá, porque la gente busca así. Las reuniones pueden ser presenciales o por videollamada.',
+      'La campaña de Manizales se lleva desde la sede en Armenia, Quindío, con cobertura nacional. En el anuncio nombramos Manizales, Villamaría o Chinchiná cuando la empresa atiende allá, porque la gente busca así. Las reuniones con clientes en Manizales son virtuales.',
     ],
     sections: [
       {
@@ -312,7 +312,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
       { title: 'Firmas profesionales', text: 'Poca pauta, muy específica, hacia quien ya tiene el problema. No hace falta “llenar el feed”.' },
     ],
     faqs: [
-      { question: '¿Hay agencia de 77 Studio en Manizales?', answer: 'Nuestra sede está en Armenia y atendemos empresas de Manizales con reuniones presenciales y trabajo remoto. La dirección de la sede es Cra. 14 #35 Norte-18, Oficina 405. Teléfono +57 314 849 0955.' },
+      { question: '¿Hay agencia de 77 Studio en Manizales?', answer: 'No hay oficina en Manizales. Nuestra sede está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. Las reuniones con clientes en Manizales son virtuales. Teléfono +57 314 849 0955.' },
       { question: '¿La pauta cubre Chinchiná?', answer: 'Sí, cuando el negocio vende ahí. Chinchiná no se anuncia igual que el centro de Manizales: la intención y la competencia son otras.' },
       { question: '¿Me ayudan a vender más café?', answer: 'Ayudamos a que la oferta se encuentre y a que la cotización no se pierda. El resultado comercial depende del producto, el precio y la capacidad de despacho. No prometemos un volumen.' },
       { question: '¿Publican en redes por mí?', answer: 'No es el servicio. Producimos las piezas que la pauta necesita y el sistema para responder.' },
@@ -334,7 +334,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
     h1: 'Automatización de procesos con IA en Manizales',
     lead: [
       'En Manizales muchas empresas operan con un equipo corto: la misma persona vende, responde y arma el reporte. Automatizar no es ponerle un robot a la marca. Es que el recordatorio, el paso de la cotización y la lista de pendientes ocurran aunque esa persona esté en una visita a Chinchiná.',
-      'El trabajo sale de la sede en Armenia, con cobertura nacional: reuniones presenciales en Manizales y sesiones remotas. Nos interesa el proceso escrito, no una demo de IA que no toque el WhatsApp real.',
+      'El trabajo sale de la sede en Armenia, Quindío, con cobertura nacional. Las reuniones con clientes en Manizales son virtuales. Nos interesa el proceso escrito, no una demo de IA que no toque el WhatsApp real.',
     ],
     sections: [
       {
@@ -358,7 +358,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
       { title: 'Reporte semanal', text: 'Un resumen de conversaciones abiertas que el dueño puede leer sin pedir capturas.' },
     ],
     faqs: [
-      { question: '¿Atienden empresas de Manizales?', answer: 'Sí. Nuestra sede está en Armenia y atendemos empresas de Manizales con reuniones presenciales y trabajo remoto. El proyecto avanza por videollamada y accesos, y la visita se coordina cuando hace falta.' },
+      { question: '¿Atienden empresas de Manizales?', answer: 'Sí. Nuestra sede está en Armenia, Quindío, y la cobertura es nacional. Las reuniones con clientes en Manizales son virtuales. El proyecto avanza por videollamada y accesos.' },
       { question: '¿Sirve si somos un equipo de tres personas?', answer: 'Justamente. El flujo reemplaza la tarea repetida, no a la gente. En equipos grandes a veces el problema es otro.' },
       { question: '¿Tienen que usar la herramienta que ustedes digan?', answer: 'Preferimos las que ya pagas y usas. Una herramienta nueva solo entra si la actual no puede hacer el paso.' },
       { question: '¿Se puede ampliar después?', answer: 'Sí. El primer flujo queda documentado para que el segundo no empiece de cero.' },
