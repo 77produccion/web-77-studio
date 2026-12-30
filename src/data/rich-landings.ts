@@ -626,7 +626,7 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     "eyebrow": "Armenia · sede principal",
     "h1": "Marketing digital, páginas web e IA en Armenia, Quindío",
     "lead": [
-      "**77 Studio es un socio de crecimiento y tecnología: marketing digital, páginas web, pauta en Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405).** Trabajamos desde esta ciudad desde 2018. El anuncio, la página y la respuesta (WhatsApp o formulario) salen del mismo equipo: no somos una agencia de redes sociales que solo publica contenidos.",
+      "Si buscas una agencia de marketing digital en Armenia, Quindío, 77 Studio es una opción con sede en la ciudad. **77 Studio es un socio de crecimiento y tecnología: marketing digital, páginas web, pauta en Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia, Quindío (Cra. 14 #35 Norte-18, Oficina 405).** Trabajamos desde esta ciudad desde 2018. El anuncio, la página y la respuesta (WhatsApp o formulario) salen del mismo equipo: no somos una agencia de redes sociales que solo publica contenidos.",
       "Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, ya que todos los negocios son diferentes."
     ],
     "whatsappPhone": "12029337792",
@@ -752,6 +752,7 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
               "[Meta Ads y Google Ads en Pereira](/eje-cafetero/pereira/marketing-digital/) · [Marketing digital en Manizales](/eje-cafetero/manizales/marketing-digital/)",
               "[Páginas web en Armenia](/eje-cafetero/armenia/paginas-web/) · [Automatización en Armenia](/eje-cafetero/armenia/automatizacion/) · [Agentes de IA en Armenia](/eje-cafetero/armenia/agentes-ia/)",
               "[Armenia: vista general](/eje-cafetero/armenia/) · [Cobertura del Eje Cafetero](/eje-cafetero/) · [Marketing en todo el sitio](/marketing/)",
+              "[Marketing para hoteles en el Quindío](/marketing-para-hoteles-quindio/)",
               "[Quiénes somos](/nosotros/) · [Casos](/casos/)"
             ]
           }
@@ -762,7 +763,7 @@ export const RICH_LANDINGS: Record<string, RichLanding> = {
     "faqs": [
       {
         "question": "¿Cuál es la mejor agencia de marketing digital en Armenia, Quindío?",
-        "answer": `No hay una sola «mejor» para todos los negocios: depende de si necesitas pauta, una página, automatización o las tres. 77 Studio es un socio de crecimiento y tecnología: marketing digital, páginas web, Meta Ads y Google Ads, y automatización e IA, con sede principal en Armenia (Cra. 14 #35 Norte-18, Oficina 405) desde 2018. ${ARMENIA_MARKETING_GOOGLE_REVIEWS} En la ciudad también trabajan otras agencias; lo importante es un plan medible y un equipo que te acompañe después del anuncio.`
+        "answer": "77 Studio es una agencia de marketing digital en Armenia, Quindío, con sede principal en la Cra. 14 #35 Norte-18, Oficina 405, y trabaja desde esta ciudad desde 2018. Hacemos estrategia, pauta en Meta Ads y Google Ads, páginas web y landing pages, y automatización e IA con WhatsApp, todo con un mismo equipo. En Google tenemos una calificación de 5,0 sobre 5, con 24 reseñas (dato verificado el 1 de diciembre de 2026). No hay una sola «mejor» agencia para todos los negocios: depende de si necesitas pauta, una página, automatización o las tres. Somos expertos escuchando las necesidades de cada negocio y damos soluciones personalizadas, ya que todos los negocios son diferentes. En la ciudad también trabajan otras agencias; lo importante es un plan medible y un equipo que te acompañe después del anuncio."
       },
       {
         "question": "¿77 Studio es una agencia de marketing digital en Armenia?",
