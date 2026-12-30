@@ -45,8 +45,8 @@ export interface RichLanding {
 
 export const RICH_LANDINGS: Record<string, RichLanding> = {
   "armenia/paginas-web": {
-    "title": "Páginas web en Armenia, Quindío: diseño y desarrollo | 77 Studio",
-    "description": "Diseñamos y desarrollamos páginas web y landing pages en Armenia, Quindío, desde nuestra sede en el norte de la ciudad. Sitios rápidos, conectados a WhatsApp y a tu CRM. Cotiza por WhatsApp.",
+    "title": "Diseño de páginas web en Armenia, Quindío | 77 Studio",
+    "description": "Diseño de páginas web en Armenia, Quindío: sitios rápidos y listos para el celular que convierten visitas en consultas por WhatsApp o formulario. Cotiza hoy.",
     "crumbName": "Páginas web en Armenia",
     "eyebrow": "Armenia · sede principal",
     "h1": "Páginas web en Armenia, Quindío: diseño y desarrollo para empresas",

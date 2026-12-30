@@ -418,7 +418,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
     service: 'paginas-web',
     title: 'Diseño de páginas web en Manizales | 77 Studio',
     description:
-      'Páginas web rápidas para empresas de Manizales, Villamaría y Chinchiná. Claras en el celular y listas para que las encuentren. Sede en Armenia y cobertura nacional.',
+      '77 Studio diseña páginas web en Manizales desde su sede en Armenia, Quindío. Reuniones virtuales con clientes de Manizales y cobertura nacional.',
     keywords: [
       'diseño de páginas web en Manizales',
       'creación de sitios web Manizales',
@@ -426,7 +426,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
     ],
     h1: 'Diseño de páginas web en Manizales',
     lead: [
-      'En Manizales la página se juzga en el teléfono, entre una clase, una visita y la ladera. Si tarda o esconde el servicio, la persona vuelve a la búsqueda. Diseñamos sitios sobrios, rápidos y concretos para empresas de la ciudad, de Villamaría y de Chinchiná.',
+      '77 Studio diseña páginas web en Manizales para empresas de la ciudad, Villamaría y Chinchiná. La sede está en Armenia, Quindío; las reuniones con clientes de Manizales son virtuales y la cobertura es nacional. En Manizales la página se juzga en el teléfono, entre una clase, una visita y la ladera. Si tarda o esconde el servicio, la persona vuelve a la búsqueda.',
       'El proyecto se hace desde la sede en Armenia, con cobertura nacional. La página es de tu empresa, con tus datos y tus locales.',
     ],
     sections: [
@@ -451,7 +451,7 @@ export const SERVICE_CITY_PAGES: ServiceCityPage[] = [
       { title: 'Cobertura Villamaría', text: 'La página dice las dos ciudades si el desplazamiento es real. Eso también ayuda a la búsqueda local.' },
     ],
     faqs: [
-      { question: '¿Hacen páginas web en Manizales?', answer: 'Sí. Hacemos páginas para empresas de Manizales y alrededores, desde la sede en Armenia y con cobertura nacional.' },
+      { question: '¿Hacen páginas web en Manizales?', answer: '77 Studio diseña páginas web en Manizales. La sede está en Armenia, Quindío; las reuniones con clientes de Manizales son virtuales y la cobertura es nacional.' },
       { question: '¿La página va a cargar en datos móviles?', answer: 'Ese es el requisito. Recortamos peso, imágenes y scripts que no aportan al mensaje.' },
       { question: '¿Puedo tener solo una landing?', answer: 'Sí. Si hoy solo necesitas una campaña o una oferta, no hace falta un sitio de doce páginas.' },
       { question: '¿Posiciona para “Manizales”?', answer: 'La página queda preparada para que Google entienda el servicio y la ciudad. El puesto depende de la competencia y del tiempo. No lo prometemos.' },

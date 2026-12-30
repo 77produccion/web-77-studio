@@ -192,7 +192,7 @@ export const CITIES: CityPage[] = [
     h1: 'Socio de crecimiento y tecnología en Armenia: marketing, automatización e IA',
     eyebrow: 'Sede principal · Armenia, Quindío',
     lead: [
-      '77 Studio tiene la sede principal en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, al norte de la ciudad. Desde esa sede acompañamos empresas de Armenia y del Quindío, y también de Pereira, Manizales y el resto de Colombia, con reuniones presenciales y trabajo remoto.',
+      '77 Studio tiene la sede principal en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, al norte de la ciudad. Si buscas una [agencia de marketing digital en Armenia](/eje-cafetero/armenia/marketing-digital/), desde esa sede acompañamos empresas de Armenia y del Quindío, y también de Pereira, Manizales y el resto de Colombia, con reuniones presenciales y trabajo remoto.',
       'Somos un socio de crecimiento: marketing, páginas web, automatización e inteligencia artificial en un solo equipo. No administramos redes sociales como servicio suelto. Si el anuncio, el sitio y el WhatsApp no conversan, el presupuesto se va en conversaciones que nadie cierra.',
     ],
     economyTitle: 'Cómo se mueve el negocio en Armenia',
