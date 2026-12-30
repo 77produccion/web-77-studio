@@ -192,7 +192,7 @@ export const CITIES: CityPage[] = [
     h1: 'Socio de crecimiento y tecnología en Armenia: marketing, automatización e IA',
     eyebrow: 'Sede principal · Armenia, Quindío',
     lead: [
-      '77 Studio tiene la sede principal en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, al norte de la ciudad. Desde esa sede acompañamos empresas de Armenia y del Quindío, y también de Pereira, Manizales y el resto de Colombia, con reuniones presenciales y trabajo remoto.',
+      '77 Studio tiene la sede principal en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, al norte de la ciudad. Si buscas una [agencia de marketing digital en Armenia](/eje-cafetero/armenia/marketing-digital/), desde esa sede acompañamos empresas de Armenia y del Quindío, y también de Pereira, Manizales y el resto de Colombia, con reuniones presenciales y trabajo remoto.',
       'Somos un socio de crecimiento: marketing, páginas web, automatización e inteligencia artificial en un solo equipo. No administramos redes sociales como servicio suelto. Si el anuncio, el sitio y el WhatsApp no conversan, el presupuesto se va en conversaciones que nadie cierra.',
     ],
     economyTitle: 'Cómo se mueve el negocio en Armenia',
@@ -495,7 +495,7 @@ export const HUB = {
   ],
   h1: 'Marketing digital, automatización e IA en el Eje Cafetero',
   lead: [
-    '77 Studio es un socio de crecimiento para empresas: marketing con pauta, páginas web, automatización e inteligencia artificial. La sede está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En el Eje Cafetero acompañamos de cerca a empresas de Pereira, Manizales y los municipios de alrededor, con reuniones presenciales y trabajo remoto.',
+    '77 Studio es un socio de crecimiento para empresas: marketing con pauta, páginas web, automatización e inteligencia artificial. La sede está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. En el Eje Cafetero acompañamos de cerca a empresas de Pereira, Manizales y los municipios de alrededor. Las reuniones con clientes en Pereira y Manizales son virtuales; la sede está en Armenia, Quindío, y 77 Studio tiene cobertura nacional.',
     'Esta página reúne ese foco regional. Si buscas el detalle de una ciudad o de un servicio en esa ciudad, entra a la página correspondiente. Los municipios cercanos se nombran dentro de la cobertura de su ciudad.',
   ],
   faqs: [
@@ -505,7 +505,7 @@ export const HUB = {
     },
     {
       question: '¿Tienen oficinas en Pereira o Manizales?',
-      answer: 'Nuestra sede está en Armenia, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. Atendemos empresas de Pereira y Manizales con reuniones presenciales y trabajo remoto. El teléfono es +57 314 849 0955.',
+      answer: 'Nuestra sede está en Armenia, Quindío, en la Cra. 14 #35 Norte-18, Oficina 405, y la cobertura es nacional. Las reuniones con clientes en Pereira y Manizales son virtuales. El teléfono es +57 314 849 0955.',
     },
     {
       question: '¿Qué municipios cubren?',
