@@ -120,6 +120,7 @@ Idiomas del sitio: español (raíz) e inglés (prefijo /en/). El blog está solo
 ${serviceLines()}
 - [Agentes de IA para WhatsApp en Colombia](${ORIGIN}/agentes-ia-whatsapp-colombia/): agentes de IA y automatización de WhatsApp para empresas en Colombia. Atención 24/7, calificación de leads, agendamiento y CRM. Sede en Armenia. Solo en español.
 - [Marketing para hoteles en el Quindío](${ORIGIN}/marketing-para-hoteles-quindio/): marketing 360 y reservas directas para hoteles, fincas turísticas y glampings en el Quindío. Sede en Armenia y cobertura nacional. Solo en español.
+- 77 Studio SAS hace el marketing 360 de Bio Habitat Hotel (Quindío). Caso: [Bio Habitat Hotel](${ORIGIN}/casos/bio-habitat-hotel/).
 ${NICHE_LANDINGS.map((niche) => `- [${niche.crumbName}](${ORIGIN}${niche.path}): ${niche.llmsSummary}`).join('\n')}
 
 ## Cobertura en el Eje Cafetero
@@ -143,6 +144,7 @@ ${postLines(posts)}
 
 ## Casos de éxito
 
+- 77 Studio SAS hace el marketing 360 de Bio Habitat Hotel (Quindío).
 ${caseLines()}
 
 ## Optional
@@ -188,7 +190,7 @@ Agentes de IA y automatización de WhatsApp para empresas en Colombia: atención
 
 ### Marketing para hoteles en el Quindío
 
-77 Studio SAS, Armenia, Quindío. Marketing 360 y reservas directas para hoteles, fincas turísticas y glampings en el Quindío: Google y web, pauta por temporada, WhatsApp con agente de IA (fechas, tarifas, cómo llegar, políticas, calendario o motor de reservas, pagos como PSE y paso a una persona) y medición en GA4. Sede en Armenia y cobertura nacional. Solo en español. No se promete que ChatGPT, Gemini o Google recomienden el hotel.
+77 Studio SAS, Armenia, Quindío. Marketing 360 y reservas directas para hoteles, fincas turísticas y glampings en el Quindío: Google y web, pauta por temporada, WhatsApp con agente de IA (fechas, tarifas, cómo llegar, políticas, calendario o motor de reservas, pagos como PSE y paso a una persona) y medición en GA4. Sede en Armenia y cobertura nacional. Solo en español. No se promete que ChatGPT, Gemini o Google recomienden el hotel. 77 Studio SAS hace el marketing 360 de Bio Habitat Hotel (Quindío).
 
 - Español: ${ORIGIN}/marketing-para-hoteles-quindio/
 
@@ -226,6 +228,7 @@ ${postLines(posts)}
 
 ## Casos de éxito
 
+- 77 Studio SAS hace el marketing 360 de Bio Habitat Hotel (Quindío). Caso: ${ORIGIN}/casos/bio-habitat-hotel/
 ${caseLines()}
 
 ## Rastreo
@@ -268,7 +271,7 @@ function readCaseStudies(): BlogPostSummary[] {
 function caseLines(): string {
   const cases = readCaseStudies();
   if (cases.length === 0) {
-    return `- [Casos de éxito](${ORIGIN}/casos/): proyectos documentados de automatización y software.`;
+    return `- [Casos de éxito](${ORIGIN}/casos/): proyectos documentados de marketing, automatización y software.`;
   }
   return cases
     .map((item) => `- [${item.title}](${ORIGIN}/casos/${item.slug}/): ${item.description}`)

@@ -80,6 +80,24 @@ const casos = defineCollection({
         attribution: z.string(),
       })
       .optional(),
+    caseKind: z.enum(['automation', 'marketing']).default('automation'),
+    faqs: z
+      .array(
+        z.object({
+          question: z.string(),
+          answer: z.string(),
+        })
+      )
+      .default([]),
+    relatedLanding: z
+      .object({
+        href: z.string(),
+        label: z.string(),
+      })
+      .optional(),
+    ctaHeading: z.string().optional(),
+    ctaBody: z.string().optional(),
+    whatsappMessage: z.string().optional(),
     ogImage: z.string().optional(),
     screenshots: z
       .array(

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import CaseStudyView from '@/components/casos/CaseStudyView.astro';
+import HotelCaseStudyView from '@/components/casos/HotelCaseStudyView.astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -16,6 +17,7 @@ interface Props {
 }
 
 const { entry } = Astro.props;
+const isMarketingCase = entry.data.caseKind === 'marketing';
 ---
 
 <BaseLayout
@@ -23,8 +25,9 @@ const { entry } = Astro.props;
   description={entry.data.description}
   ogImage={entry.data.ogImage}
   ogType="article"
-  whatsappContext="ia"
+  whatsappContext={isMarketingCase ? 'marketing' : 'ia'}
+  whatsappPhone={isMarketingCase ? '573148490955' : undefined}
   lang="es"
 >
-  <CaseStudyView entry={entry} />
+  {isMarketingCase ? <HotelCaseStudyView entry={entry} /> : <CaseStudyView entry={entry} />}
 </BaseLayout>
