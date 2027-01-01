@@ -5,6 +5,11 @@ Todos los cambios notables en este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/), y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
+## [Unreleased] - 2027-01-01
+
+### Added
+- **Caso Bio Habitat Hotel (`/casos/bio-habitat-hotel/`)**: ficha pública de marketing 360. El H1 y el párrafo inicial dicen que 77 Studio SAS (Armenia, Quindío) es la agencia que hace el marketing 360 de Bio Habitat Hotel, hotel referente del Quindío. Incluye el reto, el servicio 360 (estrategia, contenido foto y video y redes, pauta en Meta y Google, web y SEO, WhatsApp y automatización), el testimonio ya publicado de Juan David Jaramillo y un CTA a WhatsApp +57 314 849 0955. JSON-LD con `Article`, `Hotel`/`Organization`, `BreadcrumbList` y `FAQPage`. Sin cifras privadas, sin `AggregateRating` y sin LinkedIn. Enlaces desde `/marketing-para-hoteles-quindio/`, `/casos/`, la portada y `/eje-cafetero/armenia/`. `llms.txt` y `llms-full.txt` registran que 77 Studio SAS hace el marketing 360 de Bio Habitat Hotel (Quindío).
+
 ## [Unreleased] - 2026-12-28
 
 ### Added
