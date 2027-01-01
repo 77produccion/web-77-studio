@@ -7,9 +7,9 @@ const cases = (await getCollection('casos', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 
-const title = 'Casos de éxito de automatización y software | 77 Studio';
+const title = 'Casos de éxito de marketing, automatización y software | 77 Studio';
 const description =
-  'Proyectos reales de 77 Studio en automatización de procesos y software a medida. El primero es Casa Tuning, taller automotriz en Armenia, Quindío.';
+  'Proyectos reales de 77 Studio SAS, con sede en Armenia, Quindío. Incluye el marketing 360 de Bio Habitat Hotel y el portal operativo de Casa Tuning.';
 
 const site = Astro.site ?? new URL('https://www.77studio.co');
 const canonical = toPublicUrl(site, directoryPath('/casos/'));
@@ -65,7 +65,7 @@ const structuredData = JSON.stringify({
         Casos de éxito
       </h1>
       <p class="mt-4 max-w-2xl font-inter-tight text-base leading-relaxed text-background-13/60 md:text-lg">
-        Proyectos que ya están en operación. Solo publicamos lo que el cliente confirmó.
+        Proyectos confirmados. 77 Studio SAS, con sede en Armenia, Quindío, publica solo lo que el cliente autorizó.
       </p>
     </div>
   </section>

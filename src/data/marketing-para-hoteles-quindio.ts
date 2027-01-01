@@ -2,7 +2,8 @@
  * Copy y JSON-LD de /marketing-para-hoteles-quindio/.
  * El texto visible de las FAQ y el FAQPage salen del mismo arreglo.
  * Organization/LocalBusiness lo imprime BaseLayout en #organization.
- * No hay AggregateRating ni un nodo Hotel para Bio Habitat.
+ * No hay AggregateRating ni un nodo Hotel para Bio Habitat en esta landing.
+ * El nodo Hotel vive en /casos/bio-habitat-hotel/.
  */
 
 import { PHONE_E164, PHONE_WHATSAPP, POSTAL_ADDRESS } from '@/utils/nap';

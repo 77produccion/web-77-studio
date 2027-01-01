@@ -208,7 +208,7 @@ export const CITIES: CityPage[] = [
       },
       {
         title: 'Turismo y hospitalidad',
-        text: 'Hoteles, fincas turísticas, glampings, operadores y restaurantes reciben las mismas preguntas por WhatsApp: fechas, cupos, cómo llegar, qué incluye. Si eso se responde a mano, se pierden reservas en temporada. Para hoteles, fincas turísticas y glampings, el sistema de reservas directas está en [marketing para hoteles en el Quindío](/marketing-para-hoteles-quindio/).',
+        text: 'Hoteles, fincas turísticas, glampings, operadores y restaurantes reciben las mismas preguntas por WhatsApp: fechas, cupos, cómo llegar, qué incluye. Si eso se responde a mano, se pierden reservas en temporada. Para hoteles, fincas turísticas y glampings, el sistema de reservas directas está en [marketing para hoteles en el Quindío](/marketing-para-hoteles-quindio/). 77 Studio SAS hace el marketing 360 de Bio Habitat Hotel, un hotel referente del Quindío: [ver el caso](/casos/bio-habitat-hotel/).',
       },
       {
         title: 'Comercio y servicios',
